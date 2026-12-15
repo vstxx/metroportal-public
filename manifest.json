@@ -1,8 +1,8 @@
 {
   "name": "Metroportal public data",
   "schemaVersion": 1,
-  "version": "1.7.0+2026-12-15.community-20261215T154700Z",
-  "generatedAt": "2026-12-15T15:46:45.555Z",
+  "version": "1.7.0+2026-12-15.community-20261215T160028Z",
+  "generatedAt": "2026-12-15T16:00:20.626Z",
   "publisher": "Metroportal",
   "repository": "https://github.com/vstxx/metroportal-public",
   "index": {
@@ -13,10 +13,10 @@
     "comparedFiles": 56
   },
   "community": {
-    "asOf": "2026-12-15T15:47:00.000Z",
+    "asOf": "2026-12-15T16:00:28.000Z",
     "catalogueEdition": "2026-12-12",
     "paused": false,
-    "latestCount": "2026-12-15T15:47:00.000Z",
+    "latestCount": "2026-12-15T16:00:28.000Z",
     "site": "https://mpc.vstxx.com"
   },
   "datasets": [
@@ -827,7 +827,7 @@
     {
       "path": "community/additions.json",
       "bytes": 2749,
-      "sha256": "7a0f83f857b30c4c5f6289dded79aa1b03f93132f9b26070b2a467b414972111"
+      "sha256": "888d19de15495a7d2f828832ed84b655bc54903fbd0d59ef402164a3274cd4c8"
     },
     {
       "path": "community/catalogue.csv",
@@ -837,7 +837,7 @@
     {
       "path": "community/catalogue.json",
       "bytes": 2952915,
-      "sha256": "0461f15b7b5278be133304087711f94e3d410c3a51285eb78f0d8cbd38f88704"
+      "sha256": "64f0e3d220f18e332f6c563834f9462887577d41a196c78a9b03ccb47b956ed4"
     },
     {
       "path": "community/cities.csv",
@@ -847,7 +847,7 @@
     {
       "path": "community/cities.json",
       "bytes": 71330,
-      "sha256": "1df3d34208bf880020b2b0468d3daa8e89f2825dbed532782dcec67038326129"
+      "sha256": "c998938c115c9894de13788c6c85bce036f0cb9af90b6441e93805d1b77c29f3"
     },
     {
       "path": "community/hotels.csv",
@@ -857,12 +857,12 @@
     {
       "path": "community/hotels.json",
       "bytes": 198608,
-      "sha256": "29f2d7fe98c5dbb529f4175272c3cdc5113a6bb01028126a7a39caf36d118a5d"
+      "sha256": "34e25874d0997acbbc88cf279c7ca3ab869b30ced5f8016d5ec07aa47c0d64af"
     },
     {
       "path": "community/methodology.json",
       "bytes": 2492,
-      "sha256": "19b0d526b821ad072668aa09295329530533df365002f6ed949cc8ed65efd38e"
+      "sha256": "28c7ac33b15942c2679e91660f30c17cf6c6052a73c9d1e28d632c48fafa4b70"
     },
     {
       "path": "community/monthly-winners.csv",
@@ -872,17 +872,17 @@
     {
       "path": "community/monthly-winners.json",
       "bytes": 636,
-      "sha256": "653db3d22c8ebb06e625d697499e671b641ba2aa08ecbdf442fc2af760e29d19"
+      "sha256": "83c460f19bef03664aab9e9ac6dff38252911eb22a0ae92f5e9b29f7e047b330"
     },
     {
       "path": "community/rankings.csv",
       "bytes": 817,
-      "sha256": "00cd520f098eb1233898b09d058f884b82c7886c5d7f488a65d9f3b18eaf5f3b"
+      "sha256": "5177adc8f6ea7bc8eb025155e1c884514fbf9a017046a012c465ac60bd3be33f"
     },
     {
       "path": "community/rankings.json",
       "bytes": 2374,
-      "sha256": "ff6915ee01a5d173df009d6aede2edba6a3612228e8c810d07c2173d8a963118"
+      "sha256": "bc3293a8b9569a07c865730d29928f3f8f760b10853858a5e3da7409503b6f57"
     },
     {
       "path": "community/real-estate.csv",
@@ -892,7 +892,7 @@
     {
       "path": "community/real-estate.json",
       "bytes": 11573,
-      "sha256": "9cb2a2bf2b4e589074a8d0925c03050a2c55079810f68a9c414a0d26c8950b25"
+      "sha256": "87ad79072e09988a9cd4a2eb4dad7d0f87c33e778077480499a3d29b3d24a1af"
     },
     {
       "path": "community/skyscrapers.csv",
@@ -902,17 +902,17 @@
     {
       "path": "community/skyscrapers.json",
       "bytes": 2745121,
-      "sha256": "b4257445329ea128ee4dabf9a86e806dc069072bd6ea03faf7d29b12c2c63578"
+      "sha256": "1e8dad1c01c71f75af52abe73d665f9c057eba0006bf6c0a2f313c9bc6612082"
     },
     {
       "path": "community/standings.md",
       "bytes": 6111,
-      "sha256": "a7bd50a743d19a37d7ff7d7d2a7ceb3aab030065ae06741c203861eaf9e384b3"
+      "sha256": "c9479618bce130572be2eb20b71352a76239719f10b96d726e96dc53a9ccd634"
     },
     {
       "path": "community/stats.json",
       "bytes": 863,
-      "sha256": "006c6db828fb20755bcdbe98bd14e843251f0ceeb011a3cd405d96f33269215c"
+      "sha256": "53a96c2a947db3b6d2b57f03d3c348250362bfd410792a63d5ce3524827b09a6"
     },
     {
       "path": "community/votes/2026-12.csv",
@@ -922,7 +922,7 @@
     {
       "path": "community/votes/2026-12.json",
       "bytes": 1465,
-      "sha256": "0918e0f13dc79119224ede2d6dddfafb073fed97d0c1341ce24b9283189752fa"
+      "sha256": "608e7262a194f7e741ba7438e738674aaa1ee572c9442bb82d457cd09d61b321"
     },
     {
       "path": "community/votes/hotels.csv",
@@ -932,7 +932,7 @@
     {
       "path": "community/votes/hotels.json",
       "bytes": 14208,
-      "sha256": "c2adbaa8254b78f4907606b17138d9f9985df9f276dfbbfd40c0f1f231a0a187"
+      "sha256": "cf8393389d531796dfcf42e6a4795fbaa5eac930a2f39c4ad59780f245de68f6"
     },
     {
       "path": "community/votes/investments.csv",
@@ -942,7 +942,7 @@
     {
       "path": "community/votes/investments.json",
       "bytes": 1043,
-      "sha256": "954fd2f0cea07cc3fed21f4f7ac97a204fcc98aeaca368f7f7bca3fe8000f7fd"
+      "sha256": "6379a854fecda049a105c46016d3fffaa81b32b02a666e9a817fc4c527d65d77"
     },
     {
       "path": "community/votes/skyscrapers.csv",
@@ -952,7 +952,7 @@
     {
       "path": "community/votes/skyscrapers.json",
       "bytes": 19523,
-      "sha256": "3935c22b0864b4f5c93a8df0359a854a7d0c6ba9bdde145eb3691b45f1af1ea2"
+      "sha256": "583c2a269964ba3a92b26491c5c7963caaf83509ad89753ef33de38bdc7e6c01"
     },
     {
       "path": "images/cities/guangzhou.webp",
