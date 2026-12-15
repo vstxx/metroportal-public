@@ -1,0 +1,42 @@
+# Metroportal public data
+
+> Machine-readable data for the Metropolitan Prestige Index (model 1.7.0, data as of 2026-12-15) and Metroportal Community (as of 2026-12-15T15:47:00.000Z). JSON and CSV, with sources, methodology and licences. Metroportal’s own data is CC BY 4.0; Community catalogue files are CC BY-SA 4.0.
+
+Cite as: Metroportal. Metropolitan Prestige Index, model 1.7.0, data as of 2026-12-15. https://mp.vstxx.com/
+
+## Index
+
+- [Rankings](https://raw.githubusercontent.com/vstxx/metroportal-public/main/index/rankings.json): Rank, score and the eight category scores and points for every scored metro, as published. CSV: https://raw.githubusercontent.com/vstxx/metroportal-public/main/index/rankings.csv
+- [Metropolitan areas](https://raw.githubusercontent.com/vstxx/metroportal-public/main/index/metros.json): Every metro with identifiers, populations, area, density, coordinates, rank, score, completeness and city-proper population. CSV: https://raw.githubusercontent.com/vstxx/metroportal-public/main/index/metros.csv
+- [Category scores](https://raw.githubusercontent.com/vstxx/metroportal-public/main/index/category-scores.json): Each metro’s score and points in the eight weighted categories. CSV: https://raw.githubusercontent.com/vstxx/metroportal-public/main/index/category-scores.csv
+- [Metro profiles](https://raw.githubusercontent.com/vstxx/metroportal-public/main/index/profiles/{id}.json): Everything recorded for each metro: scoring inputs with citations, score breakdown, hotels, skyline counts, universities and population. JSON is the app’s Export JSON; Markdown is the profile page. Ids: tokyo, delhi, jakarta, shanghai, cairo, manila, seoul, kolkata, dhaka, mumbai, karachi, beijing, sao-paulo, new-york, bangkok, mexico-city, moscow, lahore, guangzhou, los-angeles, warsaw.
+- [Component scores](https://raw.githubusercontent.com/vstxx/metroportal-public/main/index/component-scores.json): Weights, observed values and points for all 22 scored components of every metro. CSV: https://raw.githubusercontent.com/vstxx/metroportal-public/main/index/component-scores.csv
+- [Hotel inventory](https://raw.githubusercontent.com/vstxx/metroportal-public/main/index/hotels.json): Every tracked hotel with brand, tier, operator, status, metro, coordinates where the operator publishes them, and the operator page. CSV: https://raw.githubusercontent.com/vstxx/metroportal-public/main/index/hotels.csv
+- [Hotel brands](https://raw.githubusercontent.com/vstxx/metroportal-public/main/index/brands.json): The tracked luxury and premium hotel brands with tier, operators and the metros where each has an open hotel. CSV: https://raw.githubusercontent.com/vstxx/metroportal-public/main/index/brands.csv
+- [Skyline counts](https://raw.githubusercontent.com/vstxx/metroportal-public/main/index/skyline.json): Completed buildings of 150, 200 and 300 m or more inside each functional boundary, with the city entries used. Counts only: no building records are redistributed. CSV: https://raw.githubusercontent.com/vstxx/metroportal-public/main/index/skyline.csv
+- [Source observations](https://raw.githubusercontent.com/vstxx/metroportal-public/main/index/observations.json): One row per cited figure: metro, field, value, unit, publisher, URL, period, geography, locator, procedure, check date and source type. CSV: https://raw.githubusercontent.com/vstxx/metroportal-public/main/index/observations.csv
+- [Evidence registers](https://raw.githubusercontent.com/vstxx/metroportal-public/main/index/source-evidence.json): source-evidence.json: every cited figure with publisher, period, geography, locator and procedure, plus the pinned spatial inputs and their SHA-256 digests. input-register.csv: one row per metro and field with the recorded value, gaps, citations and the field’s role in the index. CSV: https://raw.githubusercontent.com/vstxx/metroportal-public/main/index/input-register.csv
+- [Methodology and scoring formulas](https://raw.githubusercontent.com/vstxx/metroportal-public/main/index/methodology.json): Cohort and eligibility rules, the eight categories and 22 components with weights and scoring rules, source types, the score snapshot used to check every release, and the methodology and data-source documents.
+- [Index statistics](https://raw.githubusercontent.com/vstxx/metroportal-public/main/index/stats.json): Counts of metros, observations, publishers, source URLs, brands, hotels and buildings.
+
+## Community
+
+- [Community catalogue](https://raw.githubusercontent.com/vstxx/metroportal-public/main/community/catalogue.json): Every entry people can vote for, including published Community additions, with place, height, year, source, current votes, rank and support.
+- [Skyscraper database](https://raw.githubusercontent.com/vstxx/metroportal-public/main/community/skyscrapers.json): Skyscraper database: the skyscrapers entries of the catalogue.
+- [Real estate catalogue](https://raw.githubusercontent.com/vstxx/metroportal-public/main/community/real-estate.json): Real estate catalogue: the investments entries of the catalogue.
+- [Hotel catalogue](https://raw.githubusercontent.com/vstxx/metroportal-public/main/community/hotels.json): Hotel catalogue: the hotels entries of the catalogue.
+- [Community additions](https://raw.githubusercontent.com/vstxx/metroportal-public/main/community/additions.json): Entries added by Community members after the catalogue edition and published after review.
+- [Cities](https://raw.githubusercontent.com/vstxx/metroportal-public/main/community/cities.json): Entries grouped by city and country with counts by kind, the tallest entry and votes.
+- [Rankings](https://raw.githubusercontent.com/vstxx/metroportal-public/main/community/rankings.json): The ongoing rankings and Skyscraper of the Month rounds with ballots, count time, leader, winners and rules.
+- [Aggregate votes](https://raw.githubusercontent.com/vstxx/metroportal-public/main/community/votes/skyscrapers.json): Per ranking: every entry with at least one accepted vote, with rank, votes and support. Totals only; individual ballots are never published.
+- [Skyscraper of the Month winners](https://raw.githubusercontent.com/vstxx/metroportal-public/main/community/monthly-winners.json): Certified winners of closed monthly rounds, and the status of every round.
+- [Standings, statistics and rules](https://raw.githubusercontent.com/vstxx/metroportal-public/main/community/stats.json): All standings as Markdown, counts of entries, cities, ballots and votes, and the voting and ranking rules.
+
+## Documentation
+
+- [Manifest](https://raw.githubusercontent.com/vstxx/metroportal-public/main/manifest.json): version, every file with SHA-256, record counts and validation results
+- [Licences](https://raw.githubusercontent.com/vstxx/metroportal-public/main/LICENSE.md): terms per dataset, third-party audit, withheld values
+- [Research API](https://raw.githubusercontent.com/vstxx/metroportal-public/main/api/research-api.md) and [OpenAPI](https://raw.githubusercontent.com/vstxx/metroportal-public/main/api/research-openapi.json): https://mp.vstxx.com/api/v1/
+- [Community API](https://raw.githubusercontent.com/vstxx/metroportal-public/main/api/community-api.md) and [OpenAPI](https://raw.githubusercontent.com/vstxx/metroportal-public/main/api/community-openapi.json): https://mpc.vstxx.com/api/v1/
+- [Methodology](https://raw.githubusercontent.com/vstxx/metroportal-public/main/index/methodology.md) and [data sources](https://raw.githubusercontent.com/vstxx/metroportal-public/main/index/data-sources.md)
+- Live sites: https://mp.vstxx.com/llms.txt and https://mpc.vstxx.com/llms.txt

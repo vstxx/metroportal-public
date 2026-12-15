@@ -1,0 +1,1249 @@
+{
+  "title": "Skyline counts",
+  "publisher": "Metroportal",
+  "dataset": "Metropolitan Prestige Index",
+  "modelVersion": "1.7.0",
+  "dataUpdated": "2026-12-15",
+  "licence": "CC-BY-4.0",
+  "source": "https://mp.vstxx.com",
+  "records": 21,
+  "fields": {
+    "metroId": "Metro id, as in /api/v1/metros.",
+    "metro": "Metro name.",
+    "country": "Country of the metro.",
+    "completed150m": "Completed buildings of 150 m or more counted for the metro (the scored figure).",
+    "completed200m": "Of 200 m or more.",
+    "completed300m": "Of 300 m or more (supertall).",
+    "published150m": "Completed 150 m+ buildings in the CTBUH city entries used, inside or outside the boundary. Null where no entry lies wholly inside the metro (see note).",
+    "locatedWithCoordinates150m": "Of the scored 150 m+ count, buildings whose coordinates fall inside the boundary.",
+    "unlocated150m": "Of the scored 150 m+ count, catalogued buildings without coordinates, assigned through a city entry that lies wholly inside the metro.",
+    "cityEntries": "CTBUH city entries used, separated by semicolons.",
+    "note": "How the metro was counted where it differs from the city entries."
+  },
+  "data": [
+    {
+      "metroId": "tokyo",
+      "metro": "Tokyo",
+      "country": "Japan",
+      "completed150m": 215,
+      "completed200m": 46,
+      "completed300m": 1,
+      "locatedWithCoordinates150m": 215,
+      "published150m": 212,
+      "unlocated150m": 0,
+      "cityEntries": "Tokyo; Kawasaki; Yokohama; Chiba; Saitama; Kawaguchi; Ichikawa; Hachioji",
+      "note": null,
+      "entries": [
+        {
+          "entry": "tokyo",
+          "city": "Tokyo",
+          "published": {
+            "150": 182,
+            "200": 42,
+            "300": 1
+          },
+          "located": {
+            "150": 185,
+            "200": 43,
+            "300": 1
+          },
+          "unlocated": {
+            "150": 0,
+            "200": 0,
+            "300": 0
+          }
+        },
+        {
+          "entry": "kawasaki",
+          "city": "Kawasaki",
+          "published": {
+            "150": 10,
+            "200": 1,
+            "300": 0
+          },
+          "located": {
+            "150": 10,
+            "200": 1,
+            "300": 0
+          },
+          "unlocated": {
+            "150": 0,
+            "200": 0,
+            "300": 0
+          }
+        },
+        {
+          "entry": "yokohama",
+          "city": "Yokohama",
+          "published": {
+            "150": 9,
+            "200": 2,
+            "300": 0
+          },
+          "located": {
+            "150": 9,
+            "200": 2,
+            "300": 0
+          },
+          "unlocated": {
+            "150": 0,
+            "200": 0,
+            "300": 0
+          }
+        },
+        {
+          "entry": "chiba",
+          "city": "Chiba",
+          "published": {
+            "150": 6,
+            "200": 0,
+            "300": 0
+          },
+          "located": {
+            "150": 6,
+            "200": 0,
+            "300": 0
+          },
+          "unlocated": {
+            "150": 0,
+            "200": 0,
+            "300": 0
+          }
+        },
+        {
+          "entry": "saitama",
+          "city": "Saitama",
+          "published": {
+            "150": 2,
+            "200": 0,
+            "300": 0
+          },
+          "located": {
+            "150": 2,
+            "200": 0,
+            "300": 0
+          },
+          "unlocated": {
+            "150": 0,
+            "200": 0,
+            "300": 0
+          }
+        },
+        {
+          "entry": "kawaguchi",
+          "city": "Kawaguchi",
+          "published": {
+            "150": 1,
+            "200": 0,
+            "300": 0
+          },
+          "located": {
+            "150": 1,
+            "200": 0,
+            "300": 0
+          },
+          "unlocated": {
+            "150": 0,
+            "200": 0,
+            "300": 0
+          }
+        },
+        {
+          "entry": "ichikawa",
+          "city": "Ichikawa",
+          "published": {
+            "150": 1,
+            "200": 0,
+            "300": 0
+          },
+          "located": {
+            "150": 1,
+            "200": 0,
+            "300": 0
+          },
+          "unlocated": {
+            "150": 0,
+            "200": 0,
+            "300": 0
+          }
+        },
+        {
+          "entry": "hachioji",
+          "city": "Hachioji",
+          "published": {
+            "150": 1,
+            "200": 0,
+            "300": 0
+          },
+          "located": {
+            "150": 1,
+            "200": 0,
+            "300": 0
+          },
+          "unlocated": {
+            "150": 0,
+            "200": 0,
+            "300": 0
+          }
+        }
+      ]
+    },
+    {
+      "metroId": "delhi",
+      "metro": "Delhi",
+      "country": "India",
+      "completed150m": 15,
+      "completed200m": 0,
+      "completed300m": 0,
+      "locatedWithCoordinates150m": 10,
+      "published150m": 15,
+      "unlocated150m": 5,
+      "cityEntries": "Delhi; Noida; Gurugram",
+      "note": null,
+      "entries": [
+        {
+          "entry": "delhi",
+          "city": "Delhi",
+          "published": {
+            "150": 1,
+            "200": 0,
+            "300": 0
+          },
+          "located": {
+            "150": 0,
+            "200": 0,
+            "300": 0
+          },
+          "unlocated": {
+            "150": 1,
+            "200": 0,
+            "300": 0
+          }
+        },
+        {
+          "entry": "noida",
+          "city": "Noida",
+          "published": {
+            "150": 5,
+            "200": 0,
+            "300": 0
+          },
+          "located": {
+            "150": 5,
+            "200": 0,
+            "300": 0
+          },
+          "unlocated": {
+            "150": 0,
+            "200": 0,
+            "300": 0
+          }
+        },
+        {
+          "entry": "gurgaon",
+          "city": "Gurugram",
+          "published": {
+            "150": 9,
+            "200": 0,
+            "300": 0
+          },
+          "located": {
+            "150": 5,
+            "200": 0,
+            "300": 0
+          },
+          "unlocated": {
+            "150": 4,
+            "200": 0,
+            "300": 0
+          }
+        }
+      ]
+    },
+    {
+      "metroId": "jakarta",
+      "metro": "Jakarta",
+      "country": "Indonesia",
+      "completed150m": 124,
+      "completed200m": 50,
+      "completed300m": 2,
+      "locatedWithCoordinates150m": 110,
+      "published150m": 124,
+      "unlocated150m": 14,
+      "cityEntries": "Jakarta; Tangerang; Bekasi",
+      "note": null,
+      "entries": [
+        {
+          "entry": "jakarta",
+          "city": "Jakarta",
+          "published": {
+            "150": 117,
+            "200": 50,
+            "300": 2
+          },
+          "located": {
+            "150": 107,
+            "200": 50,
+            "300": 2
+          },
+          "unlocated": {
+            "150": 10,
+            "200": 0,
+            "300": 0
+          }
+        },
+        {
+          "entry": "tangerang",
+          "city": "Tangerang",
+          "published": {
+            "150": 5,
+            "200": 0,
+            "300": 0
+          },
+          "located": {
+            "150": 3,
+            "200": 0,
+            "300": 0
+          },
+          "unlocated": {
+            "150": 2,
+            "200": 0,
+            "300": 0
+          }
+        },
+        {
+          "entry": "bekasi",
+          "city": "Bekasi",
+          "published": {
+            "150": 2,
+            "200": 0,
+            "300": 0
+          },
+          "located": {
+            "150": 0,
+            "200": 0,
+            "300": 0
+          },
+          "unlocated": {
+            "150": 2,
+            "200": 0,
+            "300": 0
+          }
+        }
+      ]
+    },
+    {
+      "metroId": "shanghai",
+      "metro": "Shanghai",
+      "country": "China",
+      "completed150m": 209,
+      "completed200m": 78,
+      "completed300m": 9,
+      "locatedWithCoordinates150m": 199,
+      "published150m": 207,
+      "unlocated150m": 10,
+      "cityEntries": "Shanghai",
+      "note": "Two located buildings in the CTBUH Suzhou entry fall inside the boundary and are counted. The rest of that entry lies outside.",
+      "entries": [
+        {
+          "entry": "shanghai",
+          "city": "Shanghai",
+          "published": {
+            "150": 207,
+            "200": 77,
+            "300": 9
+          },
+          "located": {
+            "150": 197,
+            "200": 75,
+            "300": 9
+          },
+          "unlocated": {
+            "150": 10,
+            "200": 2,
+            "300": 0
+          }
+        }
+      ]
+    },
+    {
+      "metroId": "cairo",
+      "metro": "Cairo",
+      "country": "Egypt",
+      "completed150m": 0,
+      "completed200m": 0,
+      "completed300m": 0,
+      "locatedWithCoordinates150m": 0,
+      "published150m": null,
+      "unlocated150m": 0,
+      "cityEntries": null,
+      "note": "The CTBUH Cairo entry counts 8 completed buildings of 150 m or more. All 8 are in the New Administrative Capital, outside the functional boundary.",
+      "entries": []
+    },
+    {
+      "metroId": "manila",
+      "metro": "Manila",
+      "country": "Philippines",
+      "completed150m": 131,
+      "completed200m": 44,
+      "completed300m": 0,
+      "locatedWithCoordinates150m": 127,
+      "published150m": 130,
+      "unlocated150m": 4,
+      "cityEntries": "Makati; Taguig City; Mandaluyong; Pasig; Manila; Quezon City; San Juan (PH)",
+      "note": null,
+      "entries": [
+        {
+          "entry": "makati",
+          "city": "Makati",
+          "published": {
+            "150": 59,
+            "200": 21,
+            "300": 0
+          },
+          "located": {
+            "150": 58,
+            "200": 21,
+            "300": 0
+          },
+          "unlocated": {
+            "150": 1,
+            "200": 0,
+            "300": 0
+          }
+        },
+        {
+          "entry": "taguig-city",
+          "city": "Taguig City",
+          "published": {
+            "150": 18,
+            "200": 3,
+            "300": 0
+          },
+          "located": {
+            "150": 19,
+            "200": 3,
+            "300": 0
+          },
+          "unlocated": {
+            "150": 0,
+            "200": 0,
+            "300": 0
+          }
+        },
+        {
+          "entry": "mandaluyong",
+          "city": "Mandaluyong",
+          "published": {
+            "150": 18,
+            "200": 9,
+            "300": 0
+          },
+          "located": {
+            "150": 18,
+            "200": 9,
+            "300": 0
+          },
+          "unlocated": {
+            "150": 0,
+            "200": 0,
+            "300": 0
+          }
+        },
+        {
+          "entry": "pasig",
+          "city": "Pasig",
+          "published": {
+            "150": 14,
+            "200": 7,
+            "300": 0
+          },
+          "located": {
+            "150": 13,
+            "200": 7,
+            "300": 0
+          },
+          "unlocated": {
+            "150": 1,
+            "200": 0,
+            "300": 0
+          }
+        },
+        {
+          "entry": "manila",
+          "city": "Manila",
+          "published": {
+            "150": 9,
+            "200": 3,
+            "300": 0
+          },
+          "located": {
+            "150": 9,
+            "200": 3,
+            "300": 0
+          },
+          "unlocated": {
+            "150": 0,
+            "200": 0,
+            "300": 0
+          }
+        },
+        {
+          "entry": "quezon-city",
+          "city": "Quezon City",
+          "published": {
+            "150": 10,
+            "200": 1,
+            "300": 0
+          },
+          "located": {
+            "150": 8,
+            "200": 1,
+            "300": 0
+          },
+          "unlocated": {
+            "150": 2,
+            "200": 0,
+            "300": 0
+          }
+        },
+        {
+          "entry": "san-juan-ph",
+          "city": "San Juan (PH)",
+          "published": {
+            "150": 2,
+            "200": 0,
+            "300": 0
+          },
+          "located": {
+            "150": 2,
+            "200": 0,
+            "300": 0
+          },
+          "unlocated": {
+            "150": 0,
+            "200": 0,
+            "300": 0
+          }
+        }
+      ]
+    },
+    {
+      "metroId": "seoul",
+      "metro": "Seoul",
+      "country": "South Korea",
+      "completed150m": 169,
+      "completed200m": 51,
+      "completed300m": 3,
+      "locatedWithCoordinates150m": 159,
+      "published150m": 168,
+      "unlocated150m": 10,
+      "cityEntries": "Seoul; Incheon; Goyang; Gwangmyeong; Hwaseong; Bucheon; Suwon; Anyang; Seongnam",
+      "note": "One building catalogued under Ulsan has coordinates in Gangnam, Seoul, and is counted where it stands.",
+      "entries": [
+        {
+          "entry": "seoul",
+          "city": "Seoul",
+          "published": {
+            "150": 87,
+            "200": 22,
+            "300": 2
+          },
+          "located": {
+            "150": 79,
+            "200": 22,
+            "300": 2
+          },
+          "unlocated": {
+            "150": 8,
+            "200": 0,
+            "300": 0
+          }
+        },
+        {
+          "entry": "incheon",
+          "city": "Incheon",
+          "published": {
+            "150": 50,
+            "200": 8,
+            "300": 1
+          },
+          "located": {
+            "150": 48,
+            "200": 8,
+            "300": 1
+          },
+          "unlocated": {
+            "150": 2,
+            "200": 0,
+            "300": 0
+          }
+        },
+        {
+          "entry": "goyang",
+          "city": "Goyang",
+          "published": {
+            "150": 14,
+            "200": 14,
+            "300": 0
+          },
+          "located": {
+            "150": 14,
+            "200": 14,
+            "300": 0
+          },
+          "unlocated": {
+            "150": 0,
+            "200": 0,
+            "300": 0
+          }
+        },
+        {
+          "entry": "gwangmyeong",
+          "city": "Gwangmyeong",
+          "published": {
+            "150": 6,
+            "200": 0,
+            "300": 0
+          },
+          "located": {
+            "150": 6,
+            "200": 0,
+            "300": 0
+          },
+          "unlocated": {
+            "150": 0,
+            "200": 0,
+            "300": 0
+          }
+        },
+        {
+          "entry": "hwaseong",
+          "city": "Hwaseong",
+          "published": {
+            "150": 4,
+            "200": 4,
+            "300": 0
+          },
+          "located": {
+            "150": 4,
+            "200": 4,
+            "300": 0
+          },
+          "unlocated": {
+            "150": 0,
+            "200": 0,
+            "300": 0
+          }
+        },
+        {
+          "entry": "bucheon",
+          "city": "Bucheon",
+          "published": {
+            "150": 2,
+            "200": 2,
+            "300": 0
+          },
+          "located": {
+            "150": 2,
+            "200": 2,
+            "300": 0
+          },
+          "unlocated": {
+            "150": 0,
+            "200": 0,
+            "300": 0
+          }
+        },
+        {
+          "entry": "suwon",
+          "city": "Suwon",
+          "published": {
+            "150": 2,
+            "200": 0,
+            "300": 0
+          },
+          "located": {
+            "150": 2,
+            "200": 0,
+            "300": 0
+          },
+          "unlocated": {
+            "150": 0,
+            "200": 0,
+            "300": 0
+          }
+        },
+        {
+          "entry": "anyang",
+          "city": "Anyang",
+          "published": {
+            "150": 2,
+            "200": 0,
+            "300": 0
+          },
+          "located": {
+            "150": 2,
+            "200": 0,
+            "300": 0
+          },
+          "unlocated": {
+            "150": 0,
+            "200": 0,
+            "300": 0
+          }
+        },
+        {
+          "entry": "seongnam",
+          "city": "Seongnam",
+          "published": {
+            "150": 1,
+            "200": 1,
+            "300": 0
+          },
+          "located": {
+            "150": 1,
+            "200": 1,
+            "300": 0
+          },
+          "unlocated": {
+            "150": 0,
+            "200": 0,
+            "300": 0
+          }
+        }
+      ]
+    },
+    {
+      "metroId": "kolkata",
+      "metro": "Kolkata",
+      "country": "India",
+      "completed150m": 10,
+      "completed200m": 1,
+      "completed300m": 0,
+      "locatedWithCoordinates150m": 10,
+      "published150m": 10,
+      "unlocated150m": 0,
+      "cityEntries": "Kolkata",
+      "note": null,
+      "entries": [
+        {
+          "entry": "kolkata",
+          "city": "Kolkata",
+          "published": {
+            "150": 10,
+            "200": 1,
+            "300": 0
+          },
+          "located": {
+            "150": 10,
+            "200": 1,
+            "300": 0
+          },
+          "unlocated": {
+            "150": 0,
+            "200": 0,
+            "300": 0
+          }
+        }
+      ]
+    },
+    {
+      "metroId": "dhaka",
+      "metro": "Dhaka",
+      "country": "Bangladesh",
+      "completed150m": 2,
+      "completed200m": 0,
+      "completed300m": 0,
+      "locatedWithCoordinates150m": 1,
+      "published150m": 2,
+      "unlocated150m": 1,
+      "cityEntries": "Dhaka",
+      "note": null,
+      "entries": [
+        {
+          "entry": "dhaka",
+          "city": "Dhaka",
+          "published": {
+            "150": 2,
+            "200": 0,
+            "300": 0
+          },
+          "located": {
+            "150": 1,
+            "200": 0,
+            "300": 0
+          },
+          "unlocated": {
+            "150": 1,
+            "200": 0,
+            "300": 0
+          }
+        }
+      ]
+    },
+    {
+      "metroId": "mumbai",
+      "metro": "Mumbai",
+      "country": "India",
+      "completed150m": 118,
+      "completed200m": 54,
+      "completed300m": 1,
+      "locatedWithCoordinates150m": 103,
+      "published150m": 118,
+      "unlocated150m": 15,
+      "cityEntries": "Mumbai",
+      "note": null,
+      "entries": [
+        {
+          "entry": "mumbai",
+          "city": "Mumbai",
+          "published": {
+            "150": 118,
+            "200": 54,
+            "300": 1
+          },
+          "located": {
+            "150": 103,
+            "200": 48,
+            "300": 1
+          },
+          "unlocated": {
+            "150": 15,
+            "200": 6,
+            "300": 0
+          }
+        }
+      ]
+    },
+    {
+      "metroId": "karachi",
+      "metro": "Karachi",
+      "country": "Pakistan",
+      "completed150m": 3,
+      "completed200m": 1,
+      "completed300m": 0,
+      "locatedWithCoordinates150m": 3,
+      "published150m": 3,
+      "unlocated150m": 0,
+      "cityEntries": "Karachi",
+      "note": null,
+      "entries": [
+        {
+          "entry": "karachi",
+          "city": "Karachi",
+          "published": {
+            "150": 3,
+            "200": 1,
+            "300": 0
+          },
+          "located": {
+            "150": 3,
+            "200": 1,
+            "300": 0
+          },
+          "unlocated": {
+            "150": 0,
+            "200": 0,
+            "300": 0
+          }
+        }
+      ]
+    },
+    {
+      "metroId": "beijing",
+      "metro": "Beijing",
+      "country": "China",
+      "completed150m": 70,
+      "completed200m": 29,
+      "completed300m": 2,
+      "locatedWithCoordinates150m": 70,
+      "published150m": 70,
+      "unlocated150m": 0,
+      "cityEntries": "Beijing",
+      "note": null,
+      "entries": [
+        {
+          "entry": "beijing",
+          "city": "Beijing",
+          "published": {
+            "150": 70,
+            "200": 27,
+            "300": 2
+          },
+          "located": {
+            "150": 70,
+            "200": 29,
+            "300": 2
+          },
+          "unlocated": {
+            "150": 0,
+            "200": 0,
+            "300": 0
+          }
+        }
+      ]
+    },
+    {
+      "metroId": "sao-paulo",
+      "metro": "São Paulo",
+      "country": "Brazil",
+      "completed150m": 25,
+      "completed200m": 1,
+      "completed300m": 0,
+      "locatedWithCoordinates150m": 20,
+      "published150m": 25,
+      "unlocated150m": 5,
+      "cityEntries": "São Paulo; Barueri",
+      "note": null,
+      "entries": [
+        {
+          "entry": "sao-paulo",
+          "city": "São Paulo",
+          "published": {
+            "150": 23,
+            "200": 1,
+            "300": 0
+          },
+          "located": {
+            "150": 18,
+            "200": 1,
+            "300": 0
+          },
+          "unlocated": {
+            "150": 5,
+            "200": 0,
+            "300": 0
+          }
+        },
+        {
+          "entry": "barueri",
+          "city": "Barueri",
+          "published": {
+            "150": 2,
+            "200": 0,
+            "300": 0
+          },
+          "located": {
+            "150": 2,
+            "200": 0,
+            "300": 0
+          },
+          "unlocated": {
+            "150": 0,
+            "200": 0,
+            "300": 0
+          }
+        }
+      ]
+    },
+    {
+      "metroId": "new-york",
+      "metro": "New York",
+      "country": "United States",
+      "completed150m": 355,
+      "completed200m": 112,
+      "completed300m": 19,
+      "locatedWithCoordinates150m": 355,
+      "published150m": 352,
+      "unlocated150m": 0,
+      "cityEntries": "New York City; Jersey City; Fort Lee",
+      "note": null,
+      "entries": [
+        {
+          "entry": "new-york-city",
+          "city": "New York City",
+          "published": {
+            "150": 328,
+            "200": 106,
+            "300": 19
+          },
+          "located": {
+            "150": 331,
+            "200": 106,
+            "300": 19
+          },
+          "unlocated": {
+            "150": 0,
+            "200": 0,
+            "300": 0
+          }
+        },
+        {
+          "entry": "jersey-city",
+          "city": "Jersey City",
+          "published": {
+            "150": 22,
+            "200": 6,
+            "300": 0
+          },
+          "located": {
+            "150": 22,
+            "200": 6,
+            "300": 0
+          },
+          "unlocated": {
+            "150": 0,
+            "200": 0,
+            "300": 0
+          }
+        },
+        {
+          "entry": "fort-lee",
+          "city": "Fort Lee",
+          "published": {
+            "150": 2,
+            "200": 0,
+            "300": 0
+          },
+          "located": {
+            "150": 2,
+            "200": 0,
+            "300": 0
+          },
+          "unlocated": {
+            "150": 0,
+            "200": 0,
+            "300": 0
+          }
+        }
+      ]
+    },
+    {
+      "metroId": "bangkok",
+      "metro": "Bangkok",
+      "country": "Thailand",
+      "completed150m": 141,
+      "completed200m": 41,
+      "completed300m": 4,
+      "locatedWithCoordinates150m": 130,
+      "published150m": 141,
+      "unlocated150m": 11,
+      "cityEntries": "Bangkok; Nonthaburi",
+      "note": null,
+      "entries": [
+        {
+          "entry": "bangkok",
+          "city": "Bangkok",
+          "published": {
+            "150": 137,
+            "200": 38,
+            "300": 3
+          },
+          "located": {
+            "150": 126,
+            "200": 37,
+            "300": 4
+          },
+          "unlocated": {
+            "150": 11,
+            "200": 1,
+            "300": 0
+          }
+        },
+        {
+          "entry": "nonthaburi",
+          "city": "Nonthaburi",
+          "published": {
+            "150": 4,
+            "200": 3,
+            "300": 0
+          },
+          "located": {
+            "150": 4,
+            "200": 3,
+            "300": 0
+          },
+          "unlocated": {
+            "150": 0,
+            "200": 0,
+            "300": 0
+          }
+        }
+      ]
+    },
+    {
+      "metroId": "mexico-city",
+      "metro": "Mexico City",
+      "country": "Mexico",
+      "completed150m": 33,
+      "completed200m": 9,
+      "completed300m": 0,
+      "locatedWithCoordinates150m": 33,
+      "published150m": 33,
+      "unlocated150m": 0,
+      "cityEntries": "Mexico City; Huixquilucan",
+      "note": null,
+      "entries": [
+        {
+          "entry": "mexico-city",
+          "city": "Mexico City",
+          "published": {
+            "150": 31,
+            "200": 9,
+            "300": 0
+          },
+          "located": {
+            "150": 31,
+            "200": 9,
+            "300": 0
+          },
+          "unlocated": {
+            "150": 0,
+            "200": 0,
+            "300": 0
+          }
+        },
+        {
+          "entry": "huixquilucan",
+          "city": "Huixquilucan",
+          "published": {
+            "150": 2,
+            "200": 0,
+            "300": 0
+          },
+          "located": {
+            "150": 2,
+            "200": 0,
+            "300": 0
+          },
+          "unlocated": {
+            "150": 0,
+            "200": 0,
+            "300": 0
+          }
+        }
+      ]
+    },
+    {
+      "metroId": "moscow",
+      "metro": "Moscow",
+      "country": "Russia",
+      "completed150m": 76,
+      "completed200m": 28,
+      "completed300m": 6,
+      "locatedWithCoordinates150m": 71,
+      "published150m": 76,
+      "unlocated150m": 5,
+      "cityEntries": "Moscow",
+      "note": null,
+      "entries": [
+        {
+          "entry": "moscow",
+          "city": "Moscow",
+          "published": {
+            "150": 76,
+            "200": 28,
+            "300": 6
+          },
+          "located": {
+            "150": 71,
+            "200": 27,
+            "300": 6
+          },
+          "unlocated": {
+            "150": 5,
+            "200": 1,
+            "300": 0
+          }
+        }
+      ]
+    },
+    {
+      "metroId": "lahore",
+      "metro": "Lahore",
+      "country": "Pakistan",
+      "completed150m": 0,
+      "completed200m": 0,
+      "completed300m": 0,
+      "locatedWithCoordinates150m": 0,
+      "published150m": null,
+      "unlocated150m": 0,
+      "cityEntries": null,
+      "note": "The CTBUH cities table has no Lahore entry with a completed building of 150 m or more.",
+      "entries": []
+    },
+    {
+      "metroId": "guangzhou",
+      "metro": "Guangzhou",
+      "country": "China",
+      "completed150m": 223,
+      "completed200m": 77,
+      "completed300m": 12,
+      "locatedWithCoordinates150m": 223,
+      "published150m": null,
+      "unlocated150m": 0,
+      "cityEntries": null,
+      "note": "The CTBUH Guangzhou and Foshan entries both extend beyond the functional boundary, so only their located buildings inside it are counted.",
+      "entries": []
+    },
+    {
+      "metroId": "los-angeles",
+      "metro": "Los Angeles",
+      "country": "United States",
+      "completed150m": 33,
+      "completed200m": 13,
+      "completed300m": 2,
+      "locatedWithCoordinates150m": 33,
+      "published150m": 31,
+      "unlocated150m": 0,
+      "cityEntries": "Los Angeles",
+      "note": null,
+      "entries": [
+        {
+          "entry": "los-angeles",
+          "city": "Los Angeles",
+          "published": {
+            "150": 31,
+            "200": 13,
+            "300": 2
+          },
+          "located": {
+            "150": 33,
+            "200": 13,
+            "300": 2
+          },
+          "unlocated": {
+            "150": 0,
+            "200": 0,
+            "300": 0
+          }
+        }
+      ]
+    },
+    {
+      "metroId": "warsaw",
+      "metro": "Warsaw",
+      "country": "Poland",
+      "completed150m": 13,
+      "completed200m": 4,
+      "completed300m": 1,
+      "locatedWithCoordinates150m": 13,
+      "published150m": 13,
+      "unlocated150m": 0,
+      "cityEntries": "Warsaw",
+      "note": null,
+      "entries": [
+        {
+          "entry": "warsaw",
+          "city": "Warsaw",
+          "published": {
+            "150": 13,
+            "200": 4,
+            "300": 1
+          },
+          "located": {
+            "150": 13,
+            "200": 4,
+            "300": 1
+          },
+          "unlocated": {
+            "150": 0,
+            "200": 0,
+            "300": 0
+          }
+        }
+      ]
+    }
+  ]
+}

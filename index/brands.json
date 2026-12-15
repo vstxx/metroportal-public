@@ -1,0 +1,884 @@
+{
+  "title": "Hotel brands",
+  "publisher": "Metroportal",
+  "dataset": "Metropolitan Prestige Index",
+  "modelVersion": "1.7.0",
+  "dataUpdated": "2026-12-15",
+  "licence": "CC-BY-4.0",
+  "source": "https://mp.vstxx.com",
+  "records": 57,
+  "fields": {
+    "key": "Brand key.",
+    "name": "Brand name.",
+    "tier": "ultraLuxury or premium.",
+    "operators": "Operating groups seen in the tracked hotels, separated by semicolons.",
+    "metrosPresent": "Metros where the brand operates a hotel, per the scored evidence.",
+    "metros": "Ids of those metros. Filter with ?metros=tokyo to list brands present in a metro.",
+    "trackedHotels": "Listed properties in /api/v1/hotels."
+  },
+  "data": [
+    {
+      "key": "aman",
+      "name": "Aman",
+      "tier": "ultraLuxury",
+      "operators": "Aman",
+      "metrosPresent": 4,
+      "metros": [
+        "tokyo",
+        "shanghai",
+        "new-york",
+        "bangkok"
+      ],
+      "trackedHotels": 4,
+      "evidence": "https://mp.vstxx.com/api/v1/sources?field=hospitality.brands.aman"
+    },
+    {
+      "key": "fourSeasons",
+      "name": "Four Seasons",
+      "tier": "ultraLuxury",
+      "operators": "Four Seasons Hotels and Resorts",
+      "metrosPresent": 11,
+      "metros": [
+        "tokyo",
+        "jakarta",
+        "cairo",
+        "seoul",
+        "mumbai",
+        "beijing",
+        "new-york",
+        "bangkok",
+        "mexico-city",
+        "guangzhou",
+        "los-angeles"
+      ],
+      "trackedHotels": 16,
+      "evidence": "https://mp.vstxx.com/api/v1/sources?field=hospitality.brands.fourSeasons"
+    },
+    {
+      "key": "mandarinOriental",
+      "name": "Mandarin Oriental",
+      "tier": "ultraLuxury",
+      "operators": "Mandarin Oriental",
+      "metrosPresent": 8,
+      "metros": [
+        "tokyo",
+        "jakarta",
+        "shanghai",
+        "manila",
+        "beijing",
+        "new-york",
+        "bangkok",
+        "guangzhou"
+      ],
+      "trackedHotels": 9,
+      "evidence": "https://mp.vstxx.com/api/v1/sources?field=hospitality.brands.mandarinOriental"
+    },
+    {
+      "key": "rosewood",
+      "name": "Rosewood",
+      "tier": "ultraLuxury",
+      "operators": "Rosewood Hotels & Resorts",
+      "metrosPresent": 5,
+      "metros": [
+        "beijing",
+        "sao-paulo",
+        "new-york",
+        "bangkok",
+        "guangzhou"
+      ],
+      "trackedHotels": 5,
+      "evidence": "https://mp.vstxx.com/api/v1/sources?field=hospitality.brands.rosewood"
+    },
+    {
+      "key": "peninsula",
+      "name": "Peninsula",
+      "tier": "ultraLuxury",
+      "operators": "The Peninsula Hotels",
+      "metrosPresent": 7,
+      "metros": [
+        "tokyo",
+        "shanghai",
+        "manila",
+        "beijing",
+        "new-york",
+        "bangkok",
+        "los-angeles"
+      ],
+      "trackedHotels": 7,
+      "evidence": "https://mp.vstxx.com/api/v1/sources?field=hospitality.brands.peninsula"
+    },
+    {
+      "key": "raffles",
+      "name": "Raffles",
+      "tier": "ultraLuxury",
+      "operators": "Raffles Hotels & Resorts",
+      "metrosPresent": 3,
+      "metros": [
+        "jakarta",
+        "manila",
+        "warsaw"
+      ],
+      "trackedHotels": 3,
+      "evidence": "https://mp.vstxx.com/api/v1/sources?field=hospitality.brands.raffles"
+    },
+    {
+      "key": "stRegis",
+      "name": "St. Regis",
+      "tier": "ultraLuxury",
+      "operators": "Marriott International",
+      "metrosPresent": 8,
+      "metros": [
+        "jakarta",
+        "shanghai",
+        "cairo",
+        "mumbai",
+        "beijing",
+        "new-york",
+        "bangkok",
+        "mexico-city"
+      ],
+      "trackedHotels": 9,
+      "evidence": "https://mp.vstxx.com/api/v1/sources?field=hospitality.brands.stRegis"
+    },
+    {
+      "key": "waldorfAstoria",
+      "name": "Waldorf Astoria",
+      "tier": "ultraLuxury",
+      "operators": "Hilton",
+      "metrosPresent": 6,
+      "metros": [
+        "shanghai",
+        "cairo",
+        "beijing",
+        "new-york",
+        "bangkok",
+        "los-angeles"
+      ],
+      "trackedHotels": 8,
+      "evidence": "https://mp.vstxx.com/api/v1/sources?field=hospitality.brands.waldorfAstoria"
+    },
+    {
+      "key": "bulgari",
+      "name": "Bulgari",
+      "tier": "ultraLuxury",
+      "operators": "Bvlgari Hotels & Resorts",
+      "metrosPresent": 3,
+      "metros": [
+        "tokyo",
+        "shanghai",
+        "beijing"
+      ],
+      "trackedHotels": 3,
+      "evidence": "https://mp.vstxx.com/api/v1/sources?field=hospitality.brands.bulgari"
+    },
+    {
+      "key": "capella",
+      "name": "Capella",
+      "tier": "ultraLuxury",
+      "operators": "Capella Hotels and Resorts",
+      "metrosPresent": 2,
+      "metros": [
+        "shanghai",
+        "bangkok"
+      ],
+      "trackedHotels": 2,
+      "evidence": "https://mp.vstxx.com/api/v1/sources?field=hospitality.brands.capella"
+    },
+    {
+      "key": "belmond",
+      "name": "Belmond",
+      "tier": "ultraLuxury",
+      "operators": null,
+      "metrosPresent": 0,
+      "metros": [],
+      "trackedHotels": 0,
+      "evidence": "https://mp.vstxx.com/api/v1/sources?field=hospitality.brands.belmond"
+    },
+    {
+      "key": "jumeirah",
+      "name": "Jumeirah",
+      "tier": "ultraLuxury",
+      "operators": "Jumeirah",
+      "metrosPresent": 1,
+      "metros": [
+        "guangzhou"
+      ],
+      "trackedHotels": 1,
+      "evidence": "https://mp.vstxx.com/api/v1/sources?field=hospitality.brands.jumeirah"
+    },
+    {
+      "key": "ritzCarlton",
+      "name": "Ritz-Carlton",
+      "tier": "ultraLuxury",
+      "operators": "The Ritz-Carlton Hotel Company",
+      "metrosPresent": 10,
+      "metros": [
+        "tokyo",
+        "jakarta",
+        "shanghai",
+        "cairo",
+        "beijing",
+        "new-york",
+        "bangkok",
+        "mexico-city",
+        "guangzhou",
+        "los-angeles"
+      ],
+      "trackedHotels": 16,
+      "evidence": "https://mp.vstxx.com/api/v1/sources?field=hospitality.brands.ritzCarlton"
+    },
+    {
+      "key": "dorchesterCollection",
+      "name": "Dorchester Collection",
+      "tier": "ultraLuxury",
+      "operators": "Dorchester Collection",
+      "metrosPresent": 1,
+      "metros": [
+        "los-angeles"
+      ],
+      "trackedHotels": 2,
+      "evidence": "https://mp.vstxx.com/api/v1/sources?field=hospitality.brands.dorchesterCollection"
+    },
+    {
+      "key": "maybourne",
+      "name": "Maybourne",
+      "tier": "ultraLuxury",
+      "operators": "Maybourne",
+      "metrosPresent": 1,
+      "metros": [
+        "los-angeles"
+      ],
+      "trackedHotels": 1,
+      "evidence": "https://mp.vstxx.com/api/v1/sources?field=hospitality.brands.maybourne"
+    },
+    {
+      "key": "oetkerCollection",
+      "name": "Oetker Collection",
+      "tier": "ultraLuxury",
+      "operators": "Oetker Hotels",
+      "metrosPresent": 1,
+      "metros": [
+        "sao-paulo"
+      ],
+      "trackedHotels": 1,
+      "evidence": "https://mp.vstxx.com/api/v1/sources?field=hospitality.brands.oetkerCollection"
+    },
+    {
+      "key": "aubergeResorts",
+      "name": "Auberge Resorts",
+      "tier": "ultraLuxury",
+      "operators": null,
+      "metrosPresent": 0,
+      "metros": [],
+      "trackedHotels": 0,
+      "evidence": "https://mp.vstxx.com/api/v1/sources?field=hospitality.brands.aubergeResorts"
+    },
+    {
+      "key": "oneAndOnly",
+      "name": "One&Only",
+      "tier": "ultraLuxury",
+      "operators": null,
+      "metrosPresent": 0,
+      "metros": [],
+      "trackedHotels": 0,
+      "evidence": "https://mp.vstxx.com/api/v1/sources?field=hospitality.brands.oneAndOnly"
+    },
+    {
+      "key": "sixSenses",
+      "name": "Six Senses",
+      "tier": "ultraLuxury",
+      "operators": null,
+      "metrosPresent": 0,
+      "metros": [],
+      "trackedHotels": 0,
+      "evidence": "https://mp.vstxx.com/api/v1/sources?field=hospitality.brands.sixSenses"
+    },
+    {
+      "key": "oberoi",
+      "name": "The Oberoi",
+      "tier": "ultraLuxury",
+      "operators": "Mandarin Oriental · Oberoi alliance map",
+      "metrosPresent": 2,
+      "metros": [
+        "delhi",
+        "mumbai"
+      ],
+      "trackedHotels": 3,
+      "evidence": "https://mp.vstxx.com/api/v1/sources?field=hospitality.brands.oberoi"
+    },
+    {
+      "key": "leela",
+      "name": "The Leela",
+      "tier": "ultraLuxury",
+      "operators": "The Leela Palaces, Hotels and Resorts",
+      "metrosPresent": 2,
+      "metros": [
+        "delhi",
+        "mumbai"
+      ],
+      "trackedHotels": 4,
+      "evidence": "https://mp.vstxx.com/api/v1/sources?field=hospitality.brands.leela"
+    },
+    {
+      "key": "signiel",
+      "name": "Signiel",
+      "tier": "ultraLuxury",
+      "operators": "Lotte Hotels & Resorts",
+      "metrosPresent": 1,
+      "metros": [
+        "seoul"
+      ],
+      "trackedHotels": 1,
+      "evidence": "https://mp.vstxx.com/api/v1/sources?field=hospitality.brands.signiel"
+    },
+    {
+      "key": "shilla",
+      "name": "The Shilla",
+      "tier": "ultraLuxury",
+      "operators": "The Shilla Hotels & Resorts",
+      "metrosPresent": 1,
+      "metros": [
+        "seoul"
+      ],
+      "trackedHotels": 1,
+      "evidence": "https://mp.vstxx.com/api/v1/sources?field=hospitality.brands.shilla"
+    },
+    {
+      "key": "mulia",
+      "name": "Mulia",
+      "tier": "ultraLuxury",
+      "operators": "The Mulia",
+      "metrosPresent": 1,
+      "metros": [
+        "jakarta"
+      ],
+      "trackedHotels": 1,
+      "evidence": "https://mp.vstxx.com/api/v1/sources?field=hospitality.brands.mulia"
+    },
+    {
+      "key": "hoshinoya",
+      "name": "Hoshinoya",
+      "tier": "ultraLuxury",
+      "operators": "Hoshino Resorts",
+      "metrosPresent": 1,
+      "metros": [
+        "tokyo"
+      ],
+      "trackedHotels": 1,
+      "evidence": "https://mp.vstxx.com/api/v1/sources?field=hospitality.brands.hoshinoya"
+    },
+    {
+      "key": "upperHouse",
+      "name": "Upper House",
+      "tier": "ultraLuxury",
+      "operators": "Swire Hotels · Upper House",
+      "metrosPresent": 1,
+      "metros": [
+        "shanghai"
+      ],
+      "trackedHotels": 1,
+      "evidence": "https://mp.vstxx.com/api/v1/sources?field=hospitality.brands.upperHouse"
+    },
+    {
+      "key": "lxr",
+      "name": "LXR",
+      "tier": "ultraLuxury",
+      "operators": "Hilton",
+      "metrosPresent": 2,
+      "metros": [
+        "tokyo",
+        "los-angeles"
+      ],
+      "trackedHotels": 3,
+      "evidence": "https://mp.vstxx.com/api/v1/sources?field=hospitality.brands.lxr"
+    },
+    {
+      "key": "ritzCarltonReserve",
+      "name": "Ritz-Carlton Reserve",
+      "tier": "ultraLuxury",
+      "operators": null,
+      "metrosPresent": 0,
+      "metros": [],
+      "trackedHotels": 0,
+      "evidence": "https://mp.vstxx.com/api/v1/sources?field=hospitality.brands.ritzCarltonReserve"
+    },
+    {
+      "key": "orientExpress",
+      "name": "Orient Express",
+      "tier": "ultraLuxury",
+      "operators": null,
+      "metrosPresent": 0,
+      "metros": [],
+      "trackedHotels": 0,
+      "evidence": "https://mp.vstxx.com/api/v1/sources?field=hospitality.brands.orientExpress"
+    },
+    {
+      "key": "parkHyatt",
+      "name": "Park Hyatt",
+      "tier": "premium",
+      "operators": "Hyatt; Hyatt Development",
+      "metrosPresent": 8,
+      "metros": [
+        "tokyo",
+        "jakarta",
+        "shanghai",
+        "seoul",
+        "beijing",
+        "new-york",
+        "bangkok",
+        "guangzhou"
+      ],
+      "trackedHotels": 8,
+      "evidence": "https://mp.vstxx.com/api/v1/sources?field=hospitality.brands.parkHyatt"
+    },
+    {
+      "key": "grandHyatt",
+      "name": "Grand Hyatt",
+      "tier": "premium",
+      "operators": "Hyatt; Hyatt Development",
+      "metrosPresent": 11,
+      "metros": [
+        "tokyo",
+        "delhi",
+        "jakarta",
+        "shanghai",
+        "manila",
+        "seoul",
+        "mumbai",
+        "beijing",
+        "sao-paulo",
+        "bangkok",
+        "guangzhou"
+      ],
+      "trackedHotels": 13,
+      "evidence": "https://mp.vstxx.com/api/v1/sources?field=hospitality.brands.grandHyatt"
+    },
+    {
+      "key": "andaz",
+      "name": "Andaz",
+      "tier": "premium",
+      "operators": "Hyatt; Hyatt Development",
+      "metrosPresent": 8,
+      "metros": [
+        "tokyo",
+        "delhi",
+        "shanghai",
+        "seoul",
+        "new-york",
+        "bangkok",
+        "mexico-city",
+        "los-angeles"
+      ],
+      "trackedHotels": 9,
+      "evidence": "https://mp.vstxx.com/api/v1/sources?field=hospitality.brands.andaz"
+    },
+    {
+      "key": "jwMarriott",
+      "name": "JW Marriott",
+      "tier": "premium",
+      "operators": "Marriott International",
+      "metrosPresent": 14,
+      "metros": [
+        "tokyo",
+        "delhi",
+        "jakarta",
+        "shanghai",
+        "cairo",
+        "seoul",
+        "kolkata",
+        "mumbai",
+        "beijing",
+        "sao-paulo",
+        "new-york",
+        "bangkok",
+        "mexico-city",
+        "los-angeles"
+      ],
+      "trackedHotels": 22,
+      "evidence": "https://mp.vstxx.com/api/v1/sources?field=hospitality.brands.jwMarriott"
+    },
+    {
+      "key": "edition",
+      "name": "Edition",
+      "tier": "premium",
+      "operators": "EDITION Hotels; Marriott International",
+      "metrosPresent": 4,
+      "metros": [
+        "tokyo",
+        "shanghai",
+        "new-york",
+        "los-angeles"
+      ],
+      "trackedHotels": 6,
+      "evidence": "https://mp.vstxx.com/api/v1/sources?field=hospitality.brands.edition"
+    },
+    {
+      "key": "wHotels",
+      "name": "W Hotels",
+      "tier": "premium",
+      "operators": "Marriott International",
+      "metrosPresent": 7,
+      "metros": [
+        "shanghai",
+        "sao-paulo",
+        "new-york",
+        "bangkok",
+        "mexico-city",
+        "guangzhou",
+        "los-angeles"
+      ],
+      "trackedHotels": 10,
+      "evidence": "https://mp.vstxx.com/api/v1/sources?field=hospitality.brands.wHotels"
+    },
+    {
+      "key": "conrad",
+      "name": "Conrad",
+      "tier": "premium",
+      "operators": "Hilton",
+      "metrosPresent": 9,
+      "metros": [
+        "tokyo",
+        "shanghai",
+        "manila",
+        "seoul",
+        "beijing",
+        "new-york",
+        "bangkok",
+        "guangzhou",
+        "los-angeles"
+      ],
+      "trackedHotels": 9,
+      "evidence": "https://mp.vstxx.com/api/v1/sources?field=hospitality.brands.conrad"
+    },
+    {
+      "key": "fairmont",
+      "name": "Fairmont",
+      "tier": "premium",
+      "operators": "Fairmont Hotels & Resorts",
+      "metrosPresent": 10,
+      "metros": [
+        "tokyo",
+        "jakarta",
+        "shanghai",
+        "cairo",
+        "manila",
+        "seoul",
+        "mumbai",
+        "new-york",
+        "bangkok",
+        "los-angeles"
+      ],
+      "trackedHotels": 12,
+      "evidence": "https://mp.vstxx.com/api/v1/sources?field=hospitality.brands.fairmont"
+    },
+    {
+      "key": "interContinental",
+      "name": "InterContinental",
+      "tier": "premium",
+      "operators": "IHG · InterContinental Hotels & Resorts",
+      "metrosPresent": 15,
+      "metros": [
+        "tokyo",
+        "jakarta",
+        "shanghai",
+        "cairo",
+        "seoul",
+        "dhaka",
+        "mumbai",
+        "beijing",
+        "sao-paulo",
+        "new-york",
+        "bangkok",
+        "mexico-city",
+        "guangzhou",
+        "los-angeles",
+        "warsaw"
+      ],
+      "trackedHotels": 34,
+      "evidence": "https://mp.vstxx.com/api/v1/sources?field=hospitality.brands.interContinental"
+    },
+    {
+      "key": "sofitelLegend",
+      "name": "Sofitel Legend",
+      "tier": "premium",
+      "operators": null,
+      "metrosPresent": 0,
+      "metros": [],
+      "trackedHotels": 0,
+      "evidence": "https://mp.vstxx.com/api/v1/sources?field=hospitality.brands.sofitelLegend"
+    },
+    {
+      "key": "banyanTree",
+      "name": "Banyan Tree",
+      "tier": "premium",
+      "operators": "Banyan Group",
+      "metrosPresent": 3,
+      "metros": [
+        "shanghai",
+        "seoul",
+        "bangkok"
+      ],
+      "trackedHotels": 3,
+      "evidence": "https://mp.vstxx.com/api/v1/sources?field=hospitality.brands.banyanTree"
+    },
+    {
+      "key": "kempinski",
+      "name": "Kempinski",
+      "tier": "premium",
+      "operators": "Kempinski Hotels",
+      "metrosPresent": 5,
+      "metros": [
+        "jakarta",
+        "shanghai",
+        "cairo",
+        "beijing",
+        "bangkok"
+      ],
+      "trackedHotels": 7,
+      "evidence": "https://mp.vstxx.com/api/v1/sources?field=hospitality.brands.kempinski"
+    },
+    {
+      "key": "shangriLa",
+      "name": "Shangri-La",
+      "tier": "premium",
+      "operators": "Shangri-La Hotels and Resorts",
+      "metrosPresent": 8,
+      "metros": [
+        "tokyo",
+        "delhi",
+        "jakarta",
+        "shanghai",
+        "manila",
+        "beijing",
+        "bangkok",
+        "guangzhou"
+      ],
+      "trackedHotels": 16,
+      "evidence": "https://mp.vstxx.com/api/v1/sources?field=hospitality.brands.shangriLa"
+    },
+    {
+      "key": "langham",
+      "name": "Langham",
+      "tier": "premium",
+      "operators": "The Langham Hotels and Resorts",
+      "metrosPresent": 4,
+      "metros": [
+        "jakarta",
+        "shanghai",
+        "new-york",
+        "los-angeles"
+      ],
+      "trackedHotels": 4,
+      "evidence": "https://mp.vstxx.com/api/v1/sources?field=hospitality.brands.langham"
+    },
+    {
+      "key": "regent",
+      "name": "Regent",
+      "tier": "premium",
+      "operators": "IHG · Regent Hotels & Resorts",
+      "metrosPresent": 3,
+      "metros": [
+        "shanghai",
+        "beijing",
+        "los-angeles"
+      ],
+      "trackedHotels": 4,
+      "evidence": "https://mp.vstxx.com/api/v1/sources?field=hospitality.brands.regent"
+    },
+    {
+      "key": "luxuryCollection",
+      "name": "Luxury Collection",
+      "tier": "premium",
+      "operators": "Marriott International",
+      "metrosPresent": 12,
+      "metros": [
+        "tokyo",
+        "delhi",
+        "jakarta",
+        "shanghai",
+        "seoul",
+        "kolkata",
+        "mumbai",
+        "new-york",
+        "bangkok",
+        "mexico-city",
+        "los-angeles",
+        "warsaw"
+      ],
+      "trackedHotels": 16,
+      "evidence": "https://mp.vstxx.com/api/v1/sources?field=hospitality.brands.luxuryCollection"
+    },
+    {
+      "key": "autographCollection",
+      "name": "Autograph Collection",
+      "tier": "premium",
+      "operators": "Marriott International",
+      "metrosPresent": 9,
+      "metros": [
+        "tokyo",
+        "jakarta",
+        "seoul",
+        "mumbai",
+        "new-york",
+        "bangkok",
+        "mexico-city",
+        "los-angeles",
+        "warsaw"
+      ],
+      "trackedHotels": 22,
+      "evidence": "https://mp.vstxx.com/api/v1/sources?field=hospitality.brands.autographCollection"
+    },
+    {
+      "key": "nobuHotel",
+      "name": "Nobu Hotel",
+      "tier": "premium",
+      "operators": "Nobu Hotels",
+      "metrosPresent": 2,
+      "metros": [
+        "manila",
+        "warsaw"
+      ],
+      "trackedHotels": 2,
+      "evidence": "https://mp.vstxx.com/api/v1/sources?field=hospitality.brands.nobuHotel"
+    },
+    {
+      "key": "viceroy",
+      "name": "Viceroy",
+      "tier": "premium",
+      "operators": "Viceroy Hotels & Resorts",
+      "metrosPresent": 1,
+      "metros": [
+        "los-angeles"
+      ],
+      "trackedHotels": 1,
+      "evidence": "https://mp.vstxx.com/api/v1/sources?field=hospitality.brands.viceroy"
+    },
+    {
+      "key": "thompson",
+      "name": "Thompson",
+      "tier": "premium",
+      "operators": "Hyatt; Hyatt Development",
+      "metrosPresent": 3,
+      "metros": [
+        "shanghai",
+        "new-york",
+        "los-angeles"
+      ],
+      "trackedHotels": 5,
+      "evidence": "https://mp.vstxx.com/api/v1/sources?field=hospitality.brands.thompson"
+    },
+    {
+      "key": "alila",
+      "name": "Alila",
+      "tier": "premium",
+      "operators": "Hyatt Development",
+      "metrosPresent": 1,
+      "metros": [
+        "shanghai"
+      ],
+      "trackedHotels": 1,
+      "evidence": "https://mp.vstxx.com/api/v1/sources?field=hospitality.brands.alila"
+    },
+    {
+      "key": "standardHotels",
+      "name": "The Standard",
+      "tier": "premium",
+      "operators": "The Standard Hotels",
+      "metrosPresent": 2,
+      "metros": [
+        "new-york",
+        "bangkok"
+      ],
+      "trackedHotels": 3,
+      "evidence": "https://mp.vstxx.com/api/v1/sources?field=hospitality.brands.standardHotels"
+    },
+    {
+      "key": "sls",
+      "name": "SLS",
+      "tier": "premium",
+      "operators": "SLS Hotels",
+      "metrosPresent": 1,
+      "metros": [
+        "los-angeles"
+      ],
+      "trackedHotels": 1,
+      "evidence": "https://mp.vstxx.com/api/v1/sources?field=hospitality.brands.sls"
+    },
+    {
+      "key": "taj",
+      "name": "Taj",
+      "tier": "premium",
+      "operators": "IHCL Taj Hotels",
+      "metrosPresent": 4,
+      "metros": [
+        "delhi",
+        "kolkata",
+        "mumbai",
+        "new-york"
+      ],
+      "trackedHotels": 13,
+      "evidence": "https://mp.vstxx.com/api/v1/sources?field=hospitality.brands.taj"
+    },
+    {
+      "key": "anantara",
+      "name": "Anantara",
+      "tier": "premium",
+      "operators": "Minor Hotels · Anantara",
+      "metrosPresent": 1,
+      "metros": [
+        "bangkok"
+      ],
+      "trackedHotels": 2,
+      "evidence": "https://mp.vstxx.com/api/v1/sources?field=hospitality.brands.anantara"
+    },
+    {
+      "key": "sofitel",
+      "name": "Sofitel",
+      "tier": "premium",
+      "operators": "Accor · Sofitel",
+      "metrosPresent": 11,
+      "metros": [
+        "shanghai",
+        "cairo",
+        "seoul",
+        "mumbai",
+        "beijing",
+        "new-york",
+        "bangkok",
+        "mexico-city",
+        "guangzhou",
+        "los-angeles",
+        "warsaw"
+      ],
+      "trackedHotels": 13,
+      "evidence": "https://mp.vstxx.com/api/v1/sources?field=hospitality.brands.sofitel"
+    },
+    {
+      "key": "panPacific",
+      "name": "Pan Pacific",
+      "tier": "premium",
+      "operators": "Pan Pacific Hotels Group",
+      "metrosPresent": 4,
+      "metros": [
+        "tokyo",
+        "jakarta",
+        "dhaka",
+        "beijing"
+      ],
+      "trackedHotels": 4,
+      "evidence": "https://mp.vstxx.com/api/v1/sources?field=hospitality.brands.panPacific"
+    },
+    {
+      "key": "janu",
+      "name": "Janu",
+      "tier": "premium",
+      "operators": "Janu Hotels",
+      "metrosPresent": 1,
+      "metros": [
+        "tokyo"
+      ],
+      "trackedHotels": 1,
+      "evidence": "https://mp.vstxx.com/api/v1/sources?field=hospitality.brands.janu"
+    }
+  ]
+}

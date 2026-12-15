@@ -1,0 +1,262 @@
+{
+  "title": "Methodology and scoring formulas",
+  "publisher": "Metroportal",
+  "dataset": "Metropolitan Prestige Index",
+  "modelVersion": "1.7.0",
+  "dataUpdated": "2026-12-15",
+  "licence": "CC-BY-4.0",
+  "source": "https://mp.vstxx.com",
+  "data": {
+    "modelVersion": "1.7.0",
+    "dataUpdated": "2026-12-15",
+    "cohort": "The 20 most populous of 9031 JRC/OECD functional urban areas by 2025 population (2015 boundaries), plus special additions chosen editorially.",
+    "eligibility": "A metro is scored only when every scored component has evidence. Missing values are never treated as zero.",
+    "ranks": "Ranks use the published one-decimal score. Metros with the same displayed score share a rank.",
+    "scoredComponents": 22,
+    "categories": [
+      {
+        "key": "hospitalityLuxury",
+        "label": "Hospitality & luxury lifestyle",
+        "weight": 0.27,
+        "components": [
+          {
+            "id": "ultraLuxuryBrands",
+            "label": "Ultra-luxury hotel brands",
+            "weight": 0.35,
+            "rule": "Brands with an operating hotel in the metro, out of 29 tracked. Linear to a fixed 29 brands, so adding a brand to the list changes no other metro’s score. Requires resolved evidence for all 29 portfolios.",
+            "fields": 29
+          },
+          {
+            "id": "premiumBrands",
+            "label": "Premium hotel brands",
+            "weight": 0.15,
+            "rule": "Brands with an operating hotel in the metro, out of 28 tracked. Linear to a fixed 28 brands, so adding a brand to the list changes no other metro’s score. Requires resolved evidence for all 28 portfolios.",
+            "fields": 28
+          },
+          {
+            "id": "hospitality.luxuryHotelCount",
+            "label": "Tracked luxury hotels",
+            "weight": 0.3,
+            "rule": "Operating properties across the 57 tracked brands, counted once. Log scale with a cap of 50.",
+            "fields": 1
+          },
+          {
+            "id": "hospitality.ultraLuxuryHotelCount",
+            "label": "Tracked ultra-luxury hotels",
+            "weight": 0.2,
+            "rule": "Operating properties across the 29 tracked ultra-luxury brands, counted once. Log scale with a cap of 15.",
+            "fields": 1
+          }
+        ]
+      },
+      {
+        "key": "economicCommand",
+        "label": "Economy & global business",
+        "weight": 0.18,
+        "components": [
+          {
+            "id": "economy.gawcClassification",
+            "label": "GaWC global city classification",
+            "weight": 0.4,
+            "rule": "Published class from Sufficiency (1/12) through Alpha++ (12/12).",
+            "fields": 1
+          },
+          {
+            "id": "metropolitanOutput",
+            "label": "Metropolitan economic output",
+            "weight": 0.25,
+            "rule": "One output component. Average the log-scaled GDP (Int$100B scale, Int$2T cap) and the linear per-capita GDP (Int$100,000 cap). Use the same estimate and coverage for both.",
+            "fields": 2
+          },
+          {
+            "id": "economy.globalHQPresence",
+            "label": "Global 500 headquarters",
+            "weight": 0.25,
+            "rule": "Fortune Global 500 headquarters matched to the metro. Log scale with a cap of 30. Zero requires a completed absence check.",
+            "fields": 1
+          },
+          {
+            "id": "economy.financialCenterTier",
+            "label": "Financial centre rank (GFCI)",
+            "weight": 0.1,
+            "rule": "GFCI 40 rank of the matched financial centre. Log scale from rank 10 (100) to one place past the last of the 117 ranked centres (0). A metro with no ranked centre scores zero.",
+            "fields": 1
+          }
+        ]
+      },
+      {
+        "key": "connectivity",
+        "label": "Connectivity & infrastructure",
+        "weight": 0.14,
+        "components": [
+          {
+            "id": "connectivity.internationalAirDestinations",
+            "label": "International air destinations",
+            "weight": 0.45,
+            "rule": "Linear, capped at 200 destination cities.",
+            "fields": 1
+          },
+          {
+            "id": "connectivity.airportPassengerTier",
+            "label": "Airport passenger volume",
+            "weight": 0.25,
+            "rule": "Annual passengers at in-boundary scheduled airports in the latest full year. Log scale with a 10 million unit and a cap of 100 million. The tier is a label only.",
+            "fields": 1
+          },
+          {
+            "id": "connectivity.highSpeedRail",
+            "label": "Operating high-speed rail",
+            "weight": 0.3,
+            "rule": "Published in-service high-speed rail.",
+            "fields": 1
+          }
+        ]
+      },
+      {
+        "key": "skylineArchitecture",
+        "label": "Skyline & architecture",
+        "weight": 0.13,
+        "components": [
+          {
+            "id": "skyline.buildings150m",
+            "label": "Completed buildings 150 m+",
+            "weight": 0.5,
+            "rule": "Completed buildings at least 150 m tall inside the functional boundary. Log scale with a cap of 250.",
+            "fields": 1
+          },
+          {
+            "id": "skyline.buildings200m",
+            "label": "Completed buildings 200 m+",
+            "weight": 0.3,
+            "rule": "Completed buildings at least 200 m tall inside the functional boundary. Log scale with a cap of 100.",
+            "fields": 1
+          },
+          {
+            "id": "skyline.buildings300m",
+            "label": "Completed supertall buildings (300 m+)",
+            "weight": 0.2,
+            "rule": "Completed buildings at least 300 m tall inside the functional boundary. Log scale with a cap of 10.",
+            "fields": 1
+          }
+        ]
+      },
+      {
+        "key": "governanceInstitutions",
+        "label": "Governance & global influence",
+        "weight": 0.1,
+        "components": [
+          {
+            "id": "governance.diplomaticNetworks",
+            "label": "Foreign diplomatic networks",
+            "weight": 1,
+            "rule": "Lowy Global Diplomacy Index networks with at least one resident post (embassy, consulate, multilateral mission or office) in the functional area, as a share of the 66 tracked. Capital status does not add points.",
+            "fields": 1
+          }
+        ]
+      },
+      {
+        "key": "cultureTourism",
+        "label": "Heritage & global events",
+        "weight": 0.08,
+        "components": [
+          {
+            "id": "culture.unescoSites",
+            "label": "Cultural World Heritage properties",
+            "weight": 0.5,
+            "rule": "Distinct cultural World Heritage properties with a listed location inside the functional area. Log scale with a cap of 5. A documented absence scores zero.",
+            "fields": 1
+          },
+          {
+            "id": "events.olympicHostOrCandidateHistory",
+            "label": "Olympic host",
+            "weight": 0.25,
+            "rule": "Host city of a Summer or Winter Games held or awarded in the IOC record for the 1896–2034 editions. An unsuccessful or withdrawn candidature stays in the register and scores zero.",
+            "fields": 1
+          },
+          {
+            "id": "events.worldCupHostHistory",
+            "label": "FIFA World Cup host",
+            "weight": 0.25,
+            "rule": "Match venue at a completed senior FIFA men’s or women’s World Cup.",
+            "fields": 1
+          }
+        ]
+      },
+      {
+        "key": "knowledgeInnovation",
+        "label": "Knowledge & innovation",
+        "weight": 0.07,
+        "components": [
+          {
+            "id": "knowledge.universityTier",
+            "label": "Highest-ranked university",
+            "weight": 0.55,
+            "rule": "Best QS world rank among in-area institutions. Log scale from rank 10 (100) to rank 1,000 (0). A banded rank uses the middle of the band.",
+            "fields": 1
+          },
+          {
+            "id": "knowledge.majorResearchCluster",
+            "label": "Research and innovation cluster",
+            "weight": 0.3,
+            "rule": "WIPO innovation-cluster rank. Log scale from rank 1 (100) to rank 100 (0). A metro without a top-100 cluster scores zero.",
+            "fields": 1
+          },
+          {
+            "id": "economy.startupEcosystemTier",
+            "label": "Startup ecosystem",
+            "weight": 0.15,
+            "rule": "StartupBlink world rank. Log scale from rank 10 (100) to rank 1,000 (0).",
+            "fields": 1
+          }
+        ]
+      },
+      {
+        "key": "urbanQualityPublicRealm",
+        "label": "Air quality",
+        "weight": 0.03,
+        "components": [
+          {
+            "id": "urbanQuality.annualPm25",
+            "label": "Annual PM₂.₅ concentration",
+            "weight": 1,
+            "rule": "Lower is better. Linear from 100 at 5 µg/m³ to 0 at 80 µg/m³.",
+            "fields": 1
+          }
+        ]
+      }
+    ],
+    "sourceTypes": {
+      "official": {
+        "label": "Official record",
+        "description": "Government, statistical office, regulator, court, intergovernmental body, or the governing body that keeps the record (for example FIFA for World Cup hosts)."
+      },
+      "research": {
+        "label": "Research dataset",
+        "description": "Academic or institutional dataset with a published method."
+      },
+      "ranking": {
+        "label": "Independent ranking",
+        "description": "Ranking, rating, guide, award or market report from a publisher outside the record, using its own method."
+      },
+      "database": {
+        "label": "Third-party database",
+        "description": "Compiled by an organisation that does not own the records, from submissions, crowdsourcing or other sources."
+      },
+      "selfPublished": {
+        "label": "Self-published",
+        "description": "Published by the operator, owner, organiser or another party with a direct interest in the record."
+      },
+      "secondary": {
+        "label": "Press or reproduction",
+        "description": "News report, or a copy of another publisher’s record hosted by a third party. Check the original where possible."
+      }
+    },
+    "documents": {
+      "html": "https://mp.vstxx.com/methodology/",
+      "markdown": "https://mp.vstxx.com/data/methodology.md",
+      "sources": "https://mp.vstxx.com/sources/",
+      "sourcesMarkdown": "https://mp.vstxx.com/data/data-sources.md",
+      "scoreSnapshot": "https://mp.vstxx.com/data/score-snapshot.json"
+    }
+  }
+}

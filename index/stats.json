@@ -1,0 +1,37 @@
+{
+  "title": "Database statistics",
+  "publisher": "Metroportal",
+  "dataset": "Metropolitan Prestige Index",
+  "modelVersion": "1.7.0",
+  "dataUpdated": "2026-12-15",
+  "licence": "CC-BY-4.0",
+  "source": "https://mp.vstxx.com",
+  "data": {
+    "modelVersion": "1.7.0",
+    "dataUpdated": "2026-12-15",
+    "evidenceDate": "2026-12-15",
+    "metros": 21,
+    "scoredMetros": 21,
+    "specialAdditions": 1,
+    "functionalUrbanAreasRanked": 9031,
+    "countries": 15,
+    "categories": 8,
+    "scoredComponents": 22,
+    "requiredFieldsPerMetro": 119,
+    "sourceObservations": 3275,
+    "distinctPublishers": 465,
+    "distinctSourceUrls": 1359,
+    "observationsBySourceType": {
+      "official": 456,
+      "research": 182,
+      "ranking": 335,
+      "database": 281,
+      "selfPublished": 1969,
+      "secondary": 52
+    },
+    "trackedBrands": 57,
+    "trackedHotels": 347,
+    "openHotels": 343,
+    "completedBuildings150m": 1965
+  }
+}

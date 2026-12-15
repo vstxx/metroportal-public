@@ -1,0 +1,21 @@
+{
+  "title": "Skyscraper of the Month winners",
+  "publisher": "Metroportal",
+  "dataset": "Metroportal Community",
+  "asOf": "2026-12-15T15:47:00.000Z",
+  "catalogueEdition": "2026-12-12",
+  "licence": "CC-BY-4.0",
+  "source": "https://mpc.vstxx.com",
+  "records": 0,
+  "note": "Certified winners of closed rounds. A round appears here once its winner is certified; rounds lists every round with its status.",
+  "data": [],
+  "rounds": [
+    {
+      "month": "2026-12",
+      "status": "open or not yet certified",
+      "leader": "Menara Merdeka Maybank",
+      "ballots": 1,
+      "countedAt": "2026-12-15T15:47:00.000Z"
+    }
+  ]
+}

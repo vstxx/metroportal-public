@@ -1,0 +1,1729 @@
+{
+  "modelVersion": "1.7.0",
+  "cohortSize": 21,
+  "eligibleCohortSize": 21,
+  "eligibilityRule": {
+    "rule": "Release cohort member with evidence for every scored component",
+    "releaseCohort": [
+      "tokyo",
+      "delhi",
+      "jakarta",
+      "shanghai",
+      "cairo",
+      "manila",
+      "seoul",
+      "kolkata",
+      "dhaka",
+      "mumbai",
+      "karachi",
+      "beijing",
+      "sao-paulo",
+      "new-york",
+      "bangkok",
+      "mexico-city",
+      "moscow",
+      "lahore",
+      "guangzhou",
+      "los-angeles",
+      "warsaw"
+    ],
+    "scoredComponents": 22,
+    "scoringFields": 78
+  },
+  "researchCompleteness": {
+    "requiredFields": 119,
+    "optionalFields": [
+      "hospitality.businessTravelHotelSupply",
+      "hospitality.hotelPipeline",
+      "hospitality.hospitalityDepth",
+      "connectivity.longHaulConnectivity",
+      "connectivity.metroScale",
+      "connectivity.regionalGatewayRole",
+      "economy.professionalServicesDepth",
+      "economy.luxuryRealEstateMarket",
+      "governance.policyThinkTankPresence",
+      "knowledge.techTalentDepth",
+      "culture.globalTourismTier",
+      "culture.globalRestaurantScene",
+      "culture.performingArtsScene",
+      "events.conventionPower",
+      "events.globalSportsClubs",
+      "hospitality.brandedResidences",
+      "urbanQuality.publicTransportQuality",
+      "urbanQuality.walkability",
+      "skyline.skyscraperDepth",
+      "urbanQuality.publicTransportAccessibility",
+      "culture.internationalVisitorArrivals",
+      "events.internationalAssociationMeetings",
+      "connectivity.portContainerThroughputTeu"
+    ]
+  },
+  "researchModelCoverage": 1,
+  "status": "complete",
+  "coverage": 1,
+  "weights": {
+    "hospitalityLuxury": 0.27,
+    "economicCommand": 0.18,
+    "connectivity": 0.14,
+    "skylineArchitecture": 0.13,
+    "governanceInstitutions": 0.1,
+    "cultureTourism": 0.08,
+    "knowledgeInnovation": 0.07,
+    "urbanQualityPublicRealm": 0.03
+  },
+  "provenance": {
+    "boundaryYear": 2015,
+    "populationYear": 2025,
+    "spatialInputHashes": {
+      "fua": "9934364827132232df67e8984768fb30865a846f5a786db999d49fc37fb7698d",
+      "population": "6bb2531d889cffe790f5226115347fcbd3db67427923192df60225624940e13b",
+      "gdp": "f1fcea7226e558442801fe3f938a6afe32845587444b078fd45756a7e6c682f6",
+      "pm": "9f1059f6a7d675a53f987e8b6ccc6981c3c29a867cc3a2324043a4eff2c19928",
+      "gawc": "a5b7bc6ed8682564f6006f0189fcf14837a85adcbe631a83570b4c9eb209d392"
+    },
+    "spatialYears": {
+      "gawc": 2026,
+      "gdp": 2024,
+      "pm25": 2024
+    },
+    "reviewedOn": "2026-12-15"
+  },
+  "coverageByMetric": {
+    "metroGdp": {
+      "comparable": 21,
+      "withReferences": 0
+    },
+    "metroGdpPerCapita": {
+      "comparable": 21,
+      "withReferences": 0
+    },
+    "gawc": {
+      "comparable": 21,
+      "withReferences": 0
+    },
+    "airDestinations": {
+      "comparable": 21,
+      "withReferences": 6
+    },
+    "transitAccess": {
+      "comparable": 0,
+      "withReferences": 21
+    },
+    "visitorArrivals": {
+      "comparable": 0,
+      "withReferences": 7
+    },
+    "iccaMeetings": {
+      "comparable": 1,
+      "withReferences": 21
+    },
+    "portTeu": {
+      "comparable": 5,
+      "withReferences": 6
+    },
+    "pm25": {
+      "comparable": 21,
+      "withReferences": 0
+    }
+  },
+  "components": [
+    {
+      "key": "hospitalityLuxury",
+      "weight": 0.27,
+      "coverage": 1,
+      "components": [
+        {
+          "id": "ultraLuxuryBrands",
+          "label": "Ultra-luxury hotel brands",
+          "weight": 0.35,
+          "fields": [
+            "hospitality.brands.aman",
+            "hospitality.brands.fourSeasons",
+            "hospitality.brands.mandarinOriental",
+            "hospitality.brands.rosewood",
+            "hospitality.brands.peninsula",
+            "hospitality.brands.raffles",
+            "hospitality.brands.stRegis",
+            "hospitality.brands.waldorfAstoria",
+            "hospitality.brands.bulgari",
+            "hospitality.brands.capella",
+            "hospitality.brands.belmond",
+            "hospitality.brands.jumeirah",
+            "hospitality.brands.ritzCarlton",
+            "hospitality.brands.dorchesterCollection",
+            "hospitality.brands.maybourne",
+            "hospitality.brands.oetkerCollection",
+            "hospitality.brands.aubergeResorts",
+            "hospitality.brands.oneAndOnly",
+            "hospitality.brands.sixSenses",
+            "hospitality.brands.oberoi",
+            "hospitality.brands.leela",
+            "hospitality.brands.signiel",
+            "hospitality.brands.shilla",
+            "hospitality.brands.mulia",
+            "hospitality.brands.hoshinoya",
+            "hospitality.brands.upperHouse",
+            "hospitality.brands.lxr",
+            "hospitality.brands.ritzCarltonReserve",
+            "hospitality.brands.orientExpress"
+          ],
+          "rule": "Brands with an operating hotel in the metro, out of 29 tracked. Linear to a fixed 29 brands, so adding a brand to the list changes no other metro’s score. Requires resolved evidence for all 29 portfolios.",
+          "observed": 21,
+          "period": null,
+          "reason": null
+        },
+        {
+          "id": "premiumBrands",
+          "label": "Premium hotel brands",
+          "weight": 0.15,
+          "fields": [
+            "hospitality.brands.parkHyatt",
+            "hospitality.brands.grandHyatt",
+            "hospitality.brands.andaz",
+            "hospitality.brands.jwMarriott",
+            "hospitality.brands.edition",
+            "hospitality.brands.wHotels",
+            "hospitality.brands.conrad",
+            "hospitality.brands.fairmont",
+            "hospitality.brands.interContinental",
+            "hospitality.brands.sofitelLegend",
+            "hospitality.brands.banyanTree",
+            "hospitality.brands.kempinski",
+            "hospitality.brands.shangriLa",
+            "hospitality.brands.langham",
+            "hospitality.brands.regent",
+            "hospitality.brands.luxuryCollection",
+            "hospitality.brands.autographCollection",
+            "hospitality.brands.nobuHotel",
+            "hospitality.brands.viceroy",
+            "hospitality.brands.thompson",
+            "hospitality.brands.alila",
+            "hospitality.brands.standardHotels",
+            "hospitality.brands.sls",
+            "hospitality.brands.taj",
+            "hospitality.brands.anantara",
+            "hospitality.brands.sofitel",
+            "hospitality.brands.panPacific",
+            "hospitality.brands.janu"
+          ],
+          "rule": "Brands with an operating hotel in the metro, out of 28 tracked. Linear to a fixed 28 brands, so adding a brand to the list changes no other metro’s score. Requires resolved evidence for all 28 portfolios.",
+          "observed": 21,
+          "period": null,
+          "reason": null
+        },
+        {
+          "id": "hospitality.luxuryHotelCount",
+          "label": "Tracked luxury hotels",
+          "weight": 0.3,
+          "fields": [
+            "hospitality.luxuryHotelCount"
+          ],
+          "rule": "Operating properties across the 57 tracked brands, counted once. Log scale with a cap of 50.",
+          "observed": 21,
+          "period": null,
+          "reason": null
+        },
+        {
+          "id": "hospitality.ultraLuxuryHotelCount",
+          "label": "Tracked ultra-luxury hotels",
+          "weight": 0.2,
+          "fields": [
+            "hospitality.ultraLuxuryHotelCount"
+          ],
+          "rule": "Operating properties across the 29 tracked ultra-luxury brands, counted once. Log scale with a cap of 15.",
+          "observed": 21,
+          "period": null,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "key": "economicCommand",
+      "weight": 0.18,
+      "coverage": 1,
+      "components": [
+        {
+          "id": "economy.gawcClassification",
+          "label": "GaWC global city classification",
+          "weight": 0.4,
+          "fields": [
+            "economy.gawcClassification"
+          ],
+          "rule": "Published class from Sufficiency (1/12) through Alpha++ (12/12).",
+          "observed": 21,
+          "period": 2026,
+          "reason": null
+        },
+        {
+          "id": "metropolitanOutput",
+          "label": "Metropolitan economic output",
+          "weight": 0.25,
+          "fields": [
+            "economy.metroGdp",
+            "economy.metroGdpPerCapita"
+          ],
+          "rule": "One output component. Average the log-scaled GDP (Int$100B scale, Int$2T cap) and the linear per-capita GDP (Int$100,000 cap). Use the same estimate and coverage for both.",
+          "observed": 21,
+          "period": 2024,
+          "reason": null
+        },
+        {
+          "id": "economy.globalHQPresence",
+          "label": "Global 500 headquarters",
+          "weight": 0.25,
+          "fields": [
+            "economy.globalHQPresence"
+          ],
+          "rule": "Fortune Global 500 headquarters matched to the metro. Log scale with a cap of 30. Zero requires a completed absence check.",
+          "observed": 21,
+          "period": null,
+          "reason": null
+        },
+        {
+          "id": "economy.financialCenterTier",
+          "label": "Financial centre rank (GFCI)",
+          "weight": 0.1,
+          "fields": [
+            "economy.financialCenterTier"
+          ],
+          "rule": "GFCI 40 rank of the matched financial centre. Log scale from rank 10 (100) to one place past the last of the 117 ranked centres (0). A metro with no ranked centre scores zero.",
+          "observed": 21,
+          "period": null,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "key": "connectivity",
+      "weight": 0.14,
+      "coverage": 1,
+      "components": [
+        {
+          "id": "connectivity.internationalAirDestinations",
+          "label": "International air destinations",
+          "weight": 0.45,
+          "fields": [
+            "connectivity.internationalAirDestinations"
+          ],
+          "rule": "Linear, capped at 200 destination cities.",
+          "observed": 21,
+          "period": 2026,
+          "reason": null
+        },
+        {
+          "id": "connectivity.airportPassengerTier",
+          "label": "Airport passenger volume",
+          "weight": 0.25,
+          "fields": [
+            "connectivity.airportPassengerTier"
+          ],
+          "rule": "Annual passengers at in-boundary scheduled airports in the latest full year. Log scale with a 10 million unit and a cap of 100 million. The tier is a label only.",
+          "observed": 21,
+          "period": null,
+          "reason": null
+        },
+        {
+          "id": "connectivity.highSpeedRail",
+          "label": "Operating high-speed rail",
+          "weight": 0.3,
+          "fields": [
+            "connectivity.highSpeedRail"
+          ],
+          "rule": "Published in-service high-speed rail.",
+          "observed": 21,
+          "period": null,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "key": "skylineArchitecture",
+      "weight": 0.13,
+      "coverage": 1,
+      "components": [
+        {
+          "id": "skyline.buildings150m",
+          "label": "Completed buildings 150 m+",
+          "weight": 0.5,
+          "fields": [
+            "skyline.buildings150m"
+          ],
+          "rule": "Completed buildings at least 150 m tall inside the functional boundary. Log scale with a cap of 250.",
+          "observed": 21,
+          "period": null,
+          "reason": null
+        },
+        {
+          "id": "skyline.buildings200m",
+          "label": "Completed buildings 200 m+",
+          "weight": 0.3,
+          "fields": [
+            "skyline.buildings200m"
+          ],
+          "rule": "Completed buildings at least 200 m tall inside the functional boundary. Log scale with a cap of 100.",
+          "observed": 21,
+          "period": null,
+          "reason": null
+        },
+        {
+          "id": "skyline.buildings300m",
+          "label": "Completed supertall buildings (300 m+)",
+          "weight": 0.2,
+          "fields": [
+            "skyline.buildings300m"
+          ],
+          "rule": "Completed buildings at least 300 m tall inside the functional boundary. Log scale with a cap of 10.",
+          "observed": 21,
+          "period": null,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "key": "governanceInstitutions",
+      "weight": 0.1,
+      "coverage": 1,
+      "components": [
+        {
+          "id": "governance.diplomaticNetworks",
+          "label": "Foreign diplomatic networks",
+          "weight": 1,
+          "fields": [
+            "governance.diplomaticNetworks"
+          ],
+          "rule": "Lowy Global Diplomacy Index networks with at least one resident post (embassy, consulate, multilateral mission or office) in the functional area, as a share of the 66 tracked. Capital status does not add points.",
+          "observed": 21,
+          "period": null,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "key": "cultureTourism",
+      "weight": 0.08,
+      "coverage": 1,
+      "components": [
+        {
+          "id": "culture.unescoSites",
+          "label": "Cultural World Heritage properties",
+          "weight": 0.5,
+          "fields": [
+            "culture.unescoSites"
+          ],
+          "rule": "Distinct cultural World Heritage properties with a listed location inside the functional area. Log scale with a cap of 5. A documented absence scores zero.",
+          "observed": 21,
+          "period": null,
+          "reason": null
+        },
+        {
+          "id": "events.olympicHostOrCandidateHistory",
+          "label": "Olympic host",
+          "weight": 0.25,
+          "fields": [
+            "events.olympicHostOrCandidateHistory"
+          ],
+          "rule": "Host city of a Summer or Winter Games held or awarded in the IOC record for the 1896–2034 editions. An unsuccessful or withdrawn candidature stays in the register and scores zero.",
+          "observed": 21,
+          "period": null,
+          "reason": null
+        },
+        {
+          "id": "events.worldCupHostHistory",
+          "label": "FIFA World Cup host",
+          "weight": 0.25,
+          "fields": [
+            "events.worldCupHostHistory"
+          ],
+          "rule": "Match venue at a completed senior FIFA men’s or women’s World Cup.",
+          "observed": 21,
+          "period": null,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "key": "knowledgeInnovation",
+      "weight": 0.07,
+      "coverage": 1,
+      "components": [
+        {
+          "id": "knowledge.universityTier",
+          "label": "Highest-ranked university",
+          "weight": 0.55,
+          "fields": [
+            "knowledge.universityTier"
+          ],
+          "rule": "Best QS world rank among in-area institutions. Log scale from rank 10 (100) to rank 1,000 (0). A banded rank uses the middle of the band.",
+          "observed": 21,
+          "period": null,
+          "reason": null
+        },
+        {
+          "id": "knowledge.majorResearchCluster",
+          "label": "Research and innovation cluster",
+          "weight": 0.3,
+          "fields": [
+            "knowledge.majorResearchCluster"
+          ],
+          "rule": "WIPO innovation-cluster rank. Log scale from rank 1 (100) to rank 100 (0). A metro without a top-100 cluster scores zero.",
+          "observed": 21,
+          "period": null,
+          "reason": null
+        },
+        {
+          "id": "economy.startupEcosystemTier",
+          "label": "Startup ecosystem",
+          "weight": 0.15,
+          "fields": [
+            "economy.startupEcosystemTier"
+          ],
+          "rule": "StartupBlink world rank. Log scale from rank 10 (100) to rank 1,000 (0).",
+          "observed": 21,
+          "period": null,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "key": "urbanQualityPublicRealm",
+      "weight": 0.03,
+      "coverage": 1,
+      "components": [
+        {
+          "id": "urbanQuality.annualPm25",
+          "label": "Annual PM₂.₅ concentration",
+          "weight": 1,
+          "fields": [
+            "urbanQuality.annualPm25"
+          ],
+          "rule": "Lower is better. Linear from 100 at 5 µg/m³ to 0 at 80 µg/m³.",
+          "observed": 21,
+          "period": 2024,
+          "reason": null
+        }
+      ]
+    }
+  ],
+  "candidateCompleteness": [
+    {
+      "metroId": "tokyo",
+      "recorded": 119,
+      "required": 119,
+      "ratio": 1,
+      "eligible": true,
+      "releaseCohort": true,
+      "missing": []
+    },
+    {
+      "metroId": "delhi",
+      "recorded": 119,
+      "required": 119,
+      "ratio": 1,
+      "eligible": true,
+      "releaseCohort": true,
+      "missing": []
+    },
+    {
+      "metroId": "jakarta",
+      "recorded": 119,
+      "required": 119,
+      "ratio": 1,
+      "eligible": true,
+      "releaseCohort": true,
+      "missing": []
+    },
+    {
+      "metroId": "shanghai",
+      "recorded": 119,
+      "required": 119,
+      "ratio": 1,
+      "eligible": true,
+      "releaseCohort": true,
+      "missing": []
+    },
+    {
+      "metroId": "cairo",
+      "recorded": 119,
+      "required": 119,
+      "ratio": 1,
+      "eligible": true,
+      "releaseCohort": true,
+      "missing": []
+    },
+    {
+      "metroId": "manila",
+      "recorded": 119,
+      "required": 119,
+      "ratio": 1,
+      "eligible": true,
+      "releaseCohort": true,
+      "missing": []
+    },
+    {
+      "metroId": "seoul",
+      "recorded": 119,
+      "required": 119,
+      "ratio": 1,
+      "eligible": true,
+      "releaseCohort": true,
+      "missing": []
+    },
+    {
+      "metroId": "kolkata",
+      "recorded": 119,
+      "required": 119,
+      "ratio": 1,
+      "eligible": true,
+      "releaseCohort": true,
+      "missing": []
+    },
+    {
+      "metroId": "dhaka",
+      "recorded": 119,
+      "required": 119,
+      "ratio": 1,
+      "eligible": true,
+      "releaseCohort": true,
+      "missing": []
+    },
+    {
+      "metroId": "mumbai",
+      "recorded": 119,
+      "required": 119,
+      "ratio": 1,
+      "eligible": true,
+      "releaseCohort": true,
+      "missing": []
+    },
+    {
+      "metroId": "karachi",
+      "recorded": 118,
+      "required": 119,
+      "ratio": 0.9915966386554622,
+      "eligible": true,
+      "releaseCohort": true,
+      "missing": []
+    },
+    {
+      "metroId": "beijing",
+      "recorded": 119,
+      "required": 119,
+      "ratio": 1,
+      "eligible": true,
+      "releaseCohort": true,
+      "missing": []
+    },
+    {
+      "metroId": "sao-paulo",
+      "recorded": 119,
+      "required": 119,
+      "ratio": 1,
+      "eligible": true,
+      "releaseCohort": true,
+      "missing": []
+    },
+    {
+      "metroId": "new-york",
+      "recorded": 119,
+      "required": 119,
+      "ratio": 1,
+      "eligible": true,
+      "releaseCohort": true,
+      "missing": []
+    },
+    {
+      "metroId": "bangkok",
+      "recorded": 119,
+      "required": 119,
+      "ratio": 1,
+      "eligible": true,
+      "releaseCohort": true,
+      "missing": []
+    },
+    {
+      "metroId": "mexico-city",
+      "recorded": 119,
+      "required": 119,
+      "ratio": 1,
+      "eligible": true,
+      "releaseCohort": true,
+      "missing": []
+    },
+    {
+      "metroId": "moscow",
+      "recorded": 119,
+      "required": 119,
+      "ratio": 1,
+      "eligible": true,
+      "releaseCohort": true,
+      "missing": []
+    },
+    {
+      "metroId": "lahore",
+      "recorded": 119,
+      "required": 119,
+      "ratio": 1,
+      "eligible": true,
+      "releaseCohort": true,
+      "missing": []
+    },
+    {
+      "metroId": "guangzhou",
+      "recorded": 119,
+      "required": 119,
+      "ratio": 1,
+      "eligible": true,
+      "releaseCohort": true,
+      "missing": []
+    },
+    {
+      "metroId": "los-angeles",
+      "recorded": 119,
+      "required": 119,
+      "ratio": 1,
+      "eligible": true,
+      "releaseCohort": true,
+      "missing": []
+    },
+    {
+      "metroId": "warsaw",
+      "recorded": 119,
+      "required": 119,
+      "ratio": 1,
+      "eligible": true,
+      "releaseCohort": true,
+      "missing": []
+    }
+  ],
+  "rankings": [
+    {
+      "rank": 1,
+      "metroId": "new-york",
+      "name": "New York",
+      "fuaId": 7244,
+      "score": 80.94192284894477,
+      "categories": [
+        {
+          "key": "hospitalityLuxury",
+          "points": 62.742984860109345,
+          "contribution": 16.940605912229525
+        },
+        {
+          "key": "economicCommand",
+          "points": 94.49358788985779,
+          "contribution": 17.0088458201744
+        },
+        {
+          "key": "connectivity",
+          "points": 84.925,
+          "contribution": 11.8895
+        },
+        {
+          "key": "skylineArchitecture",
+          "points": 100,
+          "contribution": 13
+        },
+        {
+          "key": "governanceInstitutions",
+          "points": 98.48484848484848,
+          "contribution": 9.84848484848485
+        },
+        {
+          "key": "cultureTourism",
+          "points": 55.65735963827292,
+          "contribution": 4.4525887710618335
+        },
+        {
+          "key": "knowledgeInnovation",
+          "points": 69.90314687134752,
+          "contribution": 4.893220280994327
+        },
+        {
+          "key": "urbanQualityPublicRealm",
+          "points": 96.95590719999414,
+          "contribution": 2.908677215999824
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "metroId": "tokyo",
+      "name": "Tokyo",
+      "fuaId": 5129,
+      "score": 76.77376307426587,
+      "categories": [
+        {
+          "key": "hospitalityLuxury",
+          "points": 58.92171173846468,
+          "contribution": 15.908862169385465
+        },
+        {
+          "key": "economicCommand",
+          "points": 90.71723572462528,
+          "contribution": 16.32910243043255
+        },
+        {
+          "key": "connectivity",
+          "points": 78.175,
+          "contribution": 10.944500000000001
+        },
+        {
+          "key": "skylineArchitecture",
+          "points": 79.44975391049564,
+          "contribution": 10.328468008364434
+        },
+        {
+          "key": "governanceInstitutions",
+          "points": 95.45454545454545,
+          "contribution": 9.545454545454545
+        },
+        {
+          "key": "cultureTourism",
+          "points": 69.34264036172708,
+          "contribution": 5.5474112289381665
+        },
+        {
+          "key": "knowledgeInnovation",
+          "points": 78.37569822951028,
+          "contribution": 5.48629887606572
+        },
+        {
+          "key": "urbanQualityPublicRealm",
+          "points": 89.45552718749965,
+          "contribution": 2.6836658156249897
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "metroId": "seoul",
+      "name": "Seoul",
+      "fuaId": 94,
+      "score": 73.5985850283534,
+      "categories": [
+        {
+          "key": "hospitalityLuxury",
+          "points": 42.3711138932286,
+          "contribution": 11.440200751171723
+        },
+        {
+          "key": "economicCommand",
+          "points": 80.05970113954615,
+          "contribution": 14.410746205118306
+        },
+        {
+          "key": "connectivity",
+          "points": 87.5649802726413,
+          "contribution": 12.259097238169781
+        },
+        {
+          "key": "skylineArchitecture",
+          "points": 83.72115090257755,
+          "contribution": 10.883749617335083
+        },
+        {
+          "key": "governanceInstitutions",
+          "points": 93.93939393939394,
+          "contribution": 9.393939393939394
+        },
+        {
+          "key": "cultureTourism",
+          "points": 100,
+          "contribution": 8
+        },
+        {
+          "key": "knowledgeInnovation",
+          "points": 71.31367606051758,
+          "contribution": 4.991957324236231
+        },
+        {
+          "key": "urbanQualityPublicRealm",
+          "points": 73.96314994609612,
+          "contribution": 2.2188944983828836
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "metroId": "shanghai",
+      "name": "Shanghai",
+      "fuaId": 10097,
+      "score": 73.2968739674154,
+      "categories": [
+        {
+          "key": "hospitalityLuxury",
+          "points": 68.21982450415435,
+          "contribution": 18.419352616121675
+        },
+        {
+          "key": "economicCommand",
+          "points": 83.61593384735558,
+          "contribution": 15.050868092524004
+        },
+        {
+          "key": "connectivity",
+          "points": 76.6,
+          "contribution": 10.724
+        },
+        {
+          "key": "skylineArchitecture",
+          "points": 95.99423436400531,
+          "contribution": 12.479250467320691
+        },
+        {
+          "key": "governanceInstitutions",
+          "points": 74.24242424242425,
+          "contribution": 7.424242424242426
+        },
+        {
+          "key": "cultureTourism",
+          "points": 25,
+          "contribution": 2
+        },
+        {
+          "key": "knowledgeInnovation",
+          "points": 76.91596417504785,
+          "contribution": 5.38411749225335
+        },
+        {
+          "key": "urbanQualityPublicRealm",
+          "points": 60.501429165108114,
+          "contribution": 1.8150428749532432
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "metroId": "beijing",
+      "name": "Beijing",
+      "fuaId": 7704,
+      "score": 73.3371634186823,
+      "categories": [
+        {
+          "key": "hospitalityLuxury",
+          "points": 57.45685150754745,
+          "contribution": 15.513349907037812
+        },
+        {
+          "key": "economicCommand",
+          "points": 89.00267800064235,
+          "contribution": 16.02048204011562
+        },
+        {
+          "key": "connectivity",
+          "points": 69.551207606516,
+          "contribution": 9.73716906491224
+        },
+        {
+          "key": "skylineArchitecture",
+          "points": 69.84531254792495,
+          "contribution": 9.079890631230244
+        },
+        {
+          "key": "governanceInstitutions",
+          "points": 93.93939393939394,
+          "contribution": 9.393939393939394
+        },
+        {
+          "key": "cultureTourism",
+          "points": 75,
+          "contribution": 6
+        },
+        {
+          "key": "knowledgeInnovation",
+          "points": 87.83565794164255,
+          "contribution": 6.148496055914979
+        },
+        {
+          "key": "urbanQualityPublicRealm",
+          "points": 48.12787751773374,
+          "contribution": 1.4438363255320121
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "metroId": "los-angeles",
+      "name": "Los Angeles",
+      "fuaId": 1642,
+      "score": 64.18766996330213,
+      "categories": [
+        {
+          "key": "hospitalityLuxury",
+          "points": 63.773383193241315,
+          "contribution": 17.218813462175156
+        },
+        {
+          "key": "economicCommand",
+          "points": 75.42853775488827,
+          "contribution": 13.577136795879888
+        },
+        {
+          "key": "connectivity",
+          "points": 41.425,
+          "contribution": 5.7995
+        },
+        {
+          "key": "skylineArchitecture",
+          "points": 58.228141403033945,
+          "contribution": 7.5696583823944135
+        },
+        {
+          "key": "governanceInstitutions",
+          "points": 59.09090909090909,
+          "contribution": 5.90909090909091
+        },
+        {
+          "key": "cultureTourism",
+          "points": 69.34264036172708,
+          "contribution": 5.5474112289381665
+        },
+        {
+          "key": "knowledgeInnovation",
+          "points": 83.81228130928564,
+          "contribution": 5.866859691649995
+        },
+        {
+          "key": "urbanQualityPublicRealm",
+          "points": 89.97331643912013,
+          "contribution": 2.699199493173604
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "metroId": "bangkok",
+      "name": "Bangkok",
+      "fuaId": 1894,
+      "score": 57.90067214572109,
+      "categories": [
+        {
+          "key": "hospitalityLuxury",
+          "points": 62.24460922544891,
+          "contribution": 16.80604449087121
+        },
+        {
+          "key": "economicCommand",
+          "points": 54.404973906549536,
+          "contribution": 9.792895303178916
+        },
+        {
+          "key": "connectivity",
+          "points": 54.84321849533616,
+          "contribution": 7.678050589347063
+        },
+        {
+          "key": "skylineArchitecture",
+          "points": 82.56543482960039,
+          "contribution": 10.733506527848052
+        },
+        {
+          "key": "governanceInstitutions",
+          "points": 87.87878787878788,
+          "contribution": 8.787878787878787
+        },
+        {
+          "key": "cultureTourism",
+          "points": 0,
+          "contribution": 0
+        },
+        {
+          "key": "knowledgeInnovation",
+          "points": 26.9196618823534,
+          "contribution": 1.8843763317647382
+        },
+        {
+          "key": "urbanQualityPublicRealm",
+          "points": 73.93067049441053,
+          "contribution": 2.217920114832316
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "metroId": "guangzhou",
+      "name": "Guangzhou",
+      "fuaId": 9711,
+      "score": 55.65683805054441,
+      "categories": [
+        {
+          "key": "hospitalityLuxury",
+          "points": 44.326835881084804,
+          "contribution": 11.968245687892898
+        },
+        {
+          "key": "economicCommand",
+          "points": 70.03039903527446,
+          "contribution": 12.605471826349401
+        },
+        {
+          "key": "connectivity",
+          "points": 31.421186617092758,
+          "contribution": 4.3989661263929865
+        },
+        {
+          "key": "skylineArchitecture",
+          "points": 97.29038573988612,
+          "contribution": 12.647750146185196
+        },
+        {
+          "key": "governanceInstitutions",
+          "points": 62.121212121212125,
+          "contribution": 6.212121212121213
+        },
+        {
+          "key": "cultureTourism",
+          "points": 25,
+          "contribution": 2
+        },
+        {
+          "key": "knowledgeInnovation",
+          "points": 55.810433008750174,
+          "contribution": 3.9067303106125126
+        },
+        {
+          "key": "urbanQualityPublicRealm",
+          "points": 63.91842469967366,
+          "contribution": 1.9175527409902096
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "metroId": "jakarta",
+      "name": "Jakarta",
+      "fuaId": 4897,
+      "score": 54.676702698486466,
+      "categories": [
+        {
+          "key": "hospitalityLuxury",
+          "points": 50.600433488950976,
+          "contribution": 13.662117042016764
+        },
+        {
+          "key": "economicCommand",
+          "points": 56.74275226812097,
+          "contribution": 10.213695408261774
+        },
+        {
+          "key": "connectivity",
+          "points": 60.248659140136276,
+          "contribution": 8.434812279619079
+        },
+        {
+          "key": "skylineArchitecture",
+          "points": 78.41303240697246,
+          "contribution": 10.19369421290642
+        },
+        {
+          "key": "governanceInstitutions",
+          "points": 83.33333333333334,
+          "contribution": 8.333333333333334
+        },
+        {
+          "key": "cultureTourism",
+          "points": 0,
+          "contribution": 0
+        },
+        {
+          "key": "knowledgeInnovation",
+          "points": 30.882727851603335,
+          "contribution": 2.1617909496122336
+        },
+        {
+          "key": "urbanQualityPublicRealm",
+          "points": 55.90864909122853,
+          "contribution": 1.677259472736856
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "metroId": "mexico-city",
+      "name": "Mexico City",
+      "fuaId": 5006,
+      "score": 50.248942022810645,
+      "categories": [
+        {
+          "key": "hospitalityLuxury",
+          "points": 36.94136442859292,
+          "contribution": 9.974168395720088
+        },
+        {
+          "key": "economicCommand",
+          "points": 56.17650976789245,
+          "contribution": 10.111771758220641
+        },
+        {
+          "key": "connectivity",
+          "points": 30.523342879498664,
+          "contribution": 4.273268003129814
+        },
+        {
+          "key": "skylineArchitecture",
+          "points": 46.87780851093422,
+          "contribution": 6.094115106421449
+        },
+        {
+          "key": "governanceInstitutions",
+          "points": 72.72727272727273,
+          "contribution": 7.272727272727273
+        },
+        {
+          "key": "cultureTourism",
+          "points": 100,
+          "contribution": 8
+        },
+        {
+          "key": "knowledgeInnovation",
+          "points": 33.36011803188058,
+          "contribution": 2.335208262231641
+        },
+        {
+          "key": "urbanQualityPublicRealm",
+          "points": 72.92277414532474,
+          "contribution": 2.187683224359742
+        }
+      ]
+    },
+    {
+      "rank": 11,
+      "metroId": "mumbai",
+      "name": "Mumbai",
+      "fuaId": 7163,
+      "score": 49.818040735538936,
+      "categories": [
+        {
+          "key": "hospitalityLuxury",
+          "points": 42.77660276099744,
+          "contribution": 11.54968274546931
+        },
+        {
+          "key": "economicCommand",
+          "points": 64.14216350369125,
+          "contribution": 11.545589430664425
+        },
+        {
+          "key": "connectivity",
+          "points": 30.687926723869637,
+          "contribution": 4.29630974134175
+        },
+        {
+          "key": "skylineArchitecture",
+          "points": 75.0768938209321,
+          "contribution": 9.759996196721174
+        },
+        {
+          "key": "governanceInstitutions",
+          "points": 56.060606060606055,
+          "contribution": 5.6060606060606055
+        },
+        {
+          "key": "cultureTourism",
+          "points": 30.65735963827292,
+          "contribution": 2.4525887710618335
+        },
+        {
+          "key": "knowledgeInnovation",
+          "points": 42.411939204127776,
+          "contribution": 2.9688357442889446
+        },
+        {
+          "key": "urbanQualityPublicRealm",
+          "points": 54.63258333102993,
+          "contribution": 1.6389774999308977
+        }
+      ]
+    },
+    {
+      "rank": 12,
+      "metroId": "moscow",
+      "name": "Moscow",
+      "fuaId": 2262,
+      "score": 49.38458179911156,
+      "categories": [
+        {
+          "key": "hospitalityLuxury",
+          "points": 0,
+          "contribution": 0
+        },
+        {
+          "key": "economicCommand",
+          "points": 41.26318601082356,
+          "contribution": 7.427373481948241
+        },
+        {
+          "key": "connectivity",
+          "points": 73.01716383613655,
+          "contribution": 10.222402937059117
+        },
+        {
+          "key": "skylineArchitecture",
+          "points": 77.4260605555886,
+          "contribution": 10.06538787222652
+        },
+        {
+          "key": "governanceInstitutions",
+          "points": 92.42424242424242,
+          "contribution": 9.242424242424242
+        },
+        {
+          "key": "cultureTourism",
+          "points": 88.68528072345416,
+          "contribution": 7.094822457876333
+        },
+        {
+          "key": "knowledgeInnovation",
+          "points": 40.75038039983738,
+          "contribution": 2.8525266279886172
+        },
+        {
+          "key": "urbanQualityPublicRealm",
+          "points": 82.6548059862828,
+          "contribution": 2.4796441795884836
+        }
+      ]
+    },
+    {
+      "rank": 13,
+      "metroId": "delhi",
+      "name": "Delhi",
+      "fuaId": 7466,
+      "score": 44.98259914927348,
+      "categories": [
+        {
+          "key": "hospitalityLuxury",
+          "points": 39.21543173434756,
+          "contribution": 10.588166568273842
+        },
+        {
+          "key": "economicCommand",
+          "points": 53.06214250301612,
+          "contribution": 9.551185650542902
+        },
+        {
+          "key": "connectivity",
+          "points": 38.41349323322821,
+          "contribution": 5.37788905265195
+        },
+        {
+          "key": "skylineArchitecture",
+          "points": 25.089243839215825,
+          "contribution": 3.2616016990980574
+        },
+        {
+          "key": "governanceInstitutions",
+          "points": 96.96969696969697,
+          "contribution": 9.696969696969697
+        },
+        {
+          "key": "cultureTourism",
+          "points": 38.685280723454156,
+          "contribution": 3.0948224578763326
+        },
+        {
+          "key": "knowledgeInnovation",
+          "points": 48.74234319801005,
+          "contribution": 3.411964023860704
+        },
+        {
+          "key": "urbanQualityPublicRealm",
+          "points": 0,
+          "contribution": 0
+        }
+      ]
+    },
+    {
+      "rank": 14,
+      "metroId": "warsaw",
+      "name": "Warsaw",
+      "fuaId": 3222,
+      "score": 44.58231253192418,
+      "categories": [
+        {
+          "key": "hospitalityLuxury",
+          "points": 23.732846761742266,
+          "contribution": 6.407868625670412
+        },
+        {
+          "key": "economicCommand",
+          "points": 53.28180366057674,
+          "contribution": 9.590724658903813
+        },
+        {
+          "key": "connectivity",
+          "points": 67.534108583241,
+          "contribution": 9.45477520165374
+        },
+        {
+          "key": "skylineArchitecture",
+          "points": 40.124155609296906,
+          "contribution": 5.216140229208598
+        },
+        {
+          "key": "governanceInstitutions",
+          "points": 81.81818181818183,
+          "contribution": 8.181818181818183
+        },
+        {
+          "key": "cultureTourism",
+          "points": 19.342640361727078,
+          "contribution": 1.5474112289381663
+        },
+        {
+          "key": "knowledgeInnovation",
+          "points": 23.356068398252265,
+          "contribution": 1.6349247878776587
+        },
+        {
+          "key": "urbanQualityPublicRealm",
+          "points": 84.95498726178697,
+          "contribution": 2.548649617853609
+        }
+      ]
+    },
+    {
+      "rank": 15,
+      "metroId": "manila",
+      "name": "Manila",
+      "fuaId": 2845,
+      "score": 42.412544904670504,
+      "categories": [
+        {
+          "key": "hospitalityLuxury",
+          "points": 34.59530595033848,
+          "contribution": 9.34073260659139
+        },
+        {
+          "key": "economicCommand",
+          "points": 37.05994544349936,
+          "contribution": 6.6707901798298845
+        },
+        {
+          "key": "connectivity",
+          "points": 32.7507664855043,
+          "contribution": 4.585107307970603
+        },
+        {
+          "key": "skylineArchitecture",
+          "points": 68.92935254996837,
+          "contribution": 8.96081583149589
+        },
+        {
+          "key": "governanceInstitutions",
+          "points": 78.78787878787878,
+          "contribution": 7.878787878787879
+        },
+        {
+          "key": "cultureTourism",
+          "points": 19.342640361727078,
+          "contribution": 1.5474112289381663
+        },
+        {
+          "key": "knowledgeInnovation",
+          "points": 17.762893262803697,
+          "contribution": 1.2434025283962589
+        },
+        {
+          "key": "urbanQualityPublicRealm",
+          "points": 72.84991142201449,
+          "contribution": 2.1854973426604345
+        }
+      ]
+    },
+    {
+      "rank": 16,
+      "metroId": "sao-paulo",
+      "name": "São Paulo",
+      "fuaId": 6567,
+      "score": 38.9845225575231,
+      "categories": [
+        {
+          "key": "hospitalityLuxury",
+          "points": 27.328841531357895,
+          "contribution": 7.378787213466632
+        },
+        {
+          "key": "economicCommand",
+          "points": 55.750693426148615,
+          "contribution": 10.03512481670675
+        },
+        {
+          "key": "connectivity",
+          "points": 33.37281311746576,
+          "contribution": 4.672193836445207
+        },
+        {
+          "key": "skylineArchitecture",
+          "points": 33.98833405670483,
+          "contribution": 4.418483427371628
+        },
+        {
+          "key": "governanceInstitutions",
+          "points": 51.515151515151516,
+          "contribution": 5.151515151515152
+        },
+        {
+          "key": "cultureTourism",
+          "points": 25,
+          "contribution": 2
+        },
+        {
+          "key": "knowledgeInnovation",
+          "points": 40.88955436014039,
+          "contribution": 2.8622688052098275
+        },
+        {
+          "key": "urbanQualityPublicRealm",
+          "points": 82.20497689359686,
+          "contribution": 2.466149306807906
+        }
+      ]
+    },
+    {
+      "rank": 17,
+      "metroId": "cairo",
+      "name": "Cairo",
+      "fuaId": 3981,
+      "score": 36.75972139219835,
+      "categories": [
+        {
+          "key": "hospitalityLuxury",
+          "points": 40.56709195218693,
+          "contribution": 10.953114827090472
+        },
+        {
+          "key": "economicCommand",
+          "points": 33.033817454875205,
+          "contribution": 5.946087141877537
+        },
+        {
+          "key": "connectivity",
+          "points": 41.335181772260356,
+          "contribution": 5.786925448116451
+        },
+        {
+          "key": "skylineArchitecture",
+          "points": 0,
+          "contribution": 0
+        },
+        {
+          "key": "governanceInstitutions",
+          "points": 87.87878787878788,
+          "contribution": 8.787878787878787
+        },
+        {
+          "key": "cultureTourism",
+          "points": 30.65735963827292,
+          "contribution": 2.4525887710618335
+        },
+        {
+          "key": "knowledgeInnovation",
+          "points": 20.617827083371765,
+          "contribution": 1.4432478958360238
+        },
+        {
+          "key": "urbanQualityPublicRealm",
+          "points": 46.32928401124158,
+          "contribution": 1.3898785203372475
+        }
+      ]
+    },
+    {
+      "rank": 18,
+      "metroId": "kolkata",
+      "name": "Kolkata",
+      "fuaId": 10452,
+      "score": 18.066107731993853,
+      "categories": [
+        {
+          "key": "hospitalityLuxury",
+          "points": 17.473371952142244,
+          "contribution": 4.7178104270784065
+        },
+        {
+          "key": "economicCommand",
+          "points": 20.531609581453623,
+          "contribution": 3.695689724661652
+        },
+        {
+          "key": "connectivity",
+          "points": 15.430279560452703,
+          "contribution": 2.160239138463379
+        },
+        {
+          "key": "skylineArchitecture",
+          "points": 26.204345352981697,
+          "contribution": 3.406564895887621
+        },
+        {
+          "key": "governanceInstitutions",
+          "points": 21.21212121212121,
+          "contribution": 2.121212121212121
+        },
+        {
+          "key": "cultureTourism",
+          "points": 0,
+          "contribution": 0
+        },
+        {
+          "key": "knowledgeInnovation",
+          "points": 10.259860036816033,
+          "contribution": 0.7181902025771224
+        },
+        {
+          "key": "urbanQualityPublicRealm",
+          "points": 41.546707403785064,
+          "contribution": 1.2464012221135519
+        }
+      ]
+    },
+    {
+      "rank": 19,
+      "metroId": "dhaka",
+      "name": "Dhaka",
+      "fuaId": 3705,
+      "score": 17.34914726778408,
+      "categories": [
+        {
+          "key": "hospitalityLuxury",
+          "points": 9.453887952570236,
+          "contribution": 2.552549747193964
+        },
+        {
+          "key": "economicCommand",
+          "points": 28.089178459521268,
+          "contribution": 5.056052122713828
+        },
+        {
+          "key": "connectivity",
+          "points": 16.104604183671917,
+          "contribution": 2.2546445857140687
+        },
+        {
+          "key": "skylineArchitecture",
+          "points": 9.941377664151592,
+          "contribution": 1.292379096339707
+        },
+        {
+          "key": "governanceInstitutions",
+          "points": 53.03030303030303,
+          "contribution": 5.303030303030304
+        },
+        {
+          "key": "cultureTourism",
+          "points": 0,
+          "contribution": 0
+        },
+        {
+          "key": "knowledgeInnovation",
+          "points": 12.721305897031566,
+          "contribution": 0.8904914127922098
+        },
+        {
+          "key": "urbanQualityPublicRealm",
+          "points": 0,
+          "contribution": 0
+        }
+      ]
+    },
+    {
+      "rank": 20,
+      "metroId": "karachi",
+      "name": "Karachi",
+      "fuaId": 2034,
+      "score": 12.268744937000726,
+      "categories": [
+        {
+          "key": "hospitalityLuxury",
+          "points": 0,
+          "contribution": 0
+        },
+        {
+          "key": "economicCommand",
+          "points": 28.861944858366922,
+          "contribution": 5.195150074506046
+        },
+        {
+          "key": "connectivity",
+          "points": 9.628548351020061,
+          "contribution": 1.3479967691428087
+        },
+        {
+          "key": "skylineArchitecture",
+          "points": 17.05033641631855,
+          "contribution": 2.216543734121412
+        },
+        {
+          "key": "governanceInstitutions",
+          "points": 24.242424242424242,
+          "contribution": 2.4242424242424243
+        },
+        {
+          "key": "cultureTourism",
+          "points": 0,
+          "contribution": 0
+        },
+        {
+          "key": "knowledgeInnovation",
+          "points": 5.9921306102907375,
+          "contribution": 0.41944914272035166
+        },
+        {
+          "key": "urbanQualityPublicRealm",
+          "points": 22.178759742256137,
+          "contribution": 0.6653627922676841
+        }
+      ]
+    },
+    {
+      "rank": 21,
+      "metroId": "lahore",
+      "name": "Lahore",
+      "fuaId": 6458,
+      "score": 8.9090621133724,
+      "categories": [
+        {
+          "key": "hospitalityLuxury",
+          "points": 0,
+          "contribution": 0
+        },
+        {
+          "key": "economicCommand",
+          "points": 24.651221293261578,
+          "contribution": 4.4372198327870835
+        },
+        {
+          "key": "connectivity",
+          "points": 10.106750506259457,
+          "contribution": 1.4149450708763243
+        },
+        {
+          "key": "skylineArchitecture",
+          "points": 0,
+          "contribution": 0
+        },
+        {
+          "key": "governanceInstitutions",
+          "points": 6.0606060606060606,
+          "contribution": 0.6060606060606061
+        },
+        {
+          "key": "cultureTourism",
+          "points": 19.342640361727078,
+          "contribution": 1.5474112289381663
+        },
+        {
+          "key": "knowledgeInnovation",
+          "points": 12.132973248303639,
+          "contribution": 0.8493081273812548
+        },
+        {
+          "key": "urbanQualityPublicRealm",
+          "points": 1.8039082442988579,
+          "contribution": 0.05411724732896574
+        }
+      ]
+    }
+  ]
+}

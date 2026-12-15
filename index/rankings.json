@@ -1,0 +1,1025 @@
+{
+  "modelVersion": "1.7.0",
+  "dataUpdated": "2026-12-15",
+  "scoredMetros": 21,
+  "weights": {
+    "hospitalityLuxury": 0.27,
+    "economicCommand": 0.18,
+    "connectivity": 0.14,
+    "skylineArchitecture": 0.13,
+    "governanceInstitutions": 0.1,
+    "cultureTourism": 0.08,
+    "knowledgeInnovation": 0.07,
+    "urbanQualityPublicRealm": 0.03
+  },
+  "rankings": [
+    {
+      "rank": 1,
+      "id": "new-york",
+      "name": "New York",
+      "country": "United States",
+      "fuaId": 7244,
+      "score": 80.9,
+      "scoreTwoDecimals": 80.94,
+      "selection": "population",
+      "populationRank": 14,
+      "metroPopulation": 20195429,
+      "categories": {
+        "hospitalityLuxury": {
+          "score": 62.7,
+          "points": 16.94
+        },
+        "economicCommand": {
+          "score": 94.5,
+          "points": 17.01
+        },
+        "connectivity": {
+          "score": 84.9,
+          "points": 11.89
+        },
+        "skylineArchitecture": {
+          "score": 100,
+          "points": 13
+        },
+        "governanceInstitutions": {
+          "score": 98.5,
+          "points": 9.85
+        },
+        "cultureTourism": {
+          "score": 55.7,
+          "points": 4.45
+        },
+        "knowledgeInnovation": {
+          "score": 69.9,
+          "points": 4.89
+        },
+        "urbanQualityPublicRealm": {
+          "score": 97,
+          "points": 2.91
+        }
+      },
+      "page": "https://mp.vstxx.com/metros/new-york/",
+      "data": "https://mp.vstxx.com/data/metros/new-york.json"
+    },
+    {
+      "rank": 2,
+      "id": "tokyo",
+      "name": "Tokyo",
+      "country": "Japan",
+      "fuaId": 5129,
+      "score": 76.8,
+      "scoreTwoDecimals": 76.77,
+      "selection": "population",
+      "populationRank": 1,
+      "metroPopulation": 36688233,
+      "categories": {
+        "hospitalityLuxury": {
+          "score": 58.9,
+          "points": 15.91
+        },
+        "economicCommand": {
+          "score": 90.7,
+          "points": 16.33
+        },
+        "connectivity": {
+          "score": 78.2,
+          "points": 10.94
+        },
+        "skylineArchitecture": {
+          "score": 79.4,
+          "points": 10.33
+        },
+        "governanceInstitutions": {
+          "score": 95.5,
+          "points": 9.55
+        },
+        "cultureTourism": {
+          "score": 69.3,
+          "points": 5.55
+        },
+        "knowledgeInnovation": {
+          "score": 78.4,
+          "points": 5.49
+        },
+        "urbanQualityPublicRealm": {
+          "score": 89.5,
+          "points": 2.68
+        }
+      },
+      "page": "https://mp.vstxx.com/metros/tokyo/",
+      "data": "https://mp.vstxx.com/data/metros/tokyo.json"
+    },
+    {
+      "rank": 3,
+      "id": "seoul",
+      "name": "Seoul",
+      "country": "South Korea",
+      "fuaId": 94,
+      "score": 73.6,
+      "scoreTwoDecimals": 73.6,
+      "selection": "population",
+      "populationRank": 7,
+      "metroPopulation": 25494310,
+      "categories": {
+        "hospitalityLuxury": {
+          "score": 42.4,
+          "points": 11.44
+        },
+        "economicCommand": {
+          "score": 80.1,
+          "points": 14.41
+        },
+        "connectivity": {
+          "score": 87.6,
+          "points": 12.26
+        },
+        "skylineArchitecture": {
+          "score": 83.7,
+          "points": 10.88
+        },
+        "governanceInstitutions": {
+          "score": 93.9,
+          "points": 9.39
+        },
+        "cultureTourism": {
+          "score": 100,
+          "points": 8
+        },
+        "knowledgeInnovation": {
+          "score": 71.3,
+          "points": 4.99
+        },
+        "urbanQualityPublicRealm": {
+          "score": 74,
+          "points": 2.22
+        }
+      },
+      "page": "https://mp.vstxx.com/metros/seoul/",
+      "data": "https://mp.vstxx.com/data/metros/seoul.json"
+    },
+    {
+      "rank": 4,
+      "id": "shanghai",
+      "name": "Shanghai",
+      "country": "China",
+      "fuaId": 10097,
+      "score": 73.3,
+      "scoreTwoDecimals": 73.3,
+      "selection": "population",
+      "populationRank": 4,
+      "metroPopulation": 32469512,
+      "categories": {
+        "hospitalityLuxury": {
+          "score": 68.2,
+          "points": 18.42
+        },
+        "economicCommand": {
+          "score": 83.6,
+          "points": 15.05
+        },
+        "connectivity": {
+          "score": 76.6,
+          "points": 10.72
+        },
+        "skylineArchitecture": {
+          "score": 96,
+          "points": 12.48
+        },
+        "governanceInstitutions": {
+          "score": 74.2,
+          "points": 7.42
+        },
+        "cultureTourism": {
+          "score": 25,
+          "points": 2
+        },
+        "knowledgeInnovation": {
+          "score": 76.9,
+          "points": 5.38
+        },
+        "urbanQualityPublicRealm": {
+          "score": 60.5,
+          "points": 1.82
+        }
+      },
+      "page": "https://mp.vstxx.com/metros/shanghai/",
+      "data": "https://mp.vstxx.com/data/metros/shanghai.json"
+    },
+    {
+      "rank": 4,
+      "id": "beijing",
+      "name": "Beijing",
+      "country": "China",
+      "fuaId": 7704,
+      "score": 73.3,
+      "scoreTwoDecimals": 73.34,
+      "selection": "population",
+      "populationRank": 12,
+      "metroPopulation": 21408968,
+      "categories": {
+        "hospitalityLuxury": {
+          "score": 57.5,
+          "points": 15.51
+        },
+        "economicCommand": {
+          "score": 89,
+          "points": 16.02
+        },
+        "connectivity": {
+          "score": 69.6,
+          "points": 9.74
+        },
+        "skylineArchitecture": {
+          "score": 69.8,
+          "points": 9.08
+        },
+        "governanceInstitutions": {
+          "score": 93.9,
+          "points": 9.39
+        },
+        "cultureTourism": {
+          "score": 75,
+          "points": 6
+        },
+        "knowledgeInnovation": {
+          "score": 87.8,
+          "points": 6.15
+        },
+        "urbanQualityPublicRealm": {
+          "score": 48.1,
+          "points": 1.44
+        }
+      },
+      "page": "https://mp.vstxx.com/metros/beijing/",
+      "data": "https://mp.vstxx.com/data/metros/beijing.json"
+    },
+    {
+      "rank": 6,
+      "id": "los-angeles",
+      "name": "Los Angeles",
+      "country": "United States",
+      "fuaId": 1642,
+      "score": 64.2,
+      "scoreTwoDecimals": 64.19,
+      "selection": "population",
+      "populationRank": 20,
+      "metroPopulation": 16763963,
+      "categories": {
+        "hospitalityLuxury": {
+          "score": 63.8,
+          "points": 17.22
+        },
+        "economicCommand": {
+          "score": 75.4,
+          "points": 13.58
+        },
+        "connectivity": {
+          "score": 41.4,
+          "points": 5.8
+        },
+        "skylineArchitecture": {
+          "score": 58.2,
+          "points": 7.57
+        },
+        "governanceInstitutions": {
+          "score": 59.1,
+          "points": 5.91
+        },
+        "cultureTourism": {
+          "score": 69.3,
+          "points": 5.55
+        },
+        "knowledgeInnovation": {
+          "score": 83.8,
+          "points": 5.87
+        },
+        "urbanQualityPublicRealm": {
+          "score": 90,
+          "points": 2.7
+        }
+      },
+      "page": "https://mp.vstxx.com/metros/los-angeles/",
+      "data": "https://mp.vstxx.com/data/metros/los-angeles.json"
+    },
+    {
+      "rank": 7,
+      "id": "bangkok",
+      "name": "Bangkok",
+      "country": "Thailand",
+      "fuaId": 1894,
+      "score": 57.9,
+      "scoreTwoDecimals": 57.9,
+      "selection": "population",
+      "populationRank": 15,
+      "metroPopulation": 19545879,
+      "categories": {
+        "hospitalityLuxury": {
+          "score": 62.2,
+          "points": 16.81
+        },
+        "economicCommand": {
+          "score": 54.4,
+          "points": 9.79
+        },
+        "connectivity": {
+          "score": 54.8,
+          "points": 7.68
+        },
+        "skylineArchitecture": {
+          "score": 82.6,
+          "points": 10.73
+        },
+        "governanceInstitutions": {
+          "score": 87.9,
+          "points": 8.79
+        },
+        "cultureTourism": {
+          "score": 0,
+          "points": 0
+        },
+        "knowledgeInnovation": {
+          "score": 26.9,
+          "points": 1.88
+        },
+        "urbanQualityPublicRealm": {
+          "score": 73.9,
+          "points": 2.22
+        }
+      },
+      "page": "https://mp.vstxx.com/metros/bangkok/",
+      "data": "https://mp.vstxx.com/data/metros/bangkok.json"
+    },
+    {
+      "rank": 8,
+      "id": "guangzhou",
+      "name": "Guangzhou",
+      "country": "China",
+      "fuaId": 9711,
+      "score": 55.7,
+      "scoreTwoDecimals": 55.66,
+      "selection": "population",
+      "populationRank": 19,
+      "metroPopulation": 17213111,
+      "categories": {
+        "hospitalityLuxury": {
+          "score": 44.3,
+          "points": 11.97
+        },
+        "economicCommand": {
+          "score": 70,
+          "points": 12.61
+        },
+        "connectivity": {
+          "score": 31.4,
+          "points": 4.4
+        },
+        "skylineArchitecture": {
+          "score": 97.3,
+          "points": 12.65
+        },
+        "governanceInstitutions": {
+          "score": 62.1,
+          "points": 6.21
+        },
+        "cultureTourism": {
+          "score": 25,
+          "points": 2
+        },
+        "knowledgeInnovation": {
+          "score": 55.8,
+          "points": 3.91
+        },
+        "urbanQualityPublicRealm": {
+          "score": 63.9,
+          "points": 1.92
+        }
+      },
+      "page": "https://mp.vstxx.com/metros/guangzhou/",
+      "data": "https://mp.vstxx.com/data/metros/guangzhou.json"
+    },
+    {
+      "rank": 9,
+      "id": "jakarta",
+      "name": "Jakarta",
+      "country": "Indonesia",
+      "fuaId": 4897,
+      "score": 54.7,
+      "scoreTwoDecimals": 54.68,
+      "selection": "population",
+      "populationRank": 3,
+      "metroPopulation": 34839180,
+      "categories": {
+        "hospitalityLuxury": {
+          "score": 50.6,
+          "points": 13.66
+        },
+        "economicCommand": {
+          "score": 56.7,
+          "points": 10.21
+        },
+        "connectivity": {
+          "score": 60.2,
+          "points": 8.43
+        },
+        "skylineArchitecture": {
+          "score": 78.4,
+          "points": 10.19
+        },
+        "governanceInstitutions": {
+          "score": 83.3,
+          "points": 8.33
+        },
+        "cultureTourism": {
+          "score": 0,
+          "points": 0
+        },
+        "knowledgeInnovation": {
+          "score": 30.9,
+          "points": 2.16
+        },
+        "urbanQualityPublicRealm": {
+          "score": 55.9,
+          "points": 1.68
+        }
+      },
+      "page": "https://mp.vstxx.com/metros/jakarta/",
+      "data": "https://mp.vstxx.com/data/metros/jakarta.json"
+    },
+    {
+      "rank": 10,
+      "id": "mexico-city",
+      "name": "Mexico City",
+      "country": "Mexico",
+      "fuaId": 5006,
+      "score": 50.2,
+      "scoreTwoDecimals": 50.25,
+      "selection": "population",
+      "populationRank": 16,
+      "metroPopulation": 19517675,
+      "categories": {
+        "hospitalityLuxury": {
+          "score": 36.9,
+          "points": 9.97
+        },
+        "economicCommand": {
+          "score": 56.2,
+          "points": 10.11
+        },
+        "connectivity": {
+          "score": 30.5,
+          "points": 4.27
+        },
+        "skylineArchitecture": {
+          "score": 46.9,
+          "points": 6.09
+        },
+        "governanceInstitutions": {
+          "score": 72.7,
+          "points": 7.27
+        },
+        "cultureTourism": {
+          "score": 100,
+          "points": 8
+        },
+        "knowledgeInnovation": {
+          "score": 33.4,
+          "points": 2.34
+        },
+        "urbanQualityPublicRealm": {
+          "score": 72.9,
+          "points": 2.19
+        }
+      },
+      "page": "https://mp.vstxx.com/metros/mexico-city/",
+      "data": "https://mp.vstxx.com/data/metros/mexico-city.json"
+    },
+    {
+      "rank": 11,
+      "id": "mumbai",
+      "name": "Mumbai",
+      "country": "India",
+      "fuaId": 7163,
+      "score": 49.8,
+      "scoreTwoDecimals": 49.82,
+      "selection": "population",
+      "populationRank": 10,
+      "metroPopulation": 24626830,
+      "categories": {
+        "hospitalityLuxury": {
+          "score": 42.8,
+          "points": 11.55
+        },
+        "economicCommand": {
+          "score": 64.1,
+          "points": 11.55
+        },
+        "connectivity": {
+          "score": 30.7,
+          "points": 4.3
+        },
+        "skylineArchitecture": {
+          "score": 75.1,
+          "points": 9.76
+        },
+        "governanceInstitutions": {
+          "score": 56.1,
+          "points": 5.61
+        },
+        "cultureTourism": {
+          "score": 30.7,
+          "points": 2.45
+        },
+        "knowledgeInnovation": {
+          "score": 42.4,
+          "points": 2.97
+        },
+        "urbanQualityPublicRealm": {
+          "score": 54.6,
+          "points": 1.64
+        }
+      },
+      "page": "https://mp.vstxx.com/metros/mumbai/",
+      "data": "https://mp.vstxx.com/data/metros/mumbai.json"
+    },
+    {
+      "rank": 12,
+      "id": "moscow",
+      "name": "Moscow",
+      "country": "Russia",
+      "fuaId": 2262,
+      "score": 49.4,
+      "scoreTwoDecimals": 49.38,
+      "selection": "population",
+      "populationRank": 17,
+      "metroPopulation": 17534819,
+      "categories": {
+        "hospitalityLuxury": {
+          "score": 0,
+          "points": 0
+        },
+        "economicCommand": {
+          "score": 41.3,
+          "points": 7.43
+        },
+        "connectivity": {
+          "score": 73,
+          "points": 10.22
+        },
+        "skylineArchitecture": {
+          "score": 77.4,
+          "points": 10.07
+        },
+        "governanceInstitutions": {
+          "score": 92.4,
+          "points": 9.24
+        },
+        "cultureTourism": {
+          "score": 88.7,
+          "points": 7.09
+        },
+        "knowledgeInnovation": {
+          "score": 40.8,
+          "points": 2.85
+        },
+        "urbanQualityPublicRealm": {
+          "score": 82.7,
+          "points": 2.48
+        }
+      },
+      "page": "https://mp.vstxx.com/metros/moscow/",
+      "data": "https://mp.vstxx.com/data/metros/moscow.json"
+    },
+    {
+      "rank": 13,
+      "id": "delhi",
+      "name": "Delhi",
+      "country": "India",
+      "fuaId": 7466,
+      "score": 45,
+      "scoreTwoDecimals": 44.98,
+      "selection": "population",
+      "populationRank": 2,
+      "metroPopulation": 35008423,
+      "categories": {
+        "hospitalityLuxury": {
+          "score": 39.2,
+          "points": 10.59
+        },
+        "economicCommand": {
+          "score": 53.1,
+          "points": 9.55
+        },
+        "connectivity": {
+          "score": 38.4,
+          "points": 5.38
+        },
+        "skylineArchitecture": {
+          "score": 25.1,
+          "points": 3.26
+        },
+        "governanceInstitutions": {
+          "score": 97,
+          "points": 9.7
+        },
+        "cultureTourism": {
+          "score": 38.7,
+          "points": 3.09
+        },
+        "knowledgeInnovation": {
+          "score": 48.7,
+          "points": 3.41
+        },
+        "urbanQualityPublicRealm": {
+          "score": 0,
+          "points": 0
+        }
+      },
+      "page": "https://mp.vstxx.com/metros/delhi/",
+      "data": "https://mp.vstxx.com/data/metros/delhi.json"
+    },
+    {
+      "rank": 14,
+      "id": "warsaw",
+      "name": "Warsaw",
+      "country": "Poland",
+      "fuaId": 3222,
+      "score": 44.6,
+      "scoreTwoDecimals": 44.58,
+      "selection": "special",
+      "populationRank": 223,
+      "metroPopulation": 2986433,
+      "categories": {
+        "hospitalityLuxury": {
+          "score": 23.7,
+          "points": 6.41
+        },
+        "economicCommand": {
+          "score": 53.3,
+          "points": 9.59
+        },
+        "connectivity": {
+          "score": 67.5,
+          "points": 9.45
+        },
+        "skylineArchitecture": {
+          "score": 40.1,
+          "points": 5.22
+        },
+        "governanceInstitutions": {
+          "score": 81.8,
+          "points": 8.18
+        },
+        "cultureTourism": {
+          "score": 19.3,
+          "points": 1.55
+        },
+        "knowledgeInnovation": {
+          "score": 23.4,
+          "points": 1.63
+        },
+        "urbanQualityPublicRealm": {
+          "score": 85,
+          "points": 2.55
+        }
+      },
+      "page": "https://mp.vstxx.com/metros/warsaw/",
+      "data": "https://mp.vstxx.com/data/metros/warsaw.json"
+    },
+    {
+      "rank": 15,
+      "id": "manila",
+      "name": "Manila",
+      "country": "Philippines",
+      "fuaId": 2845,
+      "score": 42.4,
+      "scoreTwoDecimals": 42.41,
+      "selection": "population",
+      "populationRank": 6,
+      "metroPopulation": 28205880,
+      "categories": {
+        "hospitalityLuxury": {
+          "score": 34.6,
+          "points": 9.34
+        },
+        "economicCommand": {
+          "score": 37.1,
+          "points": 6.67
+        },
+        "connectivity": {
+          "score": 32.8,
+          "points": 4.59
+        },
+        "skylineArchitecture": {
+          "score": 68.9,
+          "points": 8.96
+        },
+        "governanceInstitutions": {
+          "score": 78.8,
+          "points": 7.88
+        },
+        "cultureTourism": {
+          "score": 19.3,
+          "points": 1.55
+        },
+        "knowledgeInnovation": {
+          "score": 17.8,
+          "points": 1.24
+        },
+        "urbanQualityPublicRealm": {
+          "score": 72.8,
+          "points": 2.19
+        }
+      },
+      "page": "https://mp.vstxx.com/metros/manila/",
+      "data": "https://mp.vstxx.com/data/metros/manila.json"
+    },
+    {
+      "rank": 16,
+      "id": "sao-paulo",
+      "name": "São Paulo",
+      "country": "Brazil",
+      "fuaId": 6567,
+      "score": 39,
+      "scoreTwoDecimals": 38.98,
+      "selection": "population",
+      "populationRank": 13,
+      "metroPopulation": 21354267,
+      "categories": {
+        "hospitalityLuxury": {
+          "score": 27.3,
+          "points": 7.38
+        },
+        "economicCommand": {
+          "score": 55.8,
+          "points": 10.04
+        },
+        "connectivity": {
+          "score": 33.4,
+          "points": 4.67
+        },
+        "skylineArchitecture": {
+          "score": 34,
+          "points": 4.42
+        },
+        "governanceInstitutions": {
+          "score": 51.5,
+          "points": 5.15
+        },
+        "cultureTourism": {
+          "score": 25,
+          "points": 2
+        },
+        "knowledgeInnovation": {
+          "score": 40.9,
+          "points": 2.86
+        },
+        "urbanQualityPublicRealm": {
+          "score": 82.2,
+          "points": 2.47
+        }
+      },
+      "page": "https://mp.vstxx.com/metros/sao-paulo/",
+      "data": "https://mp.vstxx.com/data/metros/sao-paulo.json"
+    },
+    {
+      "rank": 17,
+      "id": "cairo",
+      "name": "Cairo",
+      "country": "Egypt",
+      "fuaId": 3981,
+      "score": 36.8,
+      "scoreTwoDecimals": 36.76,
+      "selection": "population",
+      "populationRank": 5,
+      "metroPopulation": 30308855,
+      "categories": {
+        "hospitalityLuxury": {
+          "score": 40.6,
+          "points": 10.95
+        },
+        "economicCommand": {
+          "score": 33,
+          "points": 5.95
+        },
+        "connectivity": {
+          "score": 41.3,
+          "points": 5.79
+        },
+        "skylineArchitecture": {
+          "score": 0,
+          "points": 0
+        },
+        "governanceInstitutions": {
+          "score": 87.9,
+          "points": 8.79
+        },
+        "cultureTourism": {
+          "score": 30.7,
+          "points": 2.45
+        },
+        "knowledgeInnovation": {
+          "score": 20.6,
+          "points": 1.44
+        },
+        "urbanQualityPublicRealm": {
+          "score": 46.3,
+          "points": 1.39
+        }
+      },
+      "page": "https://mp.vstxx.com/metros/cairo/",
+      "data": "https://mp.vstxx.com/data/metros/cairo.json"
+    },
+    {
+      "rank": 18,
+      "id": "kolkata",
+      "name": "Kolkata",
+      "country": "India",
+      "fuaId": 10452,
+      "score": 18.1,
+      "scoreTwoDecimals": 18.07,
+      "selection": "population",
+      "populationRank": 8,
+      "metroPopulation": 24660127,
+      "categories": {
+        "hospitalityLuxury": {
+          "score": 17.5,
+          "points": 4.72
+        },
+        "economicCommand": {
+          "score": 20.5,
+          "points": 3.7
+        },
+        "connectivity": {
+          "score": 15.4,
+          "points": 2.16
+        },
+        "skylineArchitecture": {
+          "score": 26.2,
+          "points": 3.41
+        },
+        "governanceInstitutions": {
+          "score": 21.2,
+          "points": 2.12
+        },
+        "cultureTourism": {
+          "score": 0,
+          "points": 0
+        },
+        "knowledgeInnovation": {
+          "score": 10.3,
+          "points": 0.72
+        },
+        "urbanQualityPublicRealm": {
+          "score": 41.5,
+          "points": 1.25
+        }
+      },
+      "page": "https://mp.vstxx.com/metros/kolkata/",
+      "data": "https://mp.vstxx.com/data/metros/kolkata.json"
+    },
+    {
+      "rank": 19,
+      "id": "dhaka",
+      "name": "Dhaka",
+      "country": "Bangladesh",
+      "fuaId": 3705,
+      "score": 17.3,
+      "scoreTwoDecimals": 17.35,
+      "selection": "population",
+      "populationRank": 9,
+      "metroPopulation": 24638548,
+      "categories": {
+        "hospitalityLuxury": {
+          "score": 9.5,
+          "points": 2.55
+        },
+        "economicCommand": {
+          "score": 28.1,
+          "points": 5.06
+        },
+        "connectivity": {
+          "score": 16.1,
+          "points": 2.25
+        },
+        "skylineArchitecture": {
+          "score": 9.9,
+          "points": 1.29
+        },
+        "governanceInstitutions": {
+          "score": 53,
+          "points": 5.3
+        },
+        "cultureTourism": {
+          "score": 0,
+          "points": 0
+        },
+        "knowledgeInnovation": {
+          "score": 12.7,
+          "points": 0.89
+        },
+        "urbanQualityPublicRealm": {
+          "score": 0,
+          "points": 0
+        }
+      },
+      "page": "https://mp.vstxx.com/metros/dhaka/",
+      "data": "https://mp.vstxx.com/data/metros/dhaka.json"
+    },
+    {
+      "rank": 20,
+      "id": "karachi",
+      "name": "Karachi",
+      "country": "Pakistan",
+      "fuaId": 2034,
+      "score": 12.3,
+      "scoreTwoDecimals": 12.27,
+      "selection": "population",
+      "populationRank": 11,
+      "metroPopulation": 21647365,
+      "categories": {
+        "hospitalityLuxury": {
+          "score": 0,
+          "points": 0
+        },
+        "economicCommand": {
+          "score": 28.9,
+          "points": 5.2
+        },
+        "connectivity": {
+          "score": 9.6,
+          "points": 1.35
+        },
+        "skylineArchitecture": {
+          "score": 17.1,
+          "points": 2.22
+        },
+        "governanceInstitutions": {
+          "score": 24.2,
+          "points": 2.42
+        },
+        "cultureTourism": {
+          "score": 0,
+          "points": 0
+        },
+        "knowledgeInnovation": {
+          "score": 6,
+          "points": 0.42
+        },
+        "urbanQualityPublicRealm": {
+          "score": 22.2,
+          "points": 0.67
+        }
+      },
+      "page": "https://mp.vstxx.com/metros/karachi/",
+      "data": "https://mp.vstxx.com/data/metros/karachi.json"
+    },
+    {
+      "rank": 21,
+      "id": "lahore",
+      "name": "Lahore",
+      "country": "Pakistan",
+      "fuaId": 6458,
+      "score": 8.9,
+      "scoreTwoDecimals": 8.91,
+      "selection": "population",
+      "populationRank": 18,
+      "metroPopulation": 17483537,
+      "categories": {
+        "hospitalityLuxury": {
+          "score": 0,
+          "points": 0
+        },
+        "economicCommand": {
+          "score": 24.7,
+          "points": 4.44
+        },
+        "connectivity": {
+          "score": 10.1,
+          "points": 1.41
+        },
+        "skylineArchitecture": {
+          "score": 0,
+          "points": 0
+        },
+        "governanceInstitutions": {
+          "score": 6.1,
+          "points": 0.61
+        },
+        "cultureTourism": {
+          "score": 19.3,
+          "points": 1.55
+        },
+        "knowledgeInnovation": {
+          "score": 12.1,
+          "points": 0.85
+        },
+        "urbanQualityPublicRealm": {
+          "score": 1.8,
+          "points": 0.05
+        }
+      },
+      "page": "https://mp.vstxx.com/metros/lahore/",
+      "data": "https://mp.vstxx.com/data/metros/lahore.json"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Community statistics",
+  "publisher": "Metroportal",
+  "dataset": "Metroportal Community",
+  "asOf": "2026-12-15T15:47:00.000Z",
+  "catalogueEdition": "2026-12-12",
+  "licence": "CC-BY-4.0",
+  "source": "https://mpc.vstxx.com",
+  "data": {
+    "asOf": "2026-12-15T15:47:00.000Z",
+    "catalogueEdition": "2026-12-12",
+    "paused": false,
+    "entries": 5521,
+    "entriesByKind": {
+      "skyscrapers": 5158,
+      "investments": 20,
+      "hotels": 343
+    },
+    "communityAdditions": 3,
+    "monthlyEligible": 5158,
+    "cities": 238,
+    "countries": 50,
+    "rankings": 4,
+    "monthlyRounds": 1,
+    "ballotsByRanking": {
+      "skyscrapers": 28,
+      "investments": 0,
+      "hotels": 10,
+      "2026-12": 1
+    },
+    "votesByRanking": {
+      "skyscrapers": 121,
+      "investments": 0,
+      "hotels": 30,
+      "2026-12": 1
+    }
+  }
+}

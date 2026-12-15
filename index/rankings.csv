@@ -1,0 +1,22 @@
+rank,metro_id,metro,country,fua_id,score,score_two_decimals,selection,world_population_rank,metro_population_2025,hospitalityLuxury_score,hospitalityLuxury_points,economicCommand_score,economicCommand_points,connectivity_score,connectivity_points,skylineArchitecture_score,skylineArchitecture_points,governanceInstitutions_score,governanceInstitutions_points,cultureTourism_score,cultureTourism_points,knowledgeInnovation_score,knowledgeInnovation_points,urbanQualityPublicRealm_score,urbanQualityPublicRealm_points
+1,new-york,New York,United States,7244,80.9,80.94,population,14,20195429,62.7,16.94,94.5,17.01,84.9,11.89,100,13,98.5,9.85,55.7,4.45,69.9,4.89,97,2.91
+2,tokyo,Tokyo,Japan,5129,76.8,76.77,population,1,36688233,58.9,15.91,90.7,16.33,78.2,10.94,79.4,10.33,95.5,9.55,69.3,5.55,78.4,5.49,89.5,2.68
+3,seoul,Seoul,South Korea,94,73.6,73.6,population,7,25494310,42.4,11.44,80.1,14.41,87.6,12.26,83.7,10.88,93.9,9.39,100,8,71.3,4.99,74,2.22
+4,shanghai,Shanghai,China,10097,73.3,73.3,population,4,32469512,68.2,18.42,83.6,15.05,76.6,10.72,96,12.48,74.2,7.42,25,2,76.9,5.38,60.5,1.82
+4,beijing,Beijing,China,7704,73.3,73.34,population,12,21408968,57.5,15.51,89,16.02,69.6,9.74,69.8,9.08,93.9,9.39,75,6,87.8,6.15,48.1,1.44
+6,los-angeles,Los Angeles,United States,1642,64.2,64.19,population,20,16763963,63.8,17.22,75.4,13.58,41.4,5.8,58.2,7.57,59.1,5.91,69.3,5.55,83.8,5.87,90,2.7
+7,bangkok,Bangkok,Thailand,1894,57.9,57.9,population,15,19545879,62.2,16.81,54.4,9.79,54.8,7.68,82.6,10.73,87.9,8.79,0,0,26.9,1.88,73.9,2.22
+8,guangzhou,Guangzhou,China,9711,55.7,55.66,population,19,17213111,44.3,11.97,70,12.61,31.4,4.4,97.3,12.65,62.1,6.21,25,2,55.8,3.91,63.9,1.92
+9,jakarta,Jakarta,Indonesia,4897,54.7,54.68,population,3,34839180,50.6,13.66,56.7,10.21,60.2,8.43,78.4,10.19,83.3,8.33,0,0,30.9,2.16,55.9,1.68
+10,mexico-city,Mexico City,Mexico,5006,50.2,50.25,population,16,19517675,36.9,9.97,56.2,10.11,30.5,4.27,46.9,6.09,72.7,7.27,100,8,33.4,2.34,72.9,2.19
+11,mumbai,Mumbai,India,7163,49.8,49.82,population,10,24626830,42.8,11.55,64.1,11.55,30.7,4.3,75.1,9.76,56.1,5.61,30.7,2.45,42.4,2.97,54.6,1.64
+12,moscow,Moscow,Russia,2262,49.4,49.38,population,17,17534819,0,0,41.3,7.43,73,10.22,77.4,10.07,92.4,9.24,88.7,7.09,40.8,2.85,82.7,2.48
+13,delhi,Delhi,India,7466,45,44.98,population,2,35008423,39.2,10.59,53.1,9.55,38.4,5.38,25.1,3.26,97,9.7,38.7,3.09,48.7,3.41,0,0
+14,warsaw,Warsaw,Poland,3222,44.6,44.58,special,223,2986433,23.7,6.41,53.3,9.59,67.5,9.45,40.1,5.22,81.8,8.18,19.3,1.55,23.4,1.63,85,2.55
+15,manila,Manila,Philippines,2845,42.4,42.41,population,6,28205880,34.6,9.34,37.1,6.67,32.8,4.59,68.9,8.96,78.8,7.88,19.3,1.55,17.8,1.24,72.8,2.19
+16,sao-paulo,São Paulo,Brazil,6567,39,38.98,population,13,21354267,27.3,7.38,55.8,10.04,33.4,4.67,34,4.42,51.5,5.15,25,2,40.9,2.86,82.2,2.47
+17,cairo,Cairo,Egypt,3981,36.8,36.76,population,5,30308855,40.6,10.95,33,5.95,41.3,5.79,0,0,87.9,8.79,30.7,2.45,20.6,1.44,46.3,1.39
+18,kolkata,Kolkata,India,10452,18.1,18.07,population,8,24660127,17.5,4.72,20.5,3.7,15.4,2.16,26.2,3.41,21.2,2.12,0,0,10.3,0.72,41.5,1.25
+19,dhaka,Dhaka,Bangladesh,3705,17.3,17.35,population,9,24638548,9.5,2.55,28.1,5.06,16.1,2.25,9.9,1.29,53,5.3,0,0,12.7,0.89,0,0
+20,karachi,Karachi,Pakistan,2034,12.3,12.27,population,11,21647365,0,0,28.9,5.2,9.6,1.35,17.1,2.22,24.2,2.42,0,0,6,0.42,22.2,0.67
+21,lahore,Lahore,Pakistan,6458,8.9,8.91,population,18,17483537,0,0,24.7,4.44,10.1,1.41,0,0,6.1,0.61,19.3,1.55,12.1,0.85,1.8,0.05

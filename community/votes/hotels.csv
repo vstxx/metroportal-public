@@ -1,0 +1,30 @@
+rank,id,name,city,country,metro,kind,votes,support,height,year,source,communityAddition
+1,hotel-bangkok-aman-nai-lert-bangkok,Aman Nai Lert Bangkok,Bangkok,Thailand,bangkok,hotels,2,20,,,https://www.aman.com/hotels/aman-nai-lert-bangkok,false
+2,hotel-new-york-aman-new-york,Aman New York,New York,United States,new-york,hotels,1,10,,,https://www.aman.com/hotels/aman-new-york,false
+2,hotel-mexico-city-andaz-mexico-city-condesa,Andaz Mexico City Condesa,Mexico City,Mexico,mexico-city,hotels,1,10,,,https://www.hyatt.com/andaz/en-US/mexaz-andaz-mexico-city-condesa,false
+2,hotel-shanghai-andaz-shanghai-itc,Andaz Shanghai ITC,Shanghai,China,shanghai,hotels,1,10,,,https://www.hyatt.com/andaz/en-US/shaax-andaz-shanghai-itc,false
+2,hotel-los-angeles-fairmont-miramar-hotel-bungalows,Fairmont Miramar Hotel & Bungalows,Los Angeles,United States,los-angeles,hotels,1,10,,,https://www.fairmont.com/en/hotels/santa-monica/fairmont-miramar-hotel-bungalows.html,false
+2,hotel-tokyo-grand-hyatt-tokyo,Grand Hyatt Tokyo,Tokyo,Japan,tokyo,hotels,1,10,,,https://www.hyatt.com/grand-hyatt/en-US/tyogh-grand-hyatt-tokyo,false
+2,hotel-seoul-gravity-josun-seoul-pangyo-autograph-collection,"GRAVITY JOSUN Seoul Pangyo, Autograph Collection",Seoul,South Korea,seoul,hotels,1,10,,,https://www.marriott.com/en-us/hotels/selay-gravity-josun-seoul-pangyo-autograph-collection/overview/,false
+2,hotel-shanghai-hyatt-on-the-bund-shanghai,"Hyatt on the Bund, Shanghai",Shanghai,China,shanghai,hotels,1,10,,,https://www.hyatt.com/grand-hyatt/en-US/shang-hyatt-on-the-bund-shanghai,false
+2,hotel-bangkok-intercontinental-bangkok-sukhumvit,InterContinental Bangkok Sukhumvit,Bangkok,Thailand,bangkok,hotels,1,10,,,https://www.ihg.com/intercontinental/hotels/us/en/bangkok/bkktl/hoteldetail,false
+2,hotel-new-york-intercontinental-new-york-times-square,InterContinental New York Times Square,New York,United States,new-york,hotels,1,10,,,https://www.ihg.com/intercontinental/hotels/us/en/new-york/nychc/hoteldetail,false
+2,hotel-shanghai-intercontinental-shanghai-jing-an,InterContinental Shanghai Jing'An,Shanghai,China,shanghai,hotels,1,10,,,https://www.ihg.com/intercontinental/hotels/us/en/shanghai/shgzd/hoteldetail,false
+2,hotel-delhi-itc-maurya-a-luxury-collection-hotel-new-delhi,"ITC Maurya, a Luxury Collection Hotel, New Delhi",Delhi,India,delhi,hotels,1,10,,,https://www.marriott.com/en-us/hotels/dellc-itc-maurya-a-luxury-collection-hotel-new-delhi/overview/,false
+2,hotel-jakarta-jw-marriott-hotel-jakarta,JW Marriott Hotel Jakarta,Jakarta,Indonesia,jakarta,hotels,1,10,,,https://www.marriott.com/en-us/hotels/jktjw-jw-marriott-hotel-jakarta/overview/,false
+2,hotel-tokyo-jw-marriott-hotel-tokyo,JW Marriott Hotel Tokyo,Tokyo,Japan,tokyo,hotels,1,10,,,https://www.marriott.com/en-us/hotels/tyojw-jw-marriott-hotel-tokyo/overview/,false
+2,hotel-mexico-city-las-alcobas-a-luxury-collection-hotel-mexico-city,"Las Alcobas, a Luxury Collection Hotel, Mexico City",Mexico City,Mexico,mexico-city,hotels,1,10,,,https://www.marriott.com/en-us/hotels/mexlc-las-alcobas-a-luxury-collection-hotel-mexico-city/overview/,false
+2,hotel-new-york-mandarin-oriental-new-york,"Mandarin Oriental, New York",New York,United States,new-york,hotels,1,10,,,https://www.mandarinoriental.com/en/new-york/manhattan,false
+2,hotel-new-york-park-hyatt-new-york,Park Hyatt New York,New York,United States,new-york,hotels,1,10,,,https://www.hyatt.com/en-us/hotel/new-york/park-hyatt-new-york/nycph,false
+2,hotel-shanghai-park-hyatt-shanghai,Park Hyatt Shanghai,Shanghai,China,shanghai,hotels,1,10,,,https://www.hyatt.com/park-hyatt/en-US/shaph-park-hyatt-shanghai,false
+2,hotel-shanghai-pudong-shangri-la-shanghai,"Pudong Shangri-La, Shanghai",Shanghai,China,shanghai,hotels,1,10,,,https://www.shangri-la.com/en/shanghai/pudongshangrila/,false
+2,hotel-los-angeles-sandbourne-santa-monica-autograph-collection,"Sandbourne Santa Monica, Autograph Collection",Los Angeles,United States,los-angeles,hotels,1,10,,,https://www.marriott.com/en-us/hotels/laxsk-sandbourne-santa-monica-autograph-collection/overview/,false
+2,hotel-shanghai-shangri-la-hongqiao-airport-shanghai,"Shangri-La Hongqiao Airport, Shanghai",Shanghai,China,shanghai,hotels,1,10,,,https://www.shangri-la.com/en/shanghai/shangrilahongqiaoairport/,false
+2,hotel-bangkok-the-athenee-hotel-a-luxury-collection-hotel-bangkok,"The Athenee Hotel, a Luxury Collection Hotel, Bangkok",Bangkok,Thailand,bangkok,hotels,1,10,,,https://www.marriott.com/en-us/hotels/bkkla-the-athenee-hotel-a-luxury-collection-hotel-bangkok/overview/,false
+2,hotel-new-york-the-carlyle-a-rosewood-hotel,"The Carlyle, A Rosewood Hotel",New York,United States,new-york,hotels,1,10,,,https://www.rosewoodhotels.com/en/the-carlyle-new-york,false
+2,hotel-new-york-the-opus-westchester-autograph-collection,"The Opus Westchester, Autograph Collection",New York,United States,new-york,hotels,1,10,,,https://www.marriott.com/en-us/hotels/nycap-the-opus-westchester-autograph-collection/overview/,false
+2,hotel-bangkok-the-ritz-carlton-bangkok,"The Ritz-Carlton, Bangkok",Bangkok,Thailand,bangkok,hotels,1,10,,,https://www.ritzcarlton.com/en/hotels/bkkrb-the-ritz-carlton-bangkok/overview/,false
+2,hotel-los-angeles-the-ritz-carlton-los-angeles,"The Ritz-Carlton, Los Angeles",Los Angeles,United States,los-angeles,hotels,1,10,,,https://www.ritzcarlton.com/en/hotels/laxlz-the-ritz-carlton-los-angeles/overview/,false
+2,hotel-new-york-the-times-square-edition,The Times Square EDITION,New York,United States,new-york,hotels,1,10,,,https://www.marriott.com/en-us/hotels/nycte-the-times-square-edition/overview/,false
+2,hotel-shanghai-thompson-shanghai-expo,Thompson Shanghai Expo,Shanghai,China,shanghai,hotels,1,10,,,https://www.hyatt.com/thompson-hotels/en-US/shath-thompson-shanghai-expo,false
+2,hotel-los-angeles-waldorf-astoria-beverly-hills,Waldorf Astoria Beverly Hills,Los Angeles,United States,los-angeles,hotels,1,10,,,https://www.hilton.com/en/hotels/laxwawa-waldorf-astoria-beverly-hills/,false

@@ -1,0 +1,41 @@
+{
+  "title": "Voting and ranking rules",
+  "publisher": "Metroportal",
+  "dataset": "Metroportal Community",
+  "asOf": "2026-12-15T15:47:00.000Z",
+  "catalogueEdition": "2026-12-12",
+  "licence": "CC-BY-4.0",
+  "source": "https://mpc.vstxx.com",
+  "data": {
+    "votingLimits": "Each guest has one ballot per category. Each selection gets one vote, regardless of the order you pick it in. Community votes have no effect on the Metropolitan Prestige Index.",
+    "rankingRules": [
+      "Each entry ranks as soon as it gets its first accepted vote. Entries with no votes stay unranked. Tied entries share a place. If two towers tie for first, the next tower ranks third.",
+      "Support is the percentage of accepted ballots that include an entry. A tower on 30 of 100 ballots has 30% support. The percentages can add up to more than 100% because each ballot can include several choices.",
+      "Filters change the ranks you see. Support still uses every accepted ballot in the category, including earlier votes for entries that have since left the list."
+    ],
+    "monthlyRules": "Choose up to five towers. Change your votes until midnight UTC at the end of the month. Standings are provisional until review. Tied leaders share the award. At least 25 accepted ballots are required.",
+    "monthlyQualifies": "Verified towers from 150 m. Winners sit out the next 12 months.",
+    "participation": "Participation is voluntary. Several people can share a browser and one person can use several browsers, so the ballot count may differ from the number of people who voted.",
+    "rankings": {
+      "skyscrapers": {
+        "title": "Best skyscrapers of all time",
+        "rule": "Completed buildings at least 150 m tall. Observation masts don’t count.",
+        "maxPicks": 5
+      },
+      "investments": {
+        "title": "Best real estate investments",
+        "rule": "Completed developments judged on their lasting impact on the neighbourhood and public space. We exclude funds, financial returns and transport projects.",
+        "maxPicks": 3
+      },
+      "hotels": {
+        "title": "Best hotels",
+        "rule": "Individual hotels listed as open in Metroportal 1.6. We don’t verify stays.",
+        "maxPicks": 3
+      }
+    },
+    "notes": [
+      "Rankings are live totals of accepted anonymous ballots: opinions of participating visitors, not a measured index.",
+      "Community votes never change the Metropolitan Prestige Index at https://mp.vstxx.com."
+    ]
+  }
+}

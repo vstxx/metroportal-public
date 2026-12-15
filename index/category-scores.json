@@ -1,0 +1,1738 @@
+{
+  "title": "Category scores",
+  "publisher": "Metroportal",
+  "dataset": "Metropolitan Prestige Index",
+  "modelVersion": "1.7.0",
+  "dataUpdated": "2026-12-15",
+  "licence": "CC-BY-4.0",
+  "source": "https://mp.vstxx.com",
+  "records": 21,
+  "fields": {
+    "rank": "Rank. Tied scores share a rank.",
+    "metroId": "Metro id, as in /api/v1/metros.",
+    "metro": "Metro name.",
+    "country": "Country of the metro.",
+    "selection": "population or special.",
+    "score": "Published score, 0–100, one decimal.",
+    "scoreTwoDecimals": "Score to two decimals.",
+    "hospitalityLuxuryScore": "hospitalityLuxury category score, 0–100.",
+    "hospitalityLuxuryPoints": "hospitalityLuxury points toward the index (score × weight).",
+    "economicCommandScore": "economicCommand category score, 0–100.",
+    "economicCommandPoints": "economicCommand points toward the index (score × weight).",
+    "connectivityScore": "connectivity category score, 0–100.",
+    "connectivityPoints": "connectivity points toward the index (score × weight).",
+    "skylineArchitectureScore": "skylineArchitecture category score, 0–100.",
+    "skylineArchitecturePoints": "skylineArchitecture points toward the index (score × weight).",
+    "governanceInstitutionsScore": "governanceInstitutions category score, 0–100.",
+    "governanceInstitutionsPoints": "governanceInstitutions points toward the index (score × weight).",
+    "cultureTourismScore": "cultureTourism category score, 0–100.",
+    "cultureTourismPoints": "cultureTourism points toward the index (score × weight).",
+    "knowledgeInnovationScore": "knowledgeInnovation category score, 0–100.",
+    "knowledgeInnovationPoints": "knowledgeInnovation points toward the index (score × weight).",
+    "urbanQualityPublicRealmScore": "urbanQualityPublicRealm category score, 0–100.",
+    "urbanQualityPublicRealmPoints": "urbanQualityPublicRealm points toward the index (score × weight)."
+  },
+  "data": [
+    {
+      "rank": 1,
+      "metroId": "new-york",
+      "metro": "New York",
+      "country": "United States",
+      "selection": "population",
+      "score": 80.9,
+      "scoreTwoDecimals": 80.94,
+      "hospitalityLuxuryScore": 62.7,
+      "hospitalityLuxuryPoints": 16.94,
+      "economicCommandScore": 94.5,
+      "economicCommandPoints": 17.01,
+      "connectivityScore": 84.9,
+      "connectivityPoints": 11.89,
+      "skylineArchitectureScore": 100,
+      "skylineArchitecturePoints": 13,
+      "governanceInstitutionsScore": 98.5,
+      "governanceInstitutionsPoints": 9.85,
+      "cultureTourismScore": 55.7,
+      "cultureTourismPoints": 4.45,
+      "knowledgeInnovationScore": 69.9,
+      "knowledgeInnovationPoints": 4.89,
+      "urbanQualityPublicRealmScore": 97,
+      "urbanQualityPublicRealmPoints": 2.91,
+      "categories": {
+        "hospitalityLuxury": {
+          "label": "Hospitality & luxury lifestyle",
+          "weight": 0.27,
+          "score": 62.7,
+          "points": 16.94
+        },
+        "economicCommand": {
+          "label": "Economy & global business",
+          "weight": 0.18,
+          "score": 94.5,
+          "points": 17.01
+        },
+        "connectivity": {
+          "label": "Connectivity & infrastructure",
+          "weight": 0.14,
+          "score": 84.9,
+          "points": 11.89
+        },
+        "skylineArchitecture": {
+          "label": "Skyline & architecture",
+          "weight": 0.13,
+          "score": 100,
+          "points": 13
+        },
+        "governanceInstitutions": {
+          "label": "Governance & global influence",
+          "weight": 0.1,
+          "score": 98.5,
+          "points": 9.85
+        },
+        "cultureTourism": {
+          "label": "Heritage & global events",
+          "weight": 0.08,
+          "score": 55.7,
+          "points": 4.45
+        },
+        "knowledgeInnovation": {
+          "label": "Knowledge & innovation",
+          "weight": 0.07,
+          "score": 69.9,
+          "points": 4.89
+        },
+        "urbanQualityPublicRealm": {
+          "label": "Air quality",
+          "weight": 0.03,
+          "score": 97,
+          "points": 2.91
+        }
+      },
+      "links": {
+        "page": "https://mp.vstxx.com/metros/new-york/",
+        "markdown": "https://mp.vstxx.com/metros/new-york.md",
+        "evidence": "https://mp.vstxx.com/data/metros/new-york.json",
+        "app": "https://mp.vstxx.com/#city/new-york"
+      }
+    },
+    {
+      "rank": 2,
+      "metroId": "tokyo",
+      "metro": "Tokyo",
+      "country": "Japan",
+      "selection": "population",
+      "score": 76.8,
+      "scoreTwoDecimals": 76.77,
+      "hospitalityLuxuryScore": 58.9,
+      "hospitalityLuxuryPoints": 15.91,
+      "economicCommandScore": 90.7,
+      "economicCommandPoints": 16.33,
+      "connectivityScore": 78.2,
+      "connectivityPoints": 10.94,
+      "skylineArchitectureScore": 79.4,
+      "skylineArchitecturePoints": 10.33,
+      "governanceInstitutionsScore": 95.5,
+      "governanceInstitutionsPoints": 9.55,
+      "cultureTourismScore": 69.3,
+      "cultureTourismPoints": 5.55,
+      "knowledgeInnovationScore": 78.4,
+      "knowledgeInnovationPoints": 5.49,
+      "urbanQualityPublicRealmScore": 89.5,
+      "urbanQualityPublicRealmPoints": 2.68,
+      "categories": {
+        "hospitalityLuxury": {
+          "label": "Hospitality & luxury lifestyle",
+          "weight": 0.27,
+          "score": 58.9,
+          "points": 15.91
+        },
+        "economicCommand": {
+          "label": "Economy & global business",
+          "weight": 0.18,
+          "score": 90.7,
+          "points": 16.33
+        },
+        "connectivity": {
+          "label": "Connectivity & infrastructure",
+          "weight": 0.14,
+          "score": 78.2,
+          "points": 10.94
+        },
+        "skylineArchitecture": {
+          "label": "Skyline & architecture",
+          "weight": 0.13,
+          "score": 79.4,
+          "points": 10.33
+        },
+        "governanceInstitutions": {
+          "label": "Governance & global influence",
+          "weight": 0.1,
+          "score": 95.5,
+          "points": 9.55
+        },
+        "cultureTourism": {
+          "label": "Heritage & global events",
+          "weight": 0.08,
+          "score": 69.3,
+          "points": 5.55
+        },
+        "knowledgeInnovation": {
+          "label": "Knowledge & innovation",
+          "weight": 0.07,
+          "score": 78.4,
+          "points": 5.49
+        },
+        "urbanQualityPublicRealm": {
+          "label": "Air quality",
+          "weight": 0.03,
+          "score": 89.5,
+          "points": 2.68
+        }
+      },
+      "links": {
+        "page": "https://mp.vstxx.com/metros/tokyo/",
+        "markdown": "https://mp.vstxx.com/metros/tokyo.md",
+        "evidence": "https://mp.vstxx.com/data/metros/tokyo.json",
+        "app": "https://mp.vstxx.com/#city/tokyo"
+      }
+    },
+    {
+      "rank": 3,
+      "metroId": "seoul",
+      "metro": "Seoul",
+      "country": "South Korea",
+      "selection": "population",
+      "score": 73.6,
+      "scoreTwoDecimals": 73.6,
+      "hospitalityLuxuryScore": 42.4,
+      "hospitalityLuxuryPoints": 11.44,
+      "economicCommandScore": 80.1,
+      "economicCommandPoints": 14.41,
+      "connectivityScore": 87.6,
+      "connectivityPoints": 12.26,
+      "skylineArchitectureScore": 83.7,
+      "skylineArchitecturePoints": 10.88,
+      "governanceInstitutionsScore": 93.9,
+      "governanceInstitutionsPoints": 9.39,
+      "cultureTourismScore": 100,
+      "cultureTourismPoints": 8,
+      "knowledgeInnovationScore": 71.3,
+      "knowledgeInnovationPoints": 4.99,
+      "urbanQualityPublicRealmScore": 74,
+      "urbanQualityPublicRealmPoints": 2.22,
+      "categories": {
+        "hospitalityLuxury": {
+          "label": "Hospitality & luxury lifestyle",
+          "weight": 0.27,
+          "score": 42.4,
+          "points": 11.44
+        },
+        "economicCommand": {
+          "label": "Economy & global business",
+          "weight": 0.18,
+          "score": 80.1,
+          "points": 14.41
+        },
+        "connectivity": {
+          "label": "Connectivity & infrastructure",
+          "weight": 0.14,
+          "score": 87.6,
+          "points": 12.26
+        },
+        "skylineArchitecture": {
+          "label": "Skyline & architecture",
+          "weight": 0.13,
+          "score": 83.7,
+          "points": 10.88
+        },
+        "governanceInstitutions": {
+          "label": "Governance & global influence",
+          "weight": 0.1,
+          "score": 93.9,
+          "points": 9.39
+        },
+        "cultureTourism": {
+          "label": "Heritage & global events",
+          "weight": 0.08,
+          "score": 100,
+          "points": 8
+        },
+        "knowledgeInnovation": {
+          "label": "Knowledge & innovation",
+          "weight": 0.07,
+          "score": 71.3,
+          "points": 4.99
+        },
+        "urbanQualityPublicRealm": {
+          "label": "Air quality",
+          "weight": 0.03,
+          "score": 74,
+          "points": 2.22
+        }
+      },
+      "links": {
+        "page": "https://mp.vstxx.com/metros/seoul/",
+        "markdown": "https://mp.vstxx.com/metros/seoul.md",
+        "evidence": "https://mp.vstxx.com/data/metros/seoul.json",
+        "app": "https://mp.vstxx.com/#city/seoul"
+      }
+    },
+    {
+      "rank": 4,
+      "metroId": "shanghai",
+      "metro": "Shanghai",
+      "country": "China",
+      "selection": "population",
+      "score": 73.3,
+      "scoreTwoDecimals": 73.3,
+      "hospitalityLuxuryScore": 68.2,
+      "hospitalityLuxuryPoints": 18.42,
+      "economicCommandScore": 83.6,
+      "economicCommandPoints": 15.05,
+      "connectivityScore": 76.6,
+      "connectivityPoints": 10.72,
+      "skylineArchitectureScore": 96,
+      "skylineArchitecturePoints": 12.48,
+      "governanceInstitutionsScore": 74.2,
+      "governanceInstitutionsPoints": 7.42,
+      "cultureTourismScore": 25,
+      "cultureTourismPoints": 2,
+      "knowledgeInnovationScore": 76.9,
+      "knowledgeInnovationPoints": 5.38,
+      "urbanQualityPublicRealmScore": 60.5,
+      "urbanQualityPublicRealmPoints": 1.82,
+      "categories": {
+        "hospitalityLuxury": {
+          "label": "Hospitality & luxury lifestyle",
+          "weight": 0.27,
+          "score": 68.2,
+          "points": 18.42
+        },
+        "economicCommand": {
+          "label": "Economy & global business",
+          "weight": 0.18,
+          "score": 83.6,
+          "points": 15.05
+        },
+        "connectivity": {
+          "label": "Connectivity & infrastructure",
+          "weight": 0.14,
+          "score": 76.6,
+          "points": 10.72
+        },
+        "skylineArchitecture": {
+          "label": "Skyline & architecture",
+          "weight": 0.13,
+          "score": 96,
+          "points": 12.48
+        },
+        "governanceInstitutions": {
+          "label": "Governance & global influence",
+          "weight": 0.1,
+          "score": 74.2,
+          "points": 7.42
+        },
+        "cultureTourism": {
+          "label": "Heritage & global events",
+          "weight": 0.08,
+          "score": 25,
+          "points": 2
+        },
+        "knowledgeInnovation": {
+          "label": "Knowledge & innovation",
+          "weight": 0.07,
+          "score": 76.9,
+          "points": 5.38
+        },
+        "urbanQualityPublicRealm": {
+          "label": "Air quality",
+          "weight": 0.03,
+          "score": 60.5,
+          "points": 1.82
+        }
+      },
+      "links": {
+        "page": "https://mp.vstxx.com/metros/shanghai/",
+        "markdown": "https://mp.vstxx.com/metros/shanghai.md",
+        "evidence": "https://mp.vstxx.com/data/metros/shanghai.json",
+        "app": "https://mp.vstxx.com/#city/shanghai"
+      }
+    },
+    {
+      "rank": 4,
+      "metroId": "beijing",
+      "metro": "Beijing",
+      "country": "China",
+      "selection": "population",
+      "score": 73.3,
+      "scoreTwoDecimals": 73.34,
+      "hospitalityLuxuryScore": 57.5,
+      "hospitalityLuxuryPoints": 15.51,
+      "economicCommandScore": 89,
+      "economicCommandPoints": 16.02,
+      "connectivityScore": 69.6,
+      "connectivityPoints": 9.74,
+      "skylineArchitectureScore": 69.8,
+      "skylineArchitecturePoints": 9.08,
+      "governanceInstitutionsScore": 93.9,
+      "governanceInstitutionsPoints": 9.39,
+      "cultureTourismScore": 75,
+      "cultureTourismPoints": 6,
+      "knowledgeInnovationScore": 87.8,
+      "knowledgeInnovationPoints": 6.15,
+      "urbanQualityPublicRealmScore": 48.1,
+      "urbanQualityPublicRealmPoints": 1.44,
+      "categories": {
+        "hospitalityLuxury": {
+          "label": "Hospitality & luxury lifestyle",
+          "weight": 0.27,
+          "score": 57.5,
+          "points": 15.51
+        },
+        "economicCommand": {
+          "label": "Economy & global business",
+          "weight": 0.18,
+          "score": 89,
+          "points": 16.02
+        },
+        "connectivity": {
+          "label": "Connectivity & infrastructure",
+          "weight": 0.14,
+          "score": 69.6,
+          "points": 9.74
+        },
+        "skylineArchitecture": {
+          "label": "Skyline & architecture",
+          "weight": 0.13,
+          "score": 69.8,
+          "points": 9.08
+        },
+        "governanceInstitutions": {
+          "label": "Governance & global influence",
+          "weight": 0.1,
+          "score": 93.9,
+          "points": 9.39
+        },
+        "cultureTourism": {
+          "label": "Heritage & global events",
+          "weight": 0.08,
+          "score": 75,
+          "points": 6
+        },
+        "knowledgeInnovation": {
+          "label": "Knowledge & innovation",
+          "weight": 0.07,
+          "score": 87.8,
+          "points": 6.15
+        },
+        "urbanQualityPublicRealm": {
+          "label": "Air quality",
+          "weight": 0.03,
+          "score": 48.1,
+          "points": 1.44
+        }
+      },
+      "links": {
+        "page": "https://mp.vstxx.com/metros/beijing/",
+        "markdown": "https://mp.vstxx.com/metros/beijing.md",
+        "evidence": "https://mp.vstxx.com/data/metros/beijing.json",
+        "app": "https://mp.vstxx.com/#city/beijing"
+      }
+    },
+    {
+      "rank": 6,
+      "metroId": "los-angeles",
+      "metro": "Los Angeles",
+      "country": "United States",
+      "selection": "population",
+      "score": 64.2,
+      "scoreTwoDecimals": 64.19,
+      "hospitalityLuxuryScore": 63.8,
+      "hospitalityLuxuryPoints": 17.22,
+      "economicCommandScore": 75.4,
+      "economicCommandPoints": 13.58,
+      "connectivityScore": 41.4,
+      "connectivityPoints": 5.8,
+      "skylineArchitectureScore": 58.2,
+      "skylineArchitecturePoints": 7.57,
+      "governanceInstitutionsScore": 59.1,
+      "governanceInstitutionsPoints": 5.91,
+      "cultureTourismScore": 69.3,
+      "cultureTourismPoints": 5.55,
+      "knowledgeInnovationScore": 83.8,
+      "knowledgeInnovationPoints": 5.87,
+      "urbanQualityPublicRealmScore": 90,
+      "urbanQualityPublicRealmPoints": 2.7,
+      "categories": {
+        "hospitalityLuxury": {
+          "label": "Hospitality & luxury lifestyle",
+          "weight": 0.27,
+          "score": 63.8,
+          "points": 17.22
+        },
+        "economicCommand": {
+          "label": "Economy & global business",
+          "weight": 0.18,
+          "score": 75.4,
+          "points": 13.58
+        },
+        "connectivity": {
+          "label": "Connectivity & infrastructure",
+          "weight": 0.14,
+          "score": 41.4,
+          "points": 5.8
+        },
+        "skylineArchitecture": {
+          "label": "Skyline & architecture",
+          "weight": 0.13,
+          "score": 58.2,
+          "points": 7.57
+        },
+        "governanceInstitutions": {
+          "label": "Governance & global influence",
+          "weight": 0.1,
+          "score": 59.1,
+          "points": 5.91
+        },
+        "cultureTourism": {
+          "label": "Heritage & global events",
+          "weight": 0.08,
+          "score": 69.3,
+          "points": 5.55
+        },
+        "knowledgeInnovation": {
+          "label": "Knowledge & innovation",
+          "weight": 0.07,
+          "score": 83.8,
+          "points": 5.87
+        },
+        "urbanQualityPublicRealm": {
+          "label": "Air quality",
+          "weight": 0.03,
+          "score": 90,
+          "points": 2.7
+        }
+      },
+      "links": {
+        "page": "https://mp.vstxx.com/metros/los-angeles/",
+        "markdown": "https://mp.vstxx.com/metros/los-angeles.md",
+        "evidence": "https://mp.vstxx.com/data/metros/los-angeles.json",
+        "app": "https://mp.vstxx.com/#city/los-angeles"
+      }
+    },
+    {
+      "rank": 7,
+      "metroId": "bangkok",
+      "metro": "Bangkok",
+      "country": "Thailand",
+      "selection": "population",
+      "score": 57.9,
+      "scoreTwoDecimals": 57.9,
+      "hospitalityLuxuryScore": 62.2,
+      "hospitalityLuxuryPoints": 16.81,
+      "economicCommandScore": 54.4,
+      "economicCommandPoints": 9.79,
+      "connectivityScore": 54.8,
+      "connectivityPoints": 7.68,
+      "skylineArchitectureScore": 82.6,
+      "skylineArchitecturePoints": 10.73,
+      "governanceInstitutionsScore": 87.9,
+      "governanceInstitutionsPoints": 8.79,
+      "cultureTourismScore": 0,
+      "cultureTourismPoints": 0,
+      "knowledgeInnovationScore": 26.9,
+      "knowledgeInnovationPoints": 1.88,
+      "urbanQualityPublicRealmScore": 73.9,
+      "urbanQualityPublicRealmPoints": 2.22,
+      "categories": {
+        "hospitalityLuxury": {
+          "label": "Hospitality & luxury lifestyle",
+          "weight": 0.27,
+          "score": 62.2,
+          "points": 16.81
+        },
+        "economicCommand": {
+          "label": "Economy & global business",
+          "weight": 0.18,
+          "score": 54.4,
+          "points": 9.79
+        },
+        "connectivity": {
+          "label": "Connectivity & infrastructure",
+          "weight": 0.14,
+          "score": 54.8,
+          "points": 7.68
+        },
+        "skylineArchitecture": {
+          "label": "Skyline & architecture",
+          "weight": 0.13,
+          "score": 82.6,
+          "points": 10.73
+        },
+        "governanceInstitutions": {
+          "label": "Governance & global influence",
+          "weight": 0.1,
+          "score": 87.9,
+          "points": 8.79
+        },
+        "cultureTourism": {
+          "label": "Heritage & global events",
+          "weight": 0.08,
+          "score": 0,
+          "points": 0
+        },
+        "knowledgeInnovation": {
+          "label": "Knowledge & innovation",
+          "weight": 0.07,
+          "score": 26.9,
+          "points": 1.88
+        },
+        "urbanQualityPublicRealm": {
+          "label": "Air quality",
+          "weight": 0.03,
+          "score": 73.9,
+          "points": 2.22
+        }
+      },
+      "links": {
+        "page": "https://mp.vstxx.com/metros/bangkok/",
+        "markdown": "https://mp.vstxx.com/metros/bangkok.md",
+        "evidence": "https://mp.vstxx.com/data/metros/bangkok.json",
+        "app": "https://mp.vstxx.com/#city/bangkok"
+      }
+    },
+    {
+      "rank": 8,
+      "metroId": "guangzhou",
+      "metro": "Guangzhou",
+      "country": "China",
+      "selection": "population",
+      "score": 55.7,
+      "scoreTwoDecimals": 55.66,
+      "hospitalityLuxuryScore": 44.3,
+      "hospitalityLuxuryPoints": 11.97,
+      "economicCommandScore": 70,
+      "economicCommandPoints": 12.61,
+      "connectivityScore": 31.4,
+      "connectivityPoints": 4.4,
+      "skylineArchitectureScore": 97.3,
+      "skylineArchitecturePoints": 12.65,
+      "governanceInstitutionsScore": 62.1,
+      "governanceInstitutionsPoints": 6.21,
+      "cultureTourismScore": 25,
+      "cultureTourismPoints": 2,
+      "knowledgeInnovationScore": 55.8,
+      "knowledgeInnovationPoints": 3.91,
+      "urbanQualityPublicRealmScore": 63.9,
+      "urbanQualityPublicRealmPoints": 1.92,
+      "categories": {
+        "hospitalityLuxury": {
+          "label": "Hospitality & luxury lifestyle",
+          "weight": 0.27,
+          "score": 44.3,
+          "points": 11.97
+        },
+        "economicCommand": {
+          "label": "Economy & global business",
+          "weight": 0.18,
+          "score": 70,
+          "points": 12.61
+        },
+        "connectivity": {
+          "label": "Connectivity & infrastructure",
+          "weight": 0.14,
+          "score": 31.4,
+          "points": 4.4
+        },
+        "skylineArchitecture": {
+          "label": "Skyline & architecture",
+          "weight": 0.13,
+          "score": 97.3,
+          "points": 12.65
+        },
+        "governanceInstitutions": {
+          "label": "Governance & global influence",
+          "weight": 0.1,
+          "score": 62.1,
+          "points": 6.21
+        },
+        "cultureTourism": {
+          "label": "Heritage & global events",
+          "weight": 0.08,
+          "score": 25,
+          "points": 2
+        },
+        "knowledgeInnovation": {
+          "label": "Knowledge & innovation",
+          "weight": 0.07,
+          "score": 55.8,
+          "points": 3.91
+        },
+        "urbanQualityPublicRealm": {
+          "label": "Air quality",
+          "weight": 0.03,
+          "score": 63.9,
+          "points": 1.92
+        }
+      },
+      "links": {
+        "page": "https://mp.vstxx.com/metros/guangzhou/",
+        "markdown": "https://mp.vstxx.com/metros/guangzhou.md",
+        "evidence": "https://mp.vstxx.com/data/metros/guangzhou.json",
+        "app": "https://mp.vstxx.com/#city/guangzhou"
+      }
+    },
+    {
+      "rank": 9,
+      "metroId": "jakarta",
+      "metro": "Jakarta",
+      "country": "Indonesia",
+      "selection": "population",
+      "score": 54.7,
+      "scoreTwoDecimals": 54.68,
+      "hospitalityLuxuryScore": 50.6,
+      "hospitalityLuxuryPoints": 13.66,
+      "economicCommandScore": 56.7,
+      "economicCommandPoints": 10.21,
+      "connectivityScore": 60.2,
+      "connectivityPoints": 8.43,
+      "skylineArchitectureScore": 78.4,
+      "skylineArchitecturePoints": 10.19,
+      "governanceInstitutionsScore": 83.3,
+      "governanceInstitutionsPoints": 8.33,
+      "cultureTourismScore": 0,
+      "cultureTourismPoints": 0,
+      "knowledgeInnovationScore": 30.9,
+      "knowledgeInnovationPoints": 2.16,
+      "urbanQualityPublicRealmScore": 55.9,
+      "urbanQualityPublicRealmPoints": 1.68,
+      "categories": {
+        "hospitalityLuxury": {
+          "label": "Hospitality & luxury lifestyle",
+          "weight": 0.27,
+          "score": 50.6,
+          "points": 13.66
+        },
+        "economicCommand": {
+          "label": "Economy & global business",
+          "weight": 0.18,
+          "score": 56.7,
+          "points": 10.21
+        },
+        "connectivity": {
+          "label": "Connectivity & infrastructure",
+          "weight": 0.14,
+          "score": 60.2,
+          "points": 8.43
+        },
+        "skylineArchitecture": {
+          "label": "Skyline & architecture",
+          "weight": 0.13,
+          "score": 78.4,
+          "points": 10.19
+        },
+        "governanceInstitutions": {
+          "label": "Governance & global influence",
+          "weight": 0.1,
+          "score": 83.3,
+          "points": 8.33
+        },
+        "cultureTourism": {
+          "label": "Heritage & global events",
+          "weight": 0.08,
+          "score": 0,
+          "points": 0
+        },
+        "knowledgeInnovation": {
+          "label": "Knowledge & innovation",
+          "weight": 0.07,
+          "score": 30.9,
+          "points": 2.16
+        },
+        "urbanQualityPublicRealm": {
+          "label": "Air quality",
+          "weight": 0.03,
+          "score": 55.9,
+          "points": 1.68
+        }
+      },
+      "links": {
+        "page": "https://mp.vstxx.com/metros/jakarta/",
+        "markdown": "https://mp.vstxx.com/metros/jakarta.md",
+        "evidence": "https://mp.vstxx.com/data/metros/jakarta.json",
+        "app": "https://mp.vstxx.com/#city/jakarta"
+      }
+    },
+    {
+      "rank": 10,
+      "metroId": "mexico-city",
+      "metro": "Mexico City",
+      "country": "Mexico",
+      "selection": "population",
+      "score": 50.2,
+      "scoreTwoDecimals": 50.25,
+      "hospitalityLuxuryScore": 36.9,
+      "hospitalityLuxuryPoints": 9.97,
+      "economicCommandScore": 56.2,
+      "economicCommandPoints": 10.11,
+      "connectivityScore": 30.5,
+      "connectivityPoints": 4.27,
+      "skylineArchitectureScore": 46.9,
+      "skylineArchitecturePoints": 6.09,
+      "governanceInstitutionsScore": 72.7,
+      "governanceInstitutionsPoints": 7.27,
+      "cultureTourismScore": 100,
+      "cultureTourismPoints": 8,
+      "knowledgeInnovationScore": 33.4,
+      "knowledgeInnovationPoints": 2.34,
+      "urbanQualityPublicRealmScore": 72.9,
+      "urbanQualityPublicRealmPoints": 2.19,
+      "categories": {
+        "hospitalityLuxury": {
+          "label": "Hospitality & luxury lifestyle",
+          "weight": 0.27,
+          "score": 36.9,
+          "points": 9.97
+        },
+        "economicCommand": {
+          "label": "Economy & global business",
+          "weight": 0.18,
+          "score": 56.2,
+          "points": 10.11
+        },
+        "connectivity": {
+          "label": "Connectivity & infrastructure",
+          "weight": 0.14,
+          "score": 30.5,
+          "points": 4.27
+        },
+        "skylineArchitecture": {
+          "label": "Skyline & architecture",
+          "weight": 0.13,
+          "score": 46.9,
+          "points": 6.09
+        },
+        "governanceInstitutions": {
+          "label": "Governance & global influence",
+          "weight": 0.1,
+          "score": 72.7,
+          "points": 7.27
+        },
+        "cultureTourism": {
+          "label": "Heritage & global events",
+          "weight": 0.08,
+          "score": 100,
+          "points": 8
+        },
+        "knowledgeInnovation": {
+          "label": "Knowledge & innovation",
+          "weight": 0.07,
+          "score": 33.4,
+          "points": 2.34
+        },
+        "urbanQualityPublicRealm": {
+          "label": "Air quality",
+          "weight": 0.03,
+          "score": 72.9,
+          "points": 2.19
+        }
+      },
+      "links": {
+        "page": "https://mp.vstxx.com/metros/mexico-city/",
+        "markdown": "https://mp.vstxx.com/metros/mexico-city.md",
+        "evidence": "https://mp.vstxx.com/data/metros/mexico-city.json",
+        "app": "https://mp.vstxx.com/#city/mexico-city"
+      }
+    },
+    {
+      "rank": 11,
+      "metroId": "mumbai",
+      "metro": "Mumbai",
+      "country": "India",
+      "selection": "population",
+      "score": 49.8,
+      "scoreTwoDecimals": 49.82,
+      "hospitalityLuxuryScore": 42.8,
+      "hospitalityLuxuryPoints": 11.55,
+      "economicCommandScore": 64.1,
+      "economicCommandPoints": 11.55,
+      "connectivityScore": 30.7,
+      "connectivityPoints": 4.3,
+      "skylineArchitectureScore": 75.1,
+      "skylineArchitecturePoints": 9.76,
+      "governanceInstitutionsScore": 56.1,
+      "governanceInstitutionsPoints": 5.61,
+      "cultureTourismScore": 30.7,
+      "cultureTourismPoints": 2.45,
+      "knowledgeInnovationScore": 42.4,
+      "knowledgeInnovationPoints": 2.97,
+      "urbanQualityPublicRealmScore": 54.6,
+      "urbanQualityPublicRealmPoints": 1.64,
+      "categories": {
+        "hospitalityLuxury": {
+          "label": "Hospitality & luxury lifestyle",
+          "weight": 0.27,
+          "score": 42.8,
+          "points": 11.55
+        },
+        "economicCommand": {
+          "label": "Economy & global business",
+          "weight": 0.18,
+          "score": 64.1,
+          "points": 11.55
+        },
+        "connectivity": {
+          "label": "Connectivity & infrastructure",
+          "weight": 0.14,
+          "score": 30.7,
+          "points": 4.3
+        },
+        "skylineArchitecture": {
+          "label": "Skyline & architecture",
+          "weight": 0.13,
+          "score": 75.1,
+          "points": 9.76
+        },
+        "governanceInstitutions": {
+          "label": "Governance & global influence",
+          "weight": 0.1,
+          "score": 56.1,
+          "points": 5.61
+        },
+        "cultureTourism": {
+          "label": "Heritage & global events",
+          "weight": 0.08,
+          "score": 30.7,
+          "points": 2.45
+        },
+        "knowledgeInnovation": {
+          "label": "Knowledge & innovation",
+          "weight": 0.07,
+          "score": 42.4,
+          "points": 2.97
+        },
+        "urbanQualityPublicRealm": {
+          "label": "Air quality",
+          "weight": 0.03,
+          "score": 54.6,
+          "points": 1.64
+        }
+      },
+      "links": {
+        "page": "https://mp.vstxx.com/metros/mumbai/",
+        "markdown": "https://mp.vstxx.com/metros/mumbai.md",
+        "evidence": "https://mp.vstxx.com/data/metros/mumbai.json",
+        "app": "https://mp.vstxx.com/#city/mumbai"
+      }
+    },
+    {
+      "rank": 12,
+      "metroId": "moscow",
+      "metro": "Moscow",
+      "country": "Russia",
+      "selection": "population",
+      "score": 49.4,
+      "scoreTwoDecimals": 49.38,
+      "hospitalityLuxuryScore": 0,
+      "hospitalityLuxuryPoints": 0,
+      "economicCommandScore": 41.3,
+      "economicCommandPoints": 7.43,
+      "connectivityScore": 73,
+      "connectivityPoints": 10.22,
+      "skylineArchitectureScore": 77.4,
+      "skylineArchitecturePoints": 10.07,
+      "governanceInstitutionsScore": 92.4,
+      "governanceInstitutionsPoints": 9.24,
+      "cultureTourismScore": 88.7,
+      "cultureTourismPoints": 7.09,
+      "knowledgeInnovationScore": 40.8,
+      "knowledgeInnovationPoints": 2.85,
+      "urbanQualityPublicRealmScore": 82.7,
+      "urbanQualityPublicRealmPoints": 2.48,
+      "categories": {
+        "hospitalityLuxury": {
+          "label": "Hospitality & luxury lifestyle",
+          "weight": 0.27,
+          "score": 0,
+          "points": 0
+        },
+        "economicCommand": {
+          "label": "Economy & global business",
+          "weight": 0.18,
+          "score": 41.3,
+          "points": 7.43
+        },
+        "connectivity": {
+          "label": "Connectivity & infrastructure",
+          "weight": 0.14,
+          "score": 73,
+          "points": 10.22
+        },
+        "skylineArchitecture": {
+          "label": "Skyline & architecture",
+          "weight": 0.13,
+          "score": 77.4,
+          "points": 10.07
+        },
+        "governanceInstitutions": {
+          "label": "Governance & global influence",
+          "weight": 0.1,
+          "score": 92.4,
+          "points": 9.24
+        },
+        "cultureTourism": {
+          "label": "Heritage & global events",
+          "weight": 0.08,
+          "score": 88.7,
+          "points": 7.09
+        },
+        "knowledgeInnovation": {
+          "label": "Knowledge & innovation",
+          "weight": 0.07,
+          "score": 40.8,
+          "points": 2.85
+        },
+        "urbanQualityPublicRealm": {
+          "label": "Air quality",
+          "weight": 0.03,
+          "score": 82.7,
+          "points": 2.48
+        }
+      },
+      "links": {
+        "page": "https://mp.vstxx.com/metros/moscow/",
+        "markdown": "https://mp.vstxx.com/metros/moscow.md",
+        "evidence": "https://mp.vstxx.com/data/metros/moscow.json",
+        "app": "https://mp.vstxx.com/#city/moscow"
+      }
+    },
+    {
+      "rank": 13,
+      "metroId": "delhi",
+      "metro": "Delhi",
+      "country": "India",
+      "selection": "population",
+      "score": 45,
+      "scoreTwoDecimals": 44.98,
+      "hospitalityLuxuryScore": 39.2,
+      "hospitalityLuxuryPoints": 10.59,
+      "economicCommandScore": 53.1,
+      "economicCommandPoints": 9.55,
+      "connectivityScore": 38.4,
+      "connectivityPoints": 5.38,
+      "skylineArchitectureScore": 25.1,
+      "skylineArchitecturePoints": 3.26,
+      "governanceInstitutionsScore": 97,
+      "governanceInstitutionsPoints": 9.7,
+      "cultureTourismScore": 38.7,
+      "cultureTourismPoints": 3.09,
+      "knowledgeInnovationScore": 48.7,
+      "knowledgeInnovationPoints": 3.41,
+      "urbanQualityPublicRealmScore": 0,
+      "urbanQualityPublicRealmPoints": 0,
+      "categories": {
+        "hospitalityLuxury": {
+          "label": "Hospitality & luxury lifestyle",
+          "weight": 0.27,
+          "score": 39.2,
+          "points": 10.59
+        },
+        "economicCommand": {
+          "label": "Economy & global business",
+          "weight": 0.18,
+          "score": 53.1,
+          "points": 9.55
+        },
+        "connectivity": {
+          "label": "Connectivity & infrastructure",
+          "weight": 0.14,
+          "score": 38.4,
+          "points": 5.38
+        },
+        "skylineArchitecture": {
+          "label": "Skyline & architecture",
+          "weight": 0.13,
+          "score": 25.1,
+          "points": 3.26
+        },
+        "governanceInstitutions": {
+          "label": "Governance & global influence",
+          "weight": 0.1,
+          "score": 97,
+          "points": 9.7
+        },
+        "cultureTourism": {
+          "label": "Heritage & global events",
+          "weight": 0.08,
+          "score": 38.7,
+          "points": 3.09
+        },
+        "knowledgeInnovation": {
+          "label": "Knowledge & innovation",
+          "weight": 0.07,
+          "score": 48.7,
+          "points": 3.41
+        },
+        "urbanQualityPublicRealm": {
+          "label": "Air quality",
+          "weight": 0.03,
+          "score": 0,
+          "points": 0
+        }
+      },
+      "links": {
+        "page": "https://mp.vstxx.com/metros/delhi/",
+        "markdown": "https://mp.vstxx.com/metros/delhi.md",
+        "evidence": "https://mp.vstxx.com/data/metros/delhi.json",
+        "app": "https://mp.vstxx.com/#city/delhi"
+      }
+    },
+    {
+      "rank": 14,
+      "metroId": "warsaw",
+      "metro": "Warsaw",
+      "country": "Poland",
+      "selection": "special",
+      "score": 44.6,
+      "scoreTwoDecimals": 44.58,
+      "hospitalityLuxuryScore": 23.7,
+      "hospitalityLuxuryPoints": 6.41,
+      "economicCommandScore": 53.3,
+      "economicCommandPoints": 9.59,
+      "connectivityScore": 67.5,
+      "connectivityPoints": 9.45,
+      "skylineArchitectureScore": 40.1,
+      "skylineArchitecturePoints": 5.22,
+      "governanceInstitutionsScore": 81.8,
+      "governanceInstitutionsPoints": 8.18,
+      "cultureTourismScore": 19.3,
+      "cultureTourismPoints": 1.55,
+      "knowledgeInnovationScore": 23.4,
+      "knowledgeInnovationPoints": 1.63,
+      "urbanQualityPublicRealmScore": 85,
+      "urbanQualityPublicRealmPoints": 2.55,
+      "categories": {
+        "hospitalityLuxury": {
+          "label": "Hospitality & luxury lifestyle",
+          "weight": 0.27,
+          "score": 23.7,
+          "points": 6.41
+        },
+        "economicCommand": {
+          "label": "Economy & global business",
+          "weight": 0.18,
+          "score": 53.3,
+          "points": 9.59
+        },
+        "connectivity": {
+          "label": "Connectivity & infrastructure",
+          "weight": 0.14,
+          "score": 67.5,
+          "points": 9.45
+        },
+        "skylineArchitecture": {
+          "label": "Skyline & architecture",
+          "weight": 0.13,
+          "score": 40.1,
+          "points": 5.22
+        },
+        "governanceInstitutions": {
+          "label": "Governance & global influence",
+          "weight": 0.1,
+          "score": 81.8,
+          "points": 8.18
+        },
+        "cultureTourism": {
+          "label": "Heritage & global events",
+          "weight": 0.08,
+          "score": 19.3,
+          "points": 1.55
+        },
+        "knowledgeInnovation": {
+          "label": "Knowledge & innovation",
+          "weight": 0.07,
+          "score": 23.4,
+          "points": 1.63
+        },
+        "urbanQualityPublicRealm": {
+          "label": "Air quality",
+          "weight": 0.03,
+          "score": 85,
+          "points": 2.55
+        }
+      },
+      "links": {
+        "page": "https://mp.vstxx.com/metros/warsaw/",
+        "markdown": "https://mp.vstxx.com/metros/warsaw.md",
+        "evidence": "https://mp.vstxx.com/data/metros/warsaw.json",
+        "app": "https://mp.vstxx.com/#city/warsaw"
+      }
+    },
+    {
+      "rank": 15,
+      "metroId": "manila",
+      "metro": "Manila",
+      "country": "Philippines",
+      "selection": "population",
+      "score": 42.4,
+      "scoreTwoDecimals": 42.41,
+      "hospitalityLuxuryScore": 34.6,
+      "hospitalityLuxuryPoints": 9.34,
+      "economicCommandScore": 37.1,
+      "economicCommandPoints": 6.67,
+      "connectivityScore": 32.8,
+      "connectivityPoints": 4.59,
+      "skylineArchitectureScore": 68.9,
+      "skylineArchitecturePoints": 8.96,
+      "governanceInstitutionsScore": 78.8,
+      "governanceInstitutionsPoints": 7.88,
+      "cultureTourismScore": 19.3,
+      "cultureTourismPoints": 1.55,
+      "knowledgeInnovationScore": 17.8,
+      "knowledgeInnovationPoints": 1.24,
+      "urbanQualityPublicRealmScore": 72.8,
+      "urbanQualityPublicRealmPoints": 2.19,
+      "categories": {
+        "hospitalityLuxury": {
+          "label": "Hospitality & luxury lifestyle",
+          "weight": 0.27,
+          "score": 34.6,
+          "points": 9.34
+        },
+        "economicCommand": {
+          "label": "Economy & global business",
+          "weight": 0.18,
+          "score": 37.1,
+          "points": 6.67
+        },
+        "connectivity": {
+          "label": "Connectivity & infrastructure",
+          "weight": 0.14,
+          "score": 32.8,
+          "points": 4.59
+        },
+        "skylineArchitecture": {
+          "label": "Skyline & architecture",
+          "weight": 0.13,
+          "score": 68.9,
+          "points": 8.96
+        },
+        "governanceInstitutions": {
+          "label": "Governance & global influence",
+          "weight": 0.1,
+          "score": 78.8,
+          "points": 7.88
+        },
+        "cultureTourism": {
+          "label": "Heritage & global events",
+          "weight": 0.08,
+          "score": 19.3,
+          "points": 1.55
+        },
+        "knowledgeInnovation": {
+          "label": "Knowledge & innovation",
+          "weight": 0.07,
+          "score": 17.8,
+          "points": 1.24
+        },
+        "urbanQualityPublicRealm": {
+          "label": "Air quality",
+          "weight": 0.03,
+          "score": 72.8,
+          "points": 2.19
+        }
+      },
+      "links": {
+        "page": "https://mp.vstxx.com/metros/manila/",
+        "markdown": "https://mp.vstxx.com/metros/manila.md",
+        "evidence": "https://mp.vstxx.com/data/metros/manila.json",
+        "app": "https://mp.vstxx.com/#city/manila"
+      }
+    },
+    {
+      "rank": 16,
+      "metroId": "sao-paulo",
+      "metro": "São Paulo",
+      "country": "Brazil",
+      "selection": "population",
+      "score": 39,
+      "scoreTwoDecimals": 38.98,
+      "hospitalityLuxuryScore": 27.3,
+      "hospitalityLuxuryPoints": 7.38,
+      "economicCommandScore": 55.8,
+      "economicCommandPoints": 10.04,
+      "connectivityScore": 33.4,
+      "connectivityPoints": 4.67,
+      "skylineArchitectureScore": 34,
+      "skylineArchitecturePoints": 4.42,
+      "governanceInstitutionsScore": 51.5,
+      "governanceInstitutionsPoints": 5.15,
+      "cultureTourismScore": 25,
+      "cultureTourismPoints": 2,
+      "knowledgeInnovationScore": 40.9,
+      "knowledgeInnovationPoints": 2.86,
+      "urbanQualityPublicRealmScore": 82.2,
+      "urbanQualityPublicRealmPoints": 2.47,
+      "categories": {
+        "hospitalityLuxury": {
+          "label": "Hospitality & luxury lifestyle",
+          "weight": 0.27,
+          "score": 27.3,
+          "points": 7.38
+        },
+        "economicCommand": {
+          "label": "Economy & global business",
+          "weight": 0.18,
+          "score": 55.8,
+          "points": 10.04
+        },
+        "connectivity": {
+          "label": "Connectivity & infrastructure",
+          "weight": 0.14,
+          "score": 33.4,
+          "points": 4.67
+        },
+        "skylineArchitecture": {
+          "label": "Skyline & architecture",
+          "weight": 0.13,
+          "score": 34,
+          "points": 4.42
+        },
+        "governanceInstitutions": {
+          "label": "Governance & global influence",
+          "weight": 0.1,
+          "score": 51.5,
+          "points": 5.15
+        },
+        "cultureTourism": {
+          "label": "Heritage & global events",
+          "weight": 0.08,
+          "score": 25,
+          "points": 2
+        },
+        "knowledgeInnovation": {
+          "label": "Knowledge & innovation",
+          "weight": 0.07,
+          "score": 40.9,
+          "points": 2.86
+        },
+        "urbanQualityPublicRealm": {
+          "label": "Air quality",
+          "weight": 0.03,
+          "score": 82.2,
+          "points": 2.47
+        }
+      },
+      "links": {
+        "page": "https://mp.vstxx.com/metros/sao-paulo/",
+        "markdown": "https://mp.vstxx.com/metros/sao-paulo.md",
+        "evidence": "https://mp.vstxx.com/data/metros/sao-paulo.json",
+        "app": "https://mp.vstxx.com/#city/sao-paulo"
+      }
+    },
+    {
+      "rank": 17,
+      "metroId": "cairo",
+      "metro": "Cairo",
+      "country": "Egypt",
+      "selection": "population",
+      "score": 36.8,
+      "scoreTwoDecimals": 36.76,
+      "hospitalityLuxuryScore": 40.6,
+      "hospitalityLuxuryPoints": 10.95,
+      "economicCommandScore": 33,
+      "economicCommandPoints": 5.95,
+      "connectivityScore": 41.3,
+      "connectivityPoints": 5.79,
+      "skylineArchitectureScore": 0,
+      "skylineArchitecturePoints": 0,
+      "governanceInstitutionsScore": 87.9,
+      "governanceInstitutionsPoints": 8.79,
+      "cultureTourismScore": 30.7,
+      "cultureTourismPoints": 2.45,
+      "knowledgeInnovationScore": 20.6,
+      "knowledgeInnovationPoints": 1.44,
+      "urbanQualityPublicRealmScore": 46.3,
+      "urbanQualityPublicRealmPoints": 1.39,
+      "categories": {
+        "hospitalityLuxury": {
+          "label": "Hospitality & luxury lifestyle",
+          "weight": 0.27,
+          "score": 40.6,
+          "points": 10.95
+        },
+        "economicCommand": {
+          "label": "Economy & global business",
+          "weight": 0.18,
+          "score": 33,
+          "points": 5.95
+        },
+        "connectivity": {
+          "label": "Connectivity & infrastructure",
+          "weight": 0.14,
+          "score": 41.3,
+          "points": 5.79
+        },
+        "skylineArchitecture": {
+          "label": "Skyline & architecture",
+          "weight": 0.13,
+          "score": 0,
+          "points": 0
+        },
+        "governanceInstitutions": {
+          "label": "Governance & global influence",
+          "weight": 0.1,
+          "score": 87.9,
+          "points": 8.79
+        },
+        "cultureTourism": {
+          "label": "Heritage & global events",
+          "weight": 0.08,
+          "score": 30.7,
+          "points": 2.45
+        },
+        "knowledgeInnovation": {
+          "label": "Knowledge & innovation",
+          "weight": 0.07,
+          "score": 20.6,
+          "points": 1.44
+        },
+        "urbanQualityPublicRealm": {
+          "label": "Air quality",
+          "weight": 0.03,
+          "score": 46.3,
+          "points": 1.39
+        }
+      },
+      "links": {
+        "page": "https://mp.vstxx.com/metros/cairo/",
+        "markdown": "https://mp.vstxx.com/metros/cairo.md",
+        "evidence": "https://mp.vstxx.com/data/metros/cairo.json",
+        "app": "https://mp.vstxx.com/#city/cairo"
+      }
+    },
+    {
+      "rank": 18,
+      "metroId": "kolkata",
+      "metro": "Kolkata",
+      "country": "India",
+      "selection": "population",
+      "score": 18.1,
+      "scoreTwoDecimals": 18.07,
+      "hospitalityLuxuryScore": 17.5,
+      "hospitalityLuxuryPoints": 4.72,
+      "economicCommandScore": 20.5,
+      "economicCommandPoints": 3.7,
+      "connectivityScore": 15.4,
+      "connectivityPoints": 2.16,
+      "skylineArchitectureScore": 26.2,
+      "skylineArchitecturePoints": 3.41,
+      "governanceInstitutionsScore": 21.2,
+      "governanceInstitutionsPoints": 2.12,
+      "cultureTourismScore": 0,
+      "cultureTourismPoints": 0,
+      "knowledgeInnovationScore": 10.3,
+      "knowledgeInnovationPoints": 0.72,
+      "urbanQualityPublicRealmScore": 41.5,
+      "urbanQualityPublicRealmPoints": 1.25,
+      "categories": {
+        "hospitalityLuxury": {
+          "label": "Hospitality & luxury lifestyle",
+          "weight": 0.27,
+          "score": 17.5,
+          "points": 4.72
+        },
+        "economicCommand": {
+          "label": "Economy & global business",
+          "weight": 0.18,
+          "score": 20.5,
+          "points": 3.7
+        },
+        "connectivity": {
+          "label": "Connectivity & infrastructure",
+          "weight": 0.14,
+          "score": 15.4,
+          "points": 2.16
+        },
+        "skylineArchitecture": {
+          "label": "Skyline & architecture",
+          "weight": 0.13,
+          "score": 26.2,
+          "points": 3.41
+        },
+        "governanceInstitutions": {
+          "label": "Governance & global influence",
+          "weight": 0.1,
+          "score": 21.2,
+          "points": 2.12
+        },
+        "cultureTourism": {
+          "label": "Heritage & global events",
+          "weight": 0.08,
+          "score": 0,
+          "points": 0
+        },
+        "knowledgeInnovation": {
+          "label": "Knowledge & innovation",
+          "weight": 0.07,
+          "score": 10.3,
+          "points": 0.72
+        },
+        "urbanQualityPublicRealm": {
+          "label": "Air quality",
+          "weight": 0.03,
+          "score": 41.5,
+          "points": 1.25
+        }
+      },
+      "links": {
+        "page": "https://mp.vstxx.com/metros/kolkata/",
+        "markdown": "https://mp.vstxx.com/metros/kolkata.md",
+        "evidence": "https://mp.vstxx.com/data/metros/kolkata.json",
+        "app": "https://mp.vstxx.com/#city/kolkata"
+      }
+    },
+    {
+      "rank": 19,
+      "metroId": "dhaka",
+      "metro": "Dhaka",
+      "country": "Bangladesh",
+      "selection": "population",
+      "score": 17.3,
+      "scoreTwoDecimals": 17.35,
+      "hospitalityLuxuryScore": 9.5,
+      "hospitalityLuxuryPoints": 2.55,
+      "economicCommandScore": 28.1,
+      "economicCommandPoints": 5.06,
+      "connectivityScore": 16.1,
+      "connectivityPoints": 2.25,
+      "skylineArchitectureScore": 9.9,
+      "skylineArchitecturePoints": 1.29,
+      "governanceInstitutionsScore": 53,
+      "governanceInstitutionsPoints": 5.3,
+      "cultureTourismScore": 0,
+      "cultureTourismPoints": 0,
+      "knowledgeInnovationScore": 12.7,
+      "knowledgeInnovationPoints": 0.89,
+      "urbanQualityPublicRealmScore": 0,
+      "urbanQualityPublicRealmPoints": 0,
+      "categories": {
+        "hospitalityLuxury": {
+          "label": "Hospitality & luxury lifestyle",
+          "weight": 0.27,
+          "score": 9.5,
+          "points": 2.55
+        },
+        "economicCommand": {
+          "label": "Economy & global business",
+          "weight": 0.18,
+          "score": 28.1,
+          "points": 5.06
+        },
+        "connectivity": {
+          "label": "Connectivity & infrastructure",
+          "weight": 0.14,
+          "score": 16.1,
+          "points": 2.25
+        },
+        "skylineArchitecture": {
+          "label": "Skyline & architecture",
+          "weight": 0.13,
+          "score": 9.9,
+          "points": 1.29
+        },
+        "governanceInstitutions": {
+          "label": "Governance & global influence",
+          "weight": 0.1,
+          "score": 53,
+          "points": 5.3
+        },
+        "cultureTourism": {
+          "label": "Heritage & global events",
+          "weight": 0.08,
+          "score": 0,
+          "points": 0
+        },
+        "knowledgeInnovation": {
+          "label": "Knowledge & innovation",
+          "weight": 0.07,
+          "score": 12.7,
+          "points": 0.89
+        },
+        "urbanQualityPublicRealm": {
+          "label": "Air quality",
+          "weight": 0.03,
+          "score": 0,
+          "points": 0
+        }
+      },
+      "links": {
+        "page": "https://mp.vstxx.com/metros/dhaka/",
+        "markdown": "https://mp.vstxx.com/metros/dhaka.md",
+        "evidence": "https://mp.vstxx.com/data/metros/dhaka.json",
+        "app": "https://mp.vstxx.com/#city/dhaka"
+      }
+    },
+    {
+      "rank": 20,
+      "metroId": "karachi",
+      "metro": "Karachi",
+      "country": "Pakistan",
+      "selection": "population",
+      "score": 12.3,
+      "scoreTwoDecimals": 12.27,
+      "hospitalityLuxuryScore": 0,
+      "hospitalityLuxuryPoints": 0,
+      "economicCommandScore": 28.9,
+      "economicCommandPoints": 5.2,
+      "connectivityScore": 9.6,
+      "connectivityPoints": 1.35,
+      "skylineArchitectureScore": 17.1,
+      "skylineArchitecturePoints": 2.22,
+      "governanceInstitutionsScore": 24.2,
+      "governanceInstitutionsPoints": 2.42,
+      "cultureTourismScore": 0,
+      "cultureTourismPoints": 0,
+      "knowledgeInnovationScore": 6,
+      "knowledgeInnovationPoints": 0.42,
+      "urbanQualityPublicRealmScore": 22.2,
+      "urbanQualityPublicRealmPoints": 0.67,
+      "categories": {
+        "hospitalityLuxury": {
+          "label": "Hospitality & luxury lifestyle",
+          "weight": 0.27,
+          "score": 0,
+          "points": 0
+        },
+        "economicCommand": {
+          "label": "Economy & global business",
+          "weight": 0.18,
+          "score": 28.9,
+          "points": 5.2
+        },
+        "connectivity": {
+          "label": "Connectivity & infrastructure",
+          "weight": 0.14,
+          "score": 9.6,
+          "points": 1.35
+        },
+        "skylineArchitecture": {
+          "label": "Skyline & architecture",
+          "weight": 0.13,
+          "score": 17.1,
+          "points": 2.22
+        },
+        "governanceInstitutions": {
+          "label": "Governance & global influence",
+          "weight": 0.1,
+          "score": 24.2,
+          "points": 2.42
+        },
+        "cultureTourism": {
+          "label": "Heritage & global events",
+          "weight": 0.08,
+          "score": 0,
+          "points": 0
+        },
+        "knowledgeInnovation": {
+          "label": "Knowledge & innovation",
+          "weight": 0.07,
+          "score": 6,
+          "points": 0.42
+        },
+        "urbanQualityPublicRealm": {
+          "label": "Air quality",
+          "weight": 0.03,
+          "score": 22.2,
+          "points": 0.67
+        }
+      },
+      "links": {
+        "page": "https://mp.vstxx.com/metros/karachi/",
+        "markdown": "https://mp.vstxx.com/metros/karachi.md",
+        "evidence": "https://mp.vstxx.com/data/metros/karachi.json",
+        "app": "https://mp.vstxx.com/#city/karachi"
+      }
+    },
+    {
+      "rank": 21,
+      "metroId": "lahore",
+      "metro": "Lahore",
+      "country": "Pakistan",
+      "selection": "population",
+      "score": 8.9,
+      "scoreTwoDecimals": 8.91,
+      "hospitalityLuxuryScore": 0,
+      "hospitalityLuxuryPoints": 0,
+      "economicCommandScore": 24.7,
+      "economicCommandPoints": 4.44,
+      "connectivityScore": 10.1,
+      "connectivityPoints": 1.41,
+      "skylineArchitectureScore": 0,
+      "skylineArchitecturePoints": 0,
+      "governanceInstitutionsScore": 6.1,
+      "governanceInstitutionsPoints": 0.61,
+      "cultureTourismScore": 19.3,
+      "cultureTourismPoints": 1.55,
+      "knowledgeInnovationScore": 12.1,
+      "knowledgeInnovationPoints": 0.85,
+      "urbanQualityPublicRealmScore": 1.8,
+      "urbanQualityPublicRealmPoints": 0.05,
+      "categories": {
+        "hospitalityLuxury": {
+          "label": "Hospitality & luxury lifestyle",
+          "weight": 0.27,
+          "score": 0,
+          "points": 0
+        },
+        "economicCommand": {
+          "label": "Economy & global business",
+          "weight": 0.18,
+          "score": 24.7,
+          "points": 4.44
+        },
+        "connectivity": {
+          "label": "Connectivity & infrastructure",
+          "weight": 0.14,
+          "score": 10.1,
+          "points": 1.41
+        },
+        "skylineArchitecture": {
+          "label": "Skyline & architecture",
+          "weight": 0.13,
+          "score": 0,
+          "points": 0
+        },
+        "governanceInstitutions": {
+          "label": "Governance & global influence",
+          "weight": 0.1,
+          "score": 6.1,
+          "points": 0.61
+        },
+        "cultureTourism": {
+          "label": "Heritage & global events",
+          "weight": 0.08,
+          "score": 19.3,
+          "points": 1.55
+        },
+        "knowledgeInnovation": {
+          "label": "Knowledge & innovation",
+          "weight": 0.07,
+          "score": 12.1,
+          "points": 0.85
+        },
+        "urbanQualityPublicRealm": {
+          "label": "Air quality",
+          "weight": 0.03,
+          "score": 1.8,
+          "points": 0.05
+        }
+      },
+      "links": {
+        "page": "https://mp.vstxx.com/metros/lahore/",
+        "markdown": "https://mp.vstxx.com/metros/lahore.md",
+        "evidence": "https://mp.vstxx.com/data/metros/lahore.json",
+        "app": "https://mp.vstxx.com/#city/lahore"
+      }
+    }
+  ]
+}

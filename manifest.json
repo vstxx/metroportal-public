@@ -1,0 +1,3233 @@
+{
+  "name": "Metroportal public data",
+  "schemaVersion": 1,
+  "version": "1.7.0+2026-12-15.community-20261215T154700Z",
+  "generatedAt": "2026-12-15T15:46:45.555Z",
+  "publisher": "Metroportal",
+  "repository": "https://github.com/vstxx/metroportal-public",
+  "index": {
+    "modelVersion": "1.7.0",
+    "dataUpdated": "2026-12-15",
+    "status": "current",
+    "site": "https://mp.vstxx.com",
+    "comparedFiles": 56
+  },
+  "community": {
+    "asOf": "2026-12-15T15:47:00.000Z",
+    "catalogueEdition": "2026-12-12",
+    "paused": false,
+    "latestCount": "2026-12-15T15:47:00.000Z",
+    "site": "https://mpc.vstxx.com"
+  },
+  "datasets": [
+    {
+      "id": "index-rankings",
+      "section": "index",
+      "title": "Rankings",
+      "description": "Rank, score and the eight category scores and points for every scored metro, as published.",
+      "licence": {
+        "id": "CC-BY-4.0",
+        "short": "CC BY 4.0",
+        "name": "Creative Commons Attribution 4.0 International",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "files": [
+        "index/rankings.json",
+        "index/rankings.csv"
+      ],
+      "records": 21,
+      "source": "https://mp.vstxx.com/rankings/",
+      "api": "https://mp.vstxx.com/api/v1/rankings"
+    },
+    {
+      "id": "index-metros",
+      "section": "index",
+      "title": "Metropolitan areas",
+      "description": "Every metro with identifiers, populations, area, density, coordinates, rank, score, completeness and city-proper population.",
+      "licence": {
+        "id": "CC-BY-4.0",
+        "short": "CC BY 4.0",
+        "name": "Creative Commons Attribution 4.0 International",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "records": 21,
+      "source": "https://mp.vstxx.com/data/metros.json",
+      "api": "https://mp.vstxx.com/api/v1/metros",
+      "files": [
+        "index/metros.json",
+        "index/metros.csv"
+      ]
+    },
+    {
+      "id": "index-category-scores",
+      "section": "index",
+      "title": "Category scores",
+      "description": "Each metro’s score and points in the eight weighted categories.",
+      "licence": {
+        "id": "CC-BY-4.0",
+        "short": "CC BY 4.0",
+        "name": "Creative Commons Attribution 4.0 International",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "records": 21,
+      "source": "https://mp.vstxx.com/rankings/",
+      "api": "https://mp.vstxx.com/api/v1/rankings",
+      "files": [
+        "index/category-scores.json",
+        "index/category-scores.csv"
+      ]
+    },
+    {
+      "id": "index-profiles",
+      "section": "index",
+      "title": "Metro profiles",
+      "description": "Everything recorded for each metro: scoring inputs with citations, score breakdown, hotels, skyline counts, universities and population. JSON is the app’s Export JSON; Markdown is the profile page.",
+      "licence": {
+        "id": "CC-BY-4.0",
+        "short": "CC BY 4.0",
+        "name": "Creative Commons Attribution 4.0 International",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "files": [
+        "index/profiles/tokyo.json",
+        "index/profiles/tokyo.md",
+        "index/profiles/delhi.json",
+        "index/profiles/delhi.md",
+        "index/profiles/jakarta.json",
+        "index/profiles/jakarta.md",
+        "index/profiles/shanghai.json",
+        "index/profiles/shanghai.md",
+        "index/profiles/cairo.json",
+        "index/profiles/cairo.md",
+        "index/profiles/manila.json",
+        "index/profiles/manila.md",
+        "index/profiles/seoul.json",
+        "index/profiles/seoul.md",
+        "index/profiles/kolkata.json",
+        "index/profiles/kolkata.md",
+        "index/profiles/dhaka.json",
+        "index/profiles/dhaka.md",
+        "index/profiles/mumbai.json",
+        "index/profiles/mumbai.md",
+        "index/profiles/karachi.json",
+        "index/profiles/karachi.md",
+        "index/profiles/beijing.json",
+        "index/profiles/beijing.md",
+        "index/profiles/sao-paulo.json",
+        "index/profiles/sao-paulo.md",
+        "index/profiles/new-york.json",
+        "index/profiles/new-york.md",
+        "index/profiles/bangkok.json",
+        "index/profiles/bangkok.md",
+        "index/profiles/mexico-city.json",
+        "index/profiles/mexico-city.md",
+        "index/profiles/moscow.json",
+        "index/profiles/moscow.md",
+        "index/profiles/lahore.json",
+        "index/profiles/lahore.md",
+        "index/profiles/guangzhou.json",
+        "index/profiles/guangzhou.md",
+        "index/profiles/los-angeles.json",
+        "index/profiles/los-angeles.md",
+        "index/profiles/warsaw.json",
+        "index/profiles/warsaw.md"
+      ],
+      "records": 21,
+      "source": "https://mp.vstxx.com/metros/{id}/"
+    },
+    {
+      "id": "index-component-scores",
+      "section": "index",
+      "title": "Component scores",
+      "description": "Weights, observed values and points for all 22 scored components of every metro.",
+      "licence": {
+        "id": "CC-BY-4.0",
+        "short": "CC BY 4.0",
+        "name": "Creative Commons Attribution 4.0 International",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "files": [
+        "index/component-scores.json",
+        "index/component-scores.csv"
+      ],
+      "records": 462,
+      "source": "https://mp.vstxx.com/methodology/"
+    },
+    {
+      "id": "index-hotels",
+      "section": "index",
+      "title": "Hotel inventory",
+      "description": "Every tracked hotel with brand, tier, operator, status, metro, coordinates where the operator publishes them, and the operator page.",
+      "licence": {
+        "id": "CC-BY-4.0",
+        "short": "CC BY 4.0",
+        "name": "Creative Commons Attribution 4.0 International",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "records": 347,
+      "source": "https://mp.vstxx.com/sources/",
+      "api": "https://mp.vstxx.com/api/v1/hotels",
+      "files": [
+        "index/hotels.json",
+        "index/hotels.csv"
+      ]
+    },
+    {
+      "id": "index-brands",
+      "section": "index",
+      "title": "Hotel brands",
+      "description": "The tracked luxury and premium hotel brands with tier, operators and the metros where each has an open hotel.",
+      "licence": {
+        "id": "CC-BY-4.0",
+        "short": "CC BY 4.0",
+        "name": "Creative Commons Attribution 4.0 International",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "records": 57,
+      "source": "https://mp.vstxx.com/methodology/",
+      "api": "https://mp.vstxx.com/api/v1/brands",
+      "files": [
+        "index/brands.json",
+        "index/brands.csv"
+      ]
+    },
+    {
+      "id": "index-skyline",
+      "section": "index",
+      "title": "Skyline counts",
+      "description": "Completed buildings of 150, 200 and 300 m or more inside each functional boundary, with the city entries used. Counts only: no building records are redistributed.",
+      "licence": {
+        "id": "CC-BY-4.0",
+        "short": "CC BY 4.0",
+        "name": "Creative Commons Attribution 4.0 International",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "records": 21,
+      "source": "https://mp.vstxx.com/methodology/",
+      "api": "https://mp.vstxx.com/api/v1/skyline",
+      "files": [
+        "index/skyline.json",
+        "index/skyline.csv"
+      ]
+    },
+    {
+      "id": "index-observations",
+      "section": "index",
+      "title": "Source observations",
+      "description": "One row per cited figure: metro, field, value, unit, publisher, URL, period, geography, locator, procedure, check date and source type.",
+      "licence": {
+        "id": "CC-BY-4.0",
+        "short": "CC BY 4.0",
+        "name": "Creative Commons Attribution 4.0 International",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "records": 3275,
+      "source": "https://mp.vstxx.com/sources/",
+      "api": "https://mp.vstxx.com/api/v1/sources",
+      "files": [
+        "index/observations.json",
+        "index/observations.csv"
+      ]
+    },
+    {
+      "id": "index-evidence-registers",
+      "section": "index",
+      "title": "Evidence registers",
+      "description": "source-evidence.json: every cited figure with publisher, period, geography, locator and procedure, plus the pinned spatial inputs and their SHA-256 digests. input-register.csv: one row per metro and field with the recorded value, gaps, citations and the field’s role in the index.",
+      "licence": {
+        "id": "CC-BY-4.0",
+        "short": "CC BY 4.0",
+        "name": "Creative Commons Attribution 4.0 International",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "files": [
+        "index/source-evidence.json",
+        "index/input-register.csv"
+      ],
+      "records": 3042,
+      "source": "https://mp.vstxx.com/data/"
+    },
+    {
+      "id": "index-methodology",
+      "section": "index",
+      "title": "Methodology and scoring formulas",
+      "description": "Cohort and eligibility rules, the eight categories and 22 components with weights and scoring rules, source types, the score snapshot used to check every release, and the methodology and data-source documents.",
+      "licence": {
+        "id": "CC-BY-4.0",
+        "short": "CC BY 4.0",
+        "name": "Creative Commons Attribution 4.0 International",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "files": [
+        "index/methodology.json",
+        "index/methodology.md",
+        "index/data-sources.md",
+        "index/score-snapshot.json"
+      ],
+      "records": 8,
+      "source": "https://mp.vstxx.com/methodology/",
+      "api": "https://mp.vstxx.com/api/v1/methodology"
+    },
+    {
+      "id": "index-stats",
+      "section": "index",
+      "title": "Index statistics",
+      "description": "Counts of metros, observations, publishers, source URLs, brands, hotels and buildings.",
+      "licence": {
+        "id": "CC-BY-4.0",
+        "short": "CC BY 4.0",
+        "name": "Creative Commons Attribution 4.0 International",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "files": [
+        "index/stats.json"
+      ],
+      "records": 1,
+      "source": "https://mp.vstxx.com/api/v1/stats",
+      "api": "https://mp.vstxx.com/api/v1/stats"
+    },
+    {
+      "id": "community-catalogue",
+      "section": "community",
+      "title": "Community catalogue",
+      "description": "Every entry people can vote for, including published Community additions, with place, height, year, source, current votes, rank and support.",
+      "licence": {
+        "id": "CC-BY-SA-4.0",
+        "short": "CC BY-SA 4.0",
+        "name": "Creative Commons Attribution-ShareAlike 4.0 International",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "records": 5521,
+      "source": "https://mpc.vstxx.com/data/catalogue.json",
+      "api": "https://mpc.vstxx.com/api/v1/buildings",
+      "files": [
+        "community/catalogue.json",
+        "community/catalogue.csv"
+      ]
+    },
+    {
+      "id": "community-skyscrapers",
+      "section": "community",
+      "title": "Skyscraper database",
+      "description": "Skyscraper database: the skyscrapers entries of the catalogue.",
+      "licence": {
+        "id": "CC-BY-SA-4.0",
+        "short": "CC BY-SA 4.0",
+        "name": "Creative Commons Attribution-ShareAlike 4.0 International",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "records": 5158,
+      "source": "https://mpc.vstxx.com/",
+      "api": "https://mpc.vstxx.com/api/v1/buildings?kind=skyscrapers",
+      "files": [
+        "community/skyscrapers.json",
+        "community/skyscrapers.csv"
+      ]
+    },
+    {
+      "id": "community-real-estate",
+      "section": "community",
+      "title": "Real estate catalogue",
+      "description": "Real estate catalogue: the investments entries of the catalogue.",
+      "licence": {
+        "id": "CC-BY-SA-4.0",
+        "short": "CC BY-SA 4.0",
+        "name": "Creative Commons Attribution-ShareAlike 4.0 International",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "records": 20,
+      "source": "https://mpc.vstxx.com/",
+      "api": "https://mpc.vstxx.com/api/v1/buildings?kind=investments",
+      "files": [
+        "community/real-estate.json",
+        "community/real-estate.csv"
+      ]
+    },
+    {
+      "id": "community-hotels",
+      "section": "community",
+      "title": "Hotel catalogue",
+      "description": "Hotel catalogue: the hotels entries of the catalogue.",
+      "licence": {
+        "id": "CC-BY-SA-4.0",
+        "short": "CC BY-SA 4.0",
+        "name": "Creative Commons Attribution-ShareAlike 4.0 International",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "records": 343,
+      "source": "https://mpc.vstxx.com/",
+      "api": "https://mpc.vstxx.com/api/v1/buildings?kind=hotels",
+      "files": [
+        "community/hotels.json",
+        "community/hotels.csv"
+      ]
+    },
+    {
+      "id": "community-additions",
+      "section": "community",
+      "title": "Community additions",
+      "description": "Entries added by Community members after the catalogue edition and published after review.",
+      "licence": {
+        "id": "CC-BY-SA-4.0",
+        "short": "CC BY-SA 4.0",
+        "name": "Creative Commons Attribution-ShareAlike 4.0 International",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "records": 3,
+      "source": "https://mpc.vstxx.com/",
+      "api": "https://mpc.vstxx.com/api/v1/buildings?communityAddition=true",
+      "files": [
+        "community/additions.json",
+        "community/additions.csv"
+      ]
+    },
+    {
+      "id": "community-cities",
+      "section": "community",
+      "title": "Cities",
+      "description": "Entries grouped by city and country with counts by kind, the tallest entry and votes.",
+      "licence": {
+        "id": "CC-BY-SA-4.0",
+        "short": "CC BY-SA 4.0",
+        "name": "Creative Commons Attribution-ShareAlike 4.0 International",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "records": 238,
+      "source": "https://mpc.vstxx.com/",
+      "api": "https://mpc.vstxx.com/api/v1/cities",
+      "files": [
+        "community/cities.json",
+        "community/cities.csv"
+      ]
+    },
+    {
+      "id": "community-rankings",
+      "section": "community",
+      "title": "Rankings",
+      "description": "The ongoing rankings and Skyscraper of the Month rounds with ballots, count time, leader, winners and rules.",
+      "licence": {
+        "id": "CC-BY-4.0",
+        "short": "CC BY 4.0",
+        "name": "Creative Commons Attribution 4.0 International",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "records": 4,
+      "source": "https://mpc.vstxx.com/",
+      "api": "https://mpc.vstxx.com/api/v1/rankings",
+      "files": [
+        "community/rankings.json",
+        "community/rankings.csv"
+      ]
+    },
+    {
+      "id": "community-votes",
+      "section": "community",
+      "title": "Aggregate votes",
+      "description": "Per ranking: every entry with at least one accepted vote, with rank, votes and support. Totals only; individual ballots are never published.",
+      "licence": {
+        "id": "CC-BY-SA-4.0",
+        "short": "CC BY-SA 4.0",
+        "name": "Creative Commons Attribution-ShareAlike 4.0 International",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "records": 75,
+      "source": "https://mpc.vstxx.com/api/v1/standings",
+      "api": "https://mpc.vstxx.com/api/v1/rankings/{scope}",
+      "files": [
+        "community/votes/skyscrapers.json",
+        "community/votes/skyscrapers.csv",
+        "community/votes/investments.json",
+        "community/votes/investments.csv",
+        "community/votes/hotels.json",
+        "community/votes/hotels.csv",
+        "community/votes/2026-12.json",
+        "community/votes/2026-12.csv"
+      ]
+    },
+    {
+      "id": "community-monthly-winners",
+      "section": "community",
+      "title": "Skyscraper of the Month winners",
+      "description": "Certified winners of closed monthly rounds, and the status of every round.",
+      "licence": {
+        "id": "CC-BY-4.0",
+        "short": "CC BY 4.0",
+        "name": "Creative Commons Attribution 4.0 International",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "records": 0,
+      "source": "https://mpc.vstxx.com/",
+      "api": "https://mpc.vstxx.com/api/v1/rankings?type=monthly",
+      "files": [
+        "community/monthly-winners.json",
+        "community/monthly-winners.csv"
+      ]
+    },
+    {
+      "id": "community-standings",
+      "section": "community",
+      "title": "Standings, statistics and rules",
+      "description": "All standings as Markdown, counts of entries, cities, ballots and votes, and the voting and ranking rules.",
+      "licence": {
+        "id": "CC-BY-SA-4.0",
+        "short": "CC BY-SA 4.0",
+        "name": "Creative Commons Attribution-ShareAlike 4.0 International",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "records": 4,
+      "source": "https://mpc.vstxx.com/llms.txt",
+      "api": "https://mpc.vstxx.com/api/v1/stats",
+      "files": [
+        "community/standings.md",
+        "community/stats.json",
+        "community/methodology.json"
+      ]
+    },
+    {
+      "id": "images",
+      "section": "images",
+      "title": "Images",
+      "description": "Photos of Community entries and metros that carry a free licence verified on Wikimedia Commons, with credits. Photos without verified redistribution rights are left out.",
+      "licence": {
+        "id": "various",
+        "short": "per image",
+        "name": "Each image under its own licence, listed in images/credits.csv",
+        "url": null
+      },
+      "records": 388,
+      "source": "https://github.com/vstxx/metroportal-public",
+      "files": [
+        "images/credits.json",
+        "images/credits.csv"
+      ]
+    },
+    {
+      "id": "api-docs",
+      "section": "docs",
+      "title": "API documentation",
+      "description": "OpenAPI 3.1 and reference pages for both live APIs.",
+      "licence": {
+        "id": "CC-BY-4.0",
+        "short": "CC BY 4.0",
+        "name": "Creative Commons Attribution 4.0 International",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "records": 4,
+      "source": "https://mp.vstxx.com/api/",
+      "files": [
+        "api/research-openapi.json",
+        "api/research-api.md",
+        "api/community-openapi.json",
+        "api/community-api.md"
+      ]
+    }
+  ],
+  "images": {
+    "included": 388,
+    "excluded": {
+      "entry not in the live catalogue": 36,
+      "hotel photo without a licence for redistribution": 2006,
+      "Community member upload (permission covers the site only)": 4,
+      "used with permission (covers the site only)": 9,
+      "no free licence recorded": 14
+    },
+    "byLicence": {
+      "CC0": 44,
+      "CC BY 4.0": 36,
+      "CC BY-SA 3.0": 55,
+      "CC BY-SA 4.0": 176,
+      "CC BY 2.0": 39,
+      "CC BY 3.0": 12,
+      "Public domain": 10,
+      "CC BY-SA 2.0": 9,
+      "CC BY-SA 2.5": 4,
+      "CC BY 2.5": 3
+    }
+  },
+  "thirdParty": {
+    "publishers": 465,
+    "withheld": {
+      "publisher": "Numbeo",
+      "fields": 3,
+      "values": 378,
+      "registerRows": 63,
+      "reason": "Terms of use forbid republishing Numbeo data in public data feeds without permission."
+    }
+  },
+  "licenceAuditDate": "2026-12-15",
+  "generator": "755820a7538873424dc71829d68f1bdb388483a7a86be6d0678a37f9d354a293",
+  "validation": [
+    {
+      "check": "index: repository matches the live research site",
+      "result": "passed: 56 files"
+    },
+    {
+      "check": "profile tokyo: no restricted values",
+      "result": "passed"
+    },
+    {
+      "check": "profile tokyo.md: restricted lines withheld",
+      "result": "passed"
+    },
+    {
+      "check": "profile delhi: no restricted values",
+      "result": "passed"
+    },
+    {
+      "check": "profile delhi.md: restricted lines withheld",
+      "result": "passed"
+    },
+    {
+      "check": "profile jakarta: no restricted values",
+      "result": "passed"
+    },
+    {
+      "check": "profile jakarta.md: restricted lines withheld",
+      "result": "passed"
+    },
+    {
+      "check": "profile shanghai: no restricted values",
+      "result": "passed"
+    },
+    {
+      "check": "profile shanghai.md: restricted lines withheld",
+      "result": "passed"
+    },
+    {
+      "check": "profile cairo: no restricted values",
+      "result": "passed"
+    },
+    {
+      "check": "profile cairo.md: restricted lines withheld",
+      "result": "passed"
+    },
+    {
+      "check": "profile manila: no restricted values",
+      "result": "passed"
+    },
+    {
+      "check": "profile manila.md: restricted lines withheld",
+      "result": "passed"
+    },
+    {
+      "check": "profile seoul: no restricted values",
+      "result": "passed"
+    },
+    {
+      "check": "profile seoul.md: restricted lines withheld",
+      "result": "passed"
+    },
+    {
+      "check": "profile kolkata: no restricted values",
+      "result": "passed"
+    },
+    {
+      "check": "profile kolkata.md: restricted lines withheld",
+      "result": "passed"
+    },
+    {
+      "check": "profile dhaka: no restricted values",
+      "result": "passed"
+    },
+    {
+      "check": "profile dhaka.md: restricted lines withheld",
+      "result": "passed"
+    },
+    {
+      "check": "profile mumbai: no restricted values",
+      "result": "passed"
+    },
+    {
+      "check": "profile mumbai.md: restricted lines withheld",
+      "result": "passed"
+    },
+    {
+      "check": "profile karachi: no restricted values",
+      "result": "passed"
+    },
+    {
+      "check": "profile karachi.md: restricted lines withheld",
+      "result": "passed"
+    },
+    {
+      "check": "profile beijing: no restricted values",
+      "result": "passed"
+    },
+    {
+      "check": "profile beijing.md: restricted lines withheld",
+      "result": "passed"
+    },
+    {
+      "check": "profile sao-paulo: no restricted values",
+      "result": "passed"
+    },
+    {
+      "check": "profile sao-paulo.md: restricted lines withheld",
+      "result": "passed"
+    },
+    {
+      "check": "profile new-york: no restricted values",
+      "result": "passed"
+    },
+    {
+      "check": "profile new-york.md: restricted lines withheld",
+      "result": "passed"
+    },
+    {
+      "check": "profile bangkok: no restricted values",
+      "result": "passed"
+    },
+    {
+      "check": "profile bangkok.md: restricted lines withheld",
+      "result": "passed"
+    },
+    {
+      "check": "profile mexico-city: no restricted values",
+      "result": "passed"
+    },
+    {
+      "check": "profile mexico-city.md: restricted lines withheld",
+      "result": "passed"
+    },
+    {
+      "check": "profile moscow: no restricted values",
+      "result": "passed"
+    },
+    {
+      "check": "profile moscow.md: restricted lines withheld",
+      "result": "passed"
+    },
+    {
+      "check": "profile lahore: no restricted values",
+      "result": "passed"
+    },
+    {
+      "check": "profile lahore.md: restricted lines withheld",
+      "result": "passed"
+    },
+    {
+      "check": "profile guangzhou: no restricted values",
+      "result": "passed"
+    },
+    {
+      "check": "profile guangzhou.md: restricted lines withheld",
+      "result": "passed"
+    },
+    {
+      "check": "profile los-angeles: no restricted values",
+      "result": "passed"
+    },
+    {
+      "check": "profile los-angeles.md: restricted lines withheld",
+      "result": "passed"
+    },
+    {
+      "check": "profile warsaw: no restricted values",
+      "result": "passed"
+    },
+    {
+      "check": "profile warsaw.md: restricted lines withheld",
+      "result": "passed"
+    },
+    {
+      "check": "source observations: no restricted values",
+      "result": "passed"
+    },
+    {
+      "check": "source evidence: no restricted values",
+      "result": "passed"
+    },
+    {
+      "check": "input register: every row parsed",
+      "result": "passed: 3042 of 3042"
+    },
+    {
+      "check": "input register: restricted rows withheld",
+      "result": "passed: 63 rows"
+    },
+    {
+      "check": "index: metros match stats",
+      "result": "passed: 21"
+    },
+    {
+      "check": "index: rankings match scored metros",
+      "result": "passed: 21"
+    },
+    {
+      "check": "index: observations match stats",
+      "result": "passed: 3275"
+    },
+    {
+      "check": "index: brands match stats",
+      "result": "passed: 57"
+    },
+    {
+      "check": "index: hotels match stats",
+      "result": "passed: 347"
+    },
+    {
+      "check": "index: metro ids unique",
+      "result": "passed"
+    },
+    {
+      "check": "index: rankings file matches API data",
+      "result": "passed"
+    },
+    {
+      "check": "index: one component row per scored metro and component",
+      "result": "passed: 462"
+    },
+    {
+      "check": "index: data date is not in the future",
+      "result": "passed: 2026-12-15"
+    },
+    {
+      "check": "community: counts, votes, ranks, support, winners, fields and freshness",
+      "result": "passed: 5521 entries, 4 rankings"
+    },
+    {
+      "check": "images: every image has a verified free licence",
+      "result": "passed: 388 included"
+    },
+    {
+      "check": "datasets: every listed file present",
+      "result": "passed: 98 files"
+    },
+    {
+      "check": "all files: valid JSON, no personal e-mail addresses, restricted values withheld",
+      "result": "passed: 486 files"
+    }
+  ],
+  "files": [
+    {
+      "path": "api/community-api.md",
+      "bytes": 8323,
+      "sha256": "8e8f14c59bec795f1e6340f3816333291eeb828a77bb32022cbddc61b90402ad"
+    },
+    {
+      "path": "api/community-openapi.json",
+      "bytes": 87869,
+      "sha256": "13df89ca2811082418307aed7dcb23e15ab11c995e2d7cde9143ce0b5f97830f"
+    },
+    {
+      "path": "api/research-api.md",
+      "bytes": 13318,
+      "sha256": "caadf90db35b1011e1e2753b7ceebf5837bc017c1ce1b5404069b0fc0d243c90"
+    },
+    {
+      "path": "api/research-openapi.json",
+      "bytes": 136913,
+      "sha256": "46d88e60af0fcd9c2b59ca61e7c950b272d3e07be516ad3d5b47584c9f33e0cf"
+    },
+    {
+      "path": "community/additions.csv",
+      "bytes": 700,
+      "sha256": "8002dc24b173cd1d1968fbec8d90f89a2d2fb4252f9d39c80dda87f3b055c404"
+    },
+    {
+      "path": "community/additions.json",
+      "bytes": 2749,
+      "sha256": "7a0f83f857b30c4c5f6289dded79aa1b03f93132f9b26070b2a467b414972111"
+    },
+    {
+      "path": "community/catalogue.csv",
+      "bytes": 1082655,
+      "sha256": "79907d194a8ed837418ec496328ad9bb53e146141b0643c2c7d66c32f7a41b1a"
+    },
+    {
+      "path": "community/catalogue.json",
+      "bytes": 2952915,
+      "sha256": "0461f15b7b5278be133304087711f94e3d410c3a51285eb78f0d8cbd38f88704"
+    },
+    {
+      "path": "community/cities.csv",
+      "bytes": 17804,
+      "sha256": "431960d97c2b49491fb3195eefc61969c99fca5917ee972be595d86ddf092565"
+    },
+    {
+      "path": "community/cities.json",
+      "bytes": 71330,
+      "sha256": "1df3d34208bf880020b2b0468d3daa8e89f2825dbed532782dcec67038326129"
+    },
+    {
+      "path": "community/hotels.csv",
+      "bytes": 80159,
+      "sha256": "23e238fcb46f0ce6b9af988ca947642ac372a1a10831ed10abad52ce6e73d572"
+    },
+    {
+      "path": "community/hotels.json",
+      "bytes": 198608,
+      "sha256": "29f2d7fe98c5dbb529f4175272c3cdc5113a6bb01028126a7a39caf36d118a5d"
+    },
+    {
+      "path": "community/methodology.json",
+      "bytes": 2492,
+      "sha256": "19b0d526b821ad072668aa09295329530533df365002f6ed949cc8ed65efd38e"
+    },
+    {
+      "path": "community/monthly-winners.csv",
+      "bytes": 65,
+      "sha256": "513090964ee575108bd1f4125d9207f5433a52858b3a6eac4e29f7830771d3b3"
+    },
+    {
+      "path": "community/monthly-winners.json",
+      "bytes": 636,
+      "sha256": "653db3d22c8ebb06e625d697499e671b641ba2aa08ecbdf442fc2af760e29d19"
+    },
+    {
+      "path": "community/rankings.csv",
+      "bytes": 817,
+      "sha256": "00cd520f098eb1233898b09d058f884b82c7886c5d7f488a65d9f3b18eaf5f3b"
+    },
+    {
+      "path": "community/rankings.json",
+      "bytes": 2374,
+      "sha256": "ff6915ee01a5d173df009d6aede2edba6a3612228e8c810d07c2173d8a963118"
+    },
+    {
+      "path": "community/real-estate.csv",
+      "bytes": 3586,
+      "sha256": "3eb4c94380c6c72761063831bd753cad77823d588cdadf3d9edb72465162a372"
+    },
+    {
+      "path": "community/real-estate.json",
+      "bytes": 11573,
+      "sha256": "9cb2a2bf2b4e589074a8d0925c03050a2c55079810f68a9c414a0d26c8950b25"
+    },
+    {
+      "path": "community/skyscrapers.csv",
+      "bytes": 999164,
+      "sha256": "1b7a25a8d42007839bc9b7c08e527ed2fa027689c1987dd63fc2f84489e424b5"
+    },
+    {
+      "path": "community/skyscrapers.json",
+      "bytes": 2745121,
+      "sha256": "b4257445329ea128ee4dabf9a86e806dc069072bd6ea03faf7d29b12c2c63578"
+    },
+    {
+      "path": "community/standings.md",
+      "bytes": 6111,
+      "sha256": "a7bd50a743d19a37d7ff7d7d2a7ceb3aab030065ae06741c203861eaf9e384b3"
+    },
+    {
+      "path": "community/stats.json",
+      "bytes": 863,
+      "sha256": "006c6db828fb20755bcdbe98bd14e843251f0ceeb011a3cd405d96f33269215c"
+    },
+    {
+      "path": "community/votes/2026-12.csv",
+      "bytes": 265,
+      "sha256": "432bee3621bb86204d5a38730d0f6d20815c96195f2acce02676866feee04dc8"
+    },
+    {
+      "path": "community/votes/2026-12.json",
+      "bytes": 1465,
+      "sha256": "0918e0f13dc79119224ede2d6dddfafb073fed97d0c1341ce24b9283189752fa"
+    },
+    {
+      "path": "community/votes/hotels.csv",
+      "bytes": 6019,
+      "sha256": "286bca6095bba3d9af25d7e23fd3bfd9be653c903fcb4dfa95c95de7813afa56"
+    },
+    {
+      "path": "community/votes/hotels.json",
+      "bytes": 14208,
+      "sha256": "c2adbaa8254b78f4907606b17138d9f9985df9f276dfbbfd40c0f1f231a0a187"
+    },
+    {
+      "path": "community/votes/investments.csv",
+      "bytes": 89,
+      "sha256": "38c2358acfbfe7ba126a3c9555b117bace463f417d3a458ee4afcb13660b0c48"
+    },
+    {
+      "path": "community/votes/investments.json",
+      "bytes": 1043,
+      "sha256": "954fd2f0cea07cc3fed21f4f7ac97a204fcc98aeaca368f7f7bca3fe8000f7fd"
+    },
+    {
+      "path": "community/votes/skyscrapers.csv",
+      "bytes": 7582,
+      "sha256": "70dbb6f9174521e7b32062d601ee92dd6e68d7e895f6731e51fe46d3f6859b6e"
+    },
+    {
+      "path": "community/votes/skyscrapers.json",
+      "bytes": 19523,
+      "sha256": "3935c22b0864b4f5c93a8df0359a854a7d0c6ba9bdde145eb3691b45f1af1ea2"
+    },
+    {
+      "path": "images/cities/guangzhou.webp",
+      "bytes": 245430,
+      "sha256": "c79370f6a607c702fd732cc7b4e5901edbb48211c7bdba65ce104141e3654804"
+    },
+    {
+      "path": "images/cities/karachi.webp",
+      "bytes": 289184,
+      "sha256": "3ae0d4a22438e793b22c7d2419b1ee90ebbc7de79e0b773c0db42ad84a1c4e1d"
+    },
+    {
+      "path": "images/cities/lahore.webp",
+      "bytes": 160228,
+      "sha256": "9a9a477b871e201d3592cf6e01fb2fe8c50c6aec02637b9e41080ee3625f6863"
+    },
+    {
+      "path": "images/cities/moscow.webp",
+      "bytes": 159870,
+      "sha256": "222955d856bd3d9416d42a5262114824239894fa2c22ff70742be509145cac55"
+    },
+    {
+      "path": "images/cities/sao-paulo.webp",
+      "bytes": 65004,
+      "sha256": "c4ff206a8a902d7ab818e7b2bfbd90cb98c98189424e99675506cd83fcc87766"
+    },
+    {
+      "path": "images/cities/tokyo.webp",
+      "bytes": 322236,
+      "sha256": "104feff44618b9b10203e3a20043d7775466906c7da3160d9f03479172d6b806"
+    },
+    {
+      "path": "images/community/111-west-57th-street-0.jpg",
+      "bytes": 114492,
+      "sha256": "b65203bfc6366a18dac91c51f23300399bfd9d512b22deb4ce54128a8a196cef"
+    },
+    {
+      "path": "images/community/111-west-57th-street-1.jpg",
+      "bytes": 78114,
+      "sha256": "bc51c5c0e41fcf21ad2d3b126aac6a4960134c8e28dd0de0889e0ec74cf80d31"
+    },
+    {
+      "path": "images/community/30-hudson-yards-0.jpg",
+      "bytes": 181985,
+      "sha256": "e774e5ebfb0d7378226619b07b40488a8485f527ba4ce0b9531d81f72437acd2"
+    },
+    {
+      "path": "images/community/30-hudson-yards-1.jpg",
+      "bytes": 178099,
+      "sha256": "6655c8dacf8491c6948fea785e5691ec229ef325789db97f9a87a436a01f1826"
+    },
+    {
+      "path": "images/community/85-sky-tower-0.jpg",
+      "bytes": 313271,
+      "sha256": "eee2b2708afed3cc0fdde32e22631f2d4152a340dff5ce8e20ffd5ba1b5b20c7"
+    },
+    {
+      "path": "images/community/85-sky-tower-1.jpg",
+      "bytes": 109627,
+      "sha256": "66c455a13882e5e17d4cfb5bd2236439e88579d95813b26150330b54b4093fa7"
+    },
+    {
+      "path": "images/community/al-hamra-tower-0.jpg",
+      "bytes": 55962,
+      "sha256": "cfd6f30cde30203a1a24fb8ddc4dc9a2eaac15733dfe19a3031942c61a4239b0"
+    },
+    {
+      "path": "images/community/al-hamra-tower-1.jpg",
+      "bytes": 124861,
+      "sha256": "8efb0eb3cf6bef1c3c86897481048304cfd10748c034ef2ee0a78d97bfaeee3f"
+    },
+    {
+      "path": "images/community/aon-center-0.jpg",
+      "bytes": 294631,
+      "sha256": "980e5b4651e7505615f497fa8abd6fc5bed20ecf31aa60b928c6f1891788d126"
+    },
+    {
+      "path": "images/community/aon-center-1.jpg",
+      "bytes": 241239,
+      "sha256": "1e85ee0953cd8ad130f79e8cf30b5bce2cbc69f5805246e8ee5a29659659a197"
+    },
+    {
+      "path": "images/community/ark-hills-0.jpg",
+      "bytes": 144914,
+      "sha256": "4437a69abefba2890250fb9852ddc60d9f85e6c33652113709fa39934f107f54"
+    },
+    {
+      "path": "images/community/ark-hills-1.jpg",
+      "bytes": 118039,
+      "sha256": "cee8fb7267250406a4e84d74562216d05a8e969a1c11b13007ef60b2fcdba5e1"
+    },
+    {
+      "path": "images/community/atago-green-hills-0.jpg",
+      "bytes": 98822,
+      "sha256": "c4eabff69664b654df6cd0a9c0a237127b0517fd6e1d12a39ff4268d607faa5a"
+    },
+    {
+      "path": "images/community/atago-green-hills-1.jpg",
+      "bytes": 105174,
+      "sha256": "4b58bc65da3b08171c554393b9271a960655387065641df7663d4df65ec9a34f"
+    },
+    {
+      "path": "images/community/autograph-tower-0.jpg",
+      "bytes": 304243,
+      "sha256": "40819704fc0257689f1a33ba6d7d9f4777e375e8e85448459d33ce22fc53266e"
+    },
+    {
+      "path": "images/community/autograph-tower-1.jpg",
+      "bytes": 216425,
+      "sha256": "a7fcaaa41a3fde7038c9e90183f47862d0e217ab41d7c26df6ec0d2663a5151a"
+    },
+    {
+      "path": "images/community/bank-of-china-tower-0.jpg",
+      "bytes": 154350,
+      "sha256": "91cbaf8d2840ccbd2d57078a3287c9f10f6a5525dbeba61a14eaf06746f86cf6"
+    },
+    {
+      "path": "images/community/bank-of-china-tower-1.jpg",
+      "bytes": 240429,
+      "sha256": "9ab7672b8fbf4eb542e167621c5acd5b9fcce924142e32216f591ae895d55944"
+    },
+    {
+      "path": "images/community/bluewater-0.jpg",
+      "bytes": 59553,
+      "sha256": "c6c4519d8f58c05b4cf55246b40c448a282737dffa332f07907dc83f602dea53"
+    },
+    {
+      "path": "images/community/bluewater-1.jpg",
+      "bytes": 60656,
+      "sha256": "68e601f41b16e07f1091ead38d4a02fd5d0e3d6699656cebd79ba08a21e78a0f"
+    },
+    {
+      "path": "images/community/brickell-city-centre-0.jpg",
+      "bytes": 124691,
+      "sha256": "def2315c244266c2441d755e821cddd1941649d20716615744eafa152a26e69a"
+    },
+    {
+      "path": "images/community/brickell-city-centre-1.jpg",
+      "bytes": 71481,
+      "sha256": "462e016371a58126198686a55fca89d81afbcc5516afa45922a88101b0ca900d"
+    },
+    {
+      "path": "images/community/burj-mohammed-bin-rashid-1.jpg",
+      "bytes": 156423,
+      "sha256": "63a7aa7644cbb618e6e6b005dcdd8becd68049a2d82403acb0bd44b5250305d6"
+    },
+    {
+      "path": "images/community/cardinal-place-0.jpg",
+      "bytes": 70757,
+      "sha256": "77669f3a044fbfcd25000340530b4325ce46690b6cfd08397f0ed31e58e81f52"
+    },
+    {
+      "path": "images/community/cardinal-place-1.jpg",
+      "bytes": 61586,
+      "sha256": "c07c73f9d8aec38c65301d7d8858ae5fe8247f5d99dcae7ec19e91dc41d16c45"
+    },
+    {
+      "path": "images/community/central-bank-of-the-republic-of-turkiye-0.jpg",
+      "bytes": 151003,
+      "sha256": "dc5454fa6f666db2a58a2649667fec233c1480823781b3da27fd0f217edb1b47"
+    },
+    {
+      "path": "images/community/central-bank-of-the-republic-of-turkiye-1.jpg",
+      "bytes": 254809,
+      "sha256": "bad2810f2b632b756b22c645002fc533a2a67b8d17a56dd192a6162a066d50b2"
+    },
+    {
+      "path": "images/community/central-park-tower-0.jpg",
+      "bytes": 139398,
+      "sha256": "9b94b6afec95d584be58aa7c622a69620d87cd5a93b404e9154ba1c92ec86481"
+    },
+    {
+      "path": "images/community/central-park-tower-1.jpg",
+      "bytes": 123540,
+      "sha256": "41811f62dccc34772265cd6acd2b2a00b57754d82f98e9d39a51a20c860a7dd1"
+    },
+    {
+      "path": "images/community/central-park-tower-2.jpg",
+      "bytes": 195756,
+      "sha256": "b83a8e2517e4ac361c67ce4b20d5fc1d4381199ff860f4e9579d60246193143b"
+    },
+    {
+      "path": "images/community/chrysler-building-0.jpg",
+      "bytes": 231006,
+      "sha256": "681b0f2100676600a697846c1d37d1f17693609ca16b8afcb2bd2aa002ba8fb6"
+    },
+    {
+      "path": "images/community/chrysler-building-1.jpg",
+      "bytes": 337596,
+      "sha256": "ead89aad95b88748b676d260d859f4bb2063eeb592b9037269908ff91c3a8caf"
+    },
+    {
+      "path": "images/community/citic-plaza-0.jpg",
+      "bytes": 61115,
+      "sha256": "0b2638d58f16b48ebc7a23014a592ab401e28cf2f0fd0fb2735b2cdd66d782a5"
+    },
+    {
+      "path": "images/community/citic-plaza-1.jpg",
+      "bytes": 219324,
+      "sha256": "ae43870f7cc011c8eacd0bbee6e517775609d0cbd9895538d53c4658a3479f83"
+    },
+    {
+      "path": "images/community/citic-tower-0.jpg",
+      "bytes": 127769,
+      "sha256": "470bc839237eecd19c28637c5a5df5146693926bee35cbde065e5e98b160b83b"
+    },
+    {
+      "path": "images/community/citic-tower-1.jpg",
+      "bytes": 226044,
+      "sha256": "d4377e4be1305339e4f099f6db00b2da0f50c70b7248fd51d1020a144a79ba2a"
+    },
+    {
+      "path": "images/community/cityplaza-0.jpg",
+      "bytes": 100920,
+      "sha256": "1958b0ac0257f35e5e040e5c22594b5f30e4d006d547ebea26b272a6a45c687c"
+    },
+    {
+      "path": "images/community/cityplaza-1.jpg",
+      "bytes": 68151,
+      "sha256": "d87c9d1a94a78ba285f6abcf411cabb58e3bd8d6f0ba47df96a4499c767e332c"
+    },
+    {
+      "path": "images/community/emirates-tower-one-0.jpg",
+      "bytes": 212249,
+      "sha256": "49613df33b35aded7399d966fb9a71409d065f65742768bfcaebba916007d987"
+    },
+    {
+      "path": "images/community/emirates-tower-one-1.jpg",
+      "bytes": 168955,
+      "sha256": "a2a73e255742f82b9d0c110b26968da8f8c9ec87cb60ec86319913c9649e357c"
+    },
+    {
+      "path": "images/community/empire-state-building-0.jpg",
+      "bytes": 115495,
+      "sha256": "17b0f2737311dd86be3da0f3975bf2ab440e8db3867201ba161d2586251a9ca6"
+    },
+    {
+      "path": "images/community/empire-state-building-1.jpg",
+      "bytes": 172161,
+      "sha256": "295dbe1a3999fba30c197785a1300509a05d349a87ac1d1dfdc4b494090d095e"
+    },
+    {
+      "path": "images/community/federation-tower-0.jpg",
+      "bytes": 129480,
+      "sha256": "44a83ebddbed70925b6f180db75b626bbd2ec980cc25a7fba09a671f8e0593ce"
+    },
+    {
+      "path": "images/community/federation-tower-1.jpg",
+      "bytes": 306567,
+      "sha256": "4c6643da3f20a1518ae81212b836ac3cd60b5e70de6b6f1d99ad2e4100660f9e"
+    },
+    {
+      "path": "images/community/guangzhou-ctf-finance-centre-0.jpg",
+      "bytes": 138749,
+      "sha256": "6ec632e905ab9cb55719bf66e6b48fffe82f5f2e83f43cd270a38e84bbbebc65"
+    },
+    {
+      "path": "images/community/guangzhou-ctf-finance-centre-1.jpg",
+      "bytes": 153549,
+      "sha256": "dc9551d4b7d05c67bc2b6c2726b693bef4c752fbb7a1bb46f7fa27e55951e028"
+    },
+    {
+      "path": "images/community/guangzhou-international-finance-center-0.jpg",
+      "bytes": 113117,
+      "sha256": "aaa0cb9e1332acbf50fca326f5f5cc5f535be86242c74ed79e6bafb1525d813c"
+    },
+    {
+      "path": "images/community/guangzhou-international-finance-center-1.jpg",
+      "bytes": 87768,
+      "sha256": "2ec6d11d6d4a4166e69d43d071d7867aa55302630c5fcaa8ab5b964cd14cf19a"
+    },
+    {
+      "path": "images/community/hkri-taikoo-hui-0.jpg",
+      "bytes": 53274,
+      "sha256": "7e310f9ed8fe025a6b324c9415f28f7ee9dfb0b43e3b4479dc602a3a7d50f74f"
+    },
+    {
+      "path": "images/community/hkri-taikoo-hui-1.jpg",
+      "bytes": 64705,
+      "sha256": "1771d59c248f53bafd6ee3ff97f3f3475a0fe3687aa112a59db7ad00e7fceccf"
+    },
+    {
+      "path": "images/community/hotel-bangkok-anantara-siam-bangkok-hotel-0.jpg",
+      "bytes": 73136,
+      "sha256": "6792218cbac4c4ca0318247d864a95b862cb3da96f90f24adcd2ff5c890acb3f"
+    },
+    {
+      "path": "images/community/hotel-bangkok-andaz-one-bangkok-0.jpg",
+      "bytes": 115062,
+      "sha256": "283461aff0207392d691597cab58c9be5e52cdefd8c7a8c8fd9830bd9b55e024"
+    },
+    {
+      "path": "images/community/hotel-bangkok-banyan-tree-bangkok-0.jpg",
+      "bytes": 155001,
+      "sha256": "13399b09d66dc8f9bd6ceb6a3a19e8d9a417efae033c4d51f15f656a98f0b4ad"
+    },
+    {
+      "path": "images/community/hotel-bangkok-conrad-bangkok-0.jpg",
+      "bytes": 87814,
+      "sha256": "8cd645406431950d03b4a95ab1099a4819cf8e6efc09ef256ca07d776ae11861"
+    },
+    {
+      "path": "images/community/hotel-bangkok-conrad-bangkok-1.jpg",
+      "bytes": 58585,
+      "sha256": "39b875f0e0af52e6e4dea690be5c6d411f58183102ee58b824ca1a164949d390"
+    },
+    {
+      "path": "images/community/hotel-bangkok-four-seasons-hotel-bangkok-at-chao-phraya-river-0.jpg",
+      "bytes": 135446,
+      "sha256": "64aa2110ded59d542c7498b2970e59ad173e51cae9d719bbe675a78d0140dc53"
+    },
+    {
+      "path": "images/community/hotel-bangkok-four-seasons-hotel-bangkok-at-chao-phraya-river-1.jpg",
+      "bytes": 105330,
+      "sha256": "6fdc190d00709062924e5b5eaed9c9855445a20ef27b73d5829cf2a3f7b43181"
+    },
+    {
+      "path": "images/community/hotel-bangkok-grand-hyatt-erawan-bangkok-0.jpg",
+      "bytes": 44060,
+      "sha256": "49e1b88a0e8cc0225c3ee4872a77267a2c88f0468e46c2b7ebb913d59830dfd2"
+    },
+    {
+      "path": "images/community/hotel-bangkok-grand-hyatt-erawan-bangkok-1.jpg",
+      "bytes": 76670,
+      "sha256": "58bd5bd28f1c2b7e622ae5bd313f2859153b409b86896513046eb7da15419656"
+    },
+    {
+      "path": "images/community/hotel-bangkok-intercontinental-bangkok-0.jpg",
+      "bytes": 52656,
+      "sha256": "659751b44eae403219707c96b76862c13194cccc2f85b7d05122e6aab54e8a80"
+    },
+    {
+      "path": "images/community/hotel-bangkok-intercontinental-bangkok-1.jpg",
+      "bytes": 57278,
+      "sha256": "d08dd583954565d20d19de1d8537e82e9975d0abbbfbd6db52d92501b232add6"
+    },
+    {
+      "path": "images/community/hotel-bangkok-jw-marriott-hotel-bangkok-0.jpg",
+      "bytes": 92955,
+      "sha256": "aa45c2763b931467422c2a27956f9399330e0f9c23e7da0bd0203bb928b45632"
+    },
+    {
+      "path": "images/community/hotel-bangkok-jw-marriott-hotel-bangkok-1.jpg",
+      "bytes": 75429,
+      "sha256": "c9c1a815427eddc8d2526166ccd555ae9cbe29c09a430e427e05487ad0bc4e59"
+    },
+    {
+      "path": "images/community/hotel-bangkok-rosewood-bangkok-0.jpg",
+      "bytes": 120793,
+      "sha256": "bac5a663229c8a466827e0c03b9c2edf85e34be1cd9fcfa9ef275abf694f09d3"
+    },
+    {
+      "path": "images/community/hotel-bangkok-rosewood-bangkok-1.jpg",
+      "bytes": 147738,
+      "sha256": "408c9856cbb669c5446f2c425ca619e74d90f369940dae943fa5afafc710fbcf"
+    },
+    {
+      "path": "images/community/hotel-bangkok-shangri-la-bangkok-0.jpg",
+      "bytes": 57447,
+      "sha256": "ec00e18e8dfb549493c19efcf88a293fbb5aca94b75a8930bf7fb23e47c232fc"
+    },
+    {
+      "path": "images/community/hotel-bangkok-shangri-la-bangkok-1.jpg",
+      "bytes": 58646,
+      "sha256": "004f982549a14ebcdcf61170a737f41de6097a9f705ed9e588d061889939f8f1"
+    },
+    {
+      "path": "images/community/hotel-bangkok-siam-kempinski-hotel-bangkok-0.jpg",
+      "bytes": 36971,
+      "sha256": "a190abe6b46aee162ee25b36b646dd7442b2d589da4dc6efb8b7277302dcec58"
+    },
+    {
+      "path": "images/community/hotel-bangkok-siam-kempinski-hotel-bangkok-1.jpg",
+      "bytes": 110283,
+      "sha256": "73359f501fa6fbc2b6287f4a9137588653116a0fcda34d17741183ffeb594e22"
+    },
+    {
+      "path": "images/community/hotel-bangkok-sindhorn-kempinski-hotel-bangkok-0.jpg",
+      "bytes": 151462,
+      "sha256": "6c28773fe405628253990abd186bb13a505ac4194f36bca62e361be3732f3585"
+    },
+    {
+      "path": "images/community/hotel-bangkok-the-athenee-hotel-a-luxury-collection-hotel-bangkok-0.jpg",
+      "bytes": 113036,
+      "sha256": "4542b50b7397e8a4f71710c370734110ab0a815e3aca9c85c5b05f9bd4101b5d"
+    },
+    {
+      "path": "images/community/hotel-bangkok-the-peninsula-bangkok-0.jpg",
+      "bytes": 79846,
+      "sha256": "2874f8e74389541e1a26aec748e7c20dd239f06e5371e82f9bd90310e50fef19"
+    },
+    {
+      "path": "images/community/hotel-bangkok-the-peninsula-bangkok-1.jpg",
+      "bytes": 64648,
+      "sha256": "438d5ecb22bc82e5ab9619b96212348328a8e1613245dbf2e1b4b8b5dc8cb89e"
+    },
+    {
+      "path": "images/community/hotel-bangkok-the-ritz-carlton-bangkok-0.jpg",
+      "bytes": 145642,
+      "sha256": "05d59dd88595e4e004e47d5938e38344be2c558a517786cd8b1befa947ec50d7"
+    },
+    {
+      "path": "images/community/hotel-bangkok-the-st-regis-bangkok-0.jpg",
+      "bytes": 152282,
+      "sha256": "1c32c5dfb16edf93f234c2ff50ccff5444d39e109f054e0bbc888f198c6e50ae"
+    },
+    {
+      "path": "images/community/hotel-bangkok-the-standard-bangkok-mahanakhon-0.jpg",
+      "bytes": 111179,
+      "sha256": "ad9b88a6f75120463a54f7d67d2c2b5ab58ff697d087970498397616a0d7a693"
+    },
+    {
+      "path": "images/community/hotel-bangkok-the-standard-bangkok-mahanakhon-1.jpg",
+      "bytes": 124111,
+      "sha256": "38bc344f2767d10caa15a87a0ce1b57925035b58c26b191dc759cf0462befe97"
+    },
+    {
+      "path": "images/community/hotel-bangkok-w-bangkok-0.jpg",
+      "bytes": 42805,
+      "sha256": "a7095c8dec6a86097070bd321d60e76d53c203d2f6a69562cf2a6b0473bc3053"
+    },
+    {
+      "path": "images/community/hotel-bangkok-waldorf-astoria-bangkok-0.jpg",
+      "bytes": 199789,
+      "sha256": "e8e90decdabafd93e95ce96cac2c5cde5ac68cc4fe88e4b484a6d628974f8d0a"
+    },
+    {
+      "path": "images/community/hotel-beijing-bvlgari-hotel-beijing-0.jpg",
+      "bytes": 117648,
+      "sha256": "97f3c738073d43b5af6618555d235fa6865e7b52e2e7df4deeef3cb882547b90"
+    },
+    {
+      "path": "images/community/hotel-beijing-china-world-hotel-beijing-a-shangri-la-hotel-0.jpg",
+      "bytes": 56669,
+      "sha256": "9e43d8c3488f416709f9b4dd5ad08aa993f48c447c30f8e66906b7ef31e1a604"
+    },
+    {
+      "path": "images/community/hotel-beijing-china-world-summit-wing-beijing-a-shangri-la-hotel-0.jpg",
+      "bytes": 43177,
+      "sha256": "b41f3f374d60e37b2cd9b345e1c51a9ac9d7a192f08dc3b23e85a106994b27c2"
+    },
+    {
+      "path": "images/community/hotel-beijing-grand-hyatt-beijing-0.jpg",
+      "bytes": 61532,
+      "sha256": "0c895c6f9e7da7689a62e3eed56e8df88b229e0fe90aa223c83a8fb9b8d4a6db"
+    },
+    {
+      "path": "images/community/hotel-beijing-grand-hyatt-beijing-1.jpg",
+      "bytes": 81407,
+      "sha256": "2b581defec90c53a3b11ec4afac79024fe0026795ace90de2ba10825e263c736"
+    },
+    {
+      "path": "images/community/hotel-beijing-intercontinental-beijing-beichen-0.jpg",
+      "bytes": 75193,
+      "sha256": "f1860e5d77a987d40c99b10de712807999779d65bbd2ae35679899a8ab62addc"
+    },
+    {
+      "path": "images/community/hotel-beijing-intercontinental-beijing-sanlitun-0.jpg",
+      "bytes": 68936,
+      "sha256": "7504ce43e68e3533e37f9c0ecab188acd8fa069b2c779793a2b53abf23114c93"
+    },
+    {
+      "path": "images/community/hotel-beijing-jw-marriott-hotel-beijing-0.jpg",
+      "bytes": 47379,
+      "sha256": "e45f62ae2422ec63c02243d16edf39913ce3e8fdf554b2464f5591bf714a0a7e"
+    },
+    {
+      "path": "images/community/hotel-beijing-jw-marriott-hotel-beijing-central-0.jpg",
+      "bytes": 73015,
+      "sha256": "8f993a6278acdbdebfc7dea68d7c7f263488026d2977759c7b36af49b8a31ce8"
+    },
+    {
+      "path": "images/community/hotel-beijing-park-hyatt-beijing-0.jpg",
+      "bytes": 63970,
+      "sha256": "d511821d752e647ed4969e44dcf1d3f1789335c509229fe361bb0a4039d8f79c"
+    },
+    {
+      "path": "images/community/hotel-beijing-regent-beijing-0.jpg",
+      "bytes": 56174,
+      "sha256": "4d61f2a91125efe4fc253873d3603792dfcd7684ad216803ffcb4a4109366e60"
+    },
+    {
+      "path": "images/community/hotel-beijing-rosewood-beijing-0.jpg",
+      "bytes": 106830,
+      "sha256": "07632c9622a4d9d5d9a17c4dd54d5c7dfb822ac9e9044a9482d18ea6328032a4"
+    },
+    {
+      "path": "images/community/hotel-beijing-rosewood-beijing-1.jpg",
+      "bytes": 96835,
+      "sha256": "48598b960b93f46042636f30c35605ccf78bc93be4a707d9d2c7319683b6ebeb"
+    },
+    {
+      "path": "images/community/hotel-beijing-shangri-la-shougang-park-beijing-0.jpg",
+      "bytes": 53593,
+      "sha256": "a516fe387ab258c4e9e8184340cb22f9b1dd55d4649f9eb5cd67b361ea354310"
+    },
+    {
+      "path": "images/community/hotel-beijing-shangri-la-shougang-park-beijing-1.jpg",
+      "bytes": 62264,
+      "sha256": "4012c18867225599e1411e680029c4a71d8cef65b0d7838d64345cd0bb5b377f"
+    },
+    {
+      "path": "images/community/hotel-beijing-sofitel-beijing-central-0.jpg",
+      "bytes": 53427,
+      "sha256": "e4124aff5f5375af01800acd3d2ec3de7c16e5270d498613818b9443488a59e5"
+    },
+    {
+      "path": "images/community/hotel-beijing-the-peninsula-beijing-0.jpg",
+      "bytes": 84986,
+      "sha256": "27ed596b966b79c0f0ccb135dda4b8159a74421d5d47920e6032d909b32e6ed1"
+    },
+    {
+      "path": "images/community/hotel-beijing-the-peninsula-beijing-1.jpg",
+      "bytes": 61455,
+      "sha256": "d425fe1e41b282453be1df045d13af7a91ff51202887bdc3453c997c73e5cc2b"
+    },
+    {
+      "path": "images/community/hotel-beijing-the-ritz-carlton-beijing-0.jpg",
+      "bytes": 56427,
+      "sha256": "be1d17fbe3adcd5b6fa6bdd3d72129b4caef2b17b21b5c3d535ff54815a06fc4"
+    },
+    {
+      "path": "images/community/hotel-beijing-the-ritz-carlton-beijing-1.jpg",
+      "bytes": 66021,
+      "sha256": "5c9a72b0cba83ffd2d9b7c499b21ea20f9299fd4a84dbe9c18c5816a70c08524"
+    },
+    {
+      "path": "images/community/hotel-beijing-the-ritz-carlton-beijing-financial-street-0.jpg",
+      "bytes": 65394,
+      "sha256": "63612a4d3755a1c741431f6a7365970389656004738330fe94a419619eb2b570"
+    },
+    {
+      "path": "images/community/hotel-beijing-waldorf-astoria-beijing-0.jpg",
+      "bytes": 61473,
+      "sha256": "44afca0bf988d4138500a454b24f34af4834c3dbce6b65485f7dd77145496cc8"
+    },
+    {
+      "path": "images/community/hotel-beijing-waldorf-astoria-beijing-1.jpg",
+      "bytes": 125240,
+      "sha256": "d272df7708e623bc2001426fafe0e17cf510012b5ab3b68a1274df3e35e225f2"
+    },
+    {
+      "path": "images/community/hotel-cairo-fairmont-nile-city-0.jpg",
+      "bytes": 85421,
+      "sha256": "c2101918d3a01daa3ff94edfce72b4d55bb5d2c1d0e9009469d3b106566a9ea4"
+    },
+    {
+      "path": "images/community/hotel-cairo-fairmont-nile-city-1.jpg",
+      "bytes": 39676,
+      "sha256": "8ecf2a413f5162c908c697696f7a0451d49f35f6f3deaea85c3c0e2a31ec4545"
+    },
+    {
+      "path": "images/community/hotel-cairo-four-seasons-hotel-cairo-at-nile-plaza-0.jpg",
+      "bytes": 101531,
+      "sha256": "16f9f43fa98fe2e7ae46f65eb3221df53ca93a13466bbdf0141ac0be72595422"
+    },
+    {
+      "path": "images/community/hotel-cairo-four-seasons-hotel-cairo-at-the-first-residence-0.jpg",
+      "bytes": 30449,
+      "sha256": "f2a080f3348082f0258d6ac3a92b2ab407d6fd91dfb350fe2f94b65ea2b743c4"
+    },
+    {
+      "path": "images/community/hotel-cairo-semiramis-intercontinental-cairo-0.jpg",
+      "bytes": 80788,
+      "sha256": "f2cc96f48686347644708923c9d45ac416bd511fe1da0be05f93a4c17cd30005"
+    },
+    {
+      "path": "images/community/hotel-cairo-semiramis-intercontinental-cairo-1.jpg",
+      "bytes": 51028,
+      "sha256": "f3f2d155a4561dbcdb14fe31fdb04f511381c1a89eea5c36766b369b08fe0ccb"
+    },
+    {
+      "path": "images/community/hotel-cairo-sofitel-cairo-nile-el-gezirah-0.jpg",
+      "bytes": 66810,
+      "sha256": "1cffd7b4865fb0eb39e43b814be872ea5b9655c9f30d7b7fc3b47476aa4846ec"
+    },
+    {
+      "path": "images/community/hotel-cairo-sofitel-cairo-nile-el-gezirah-1.jpg",
+      "bytes": 35792,
+      "sha256": "6f9a8ee077f8142e635108e819652e76cff82a8c2de839bd2758913e856dfdd2"
+    },
+    {
+      "path": "images/community/hotel-cairo-the-nile-ritz-carlton-cairo-0.jpg",
+      "bytes": 65342,
+      "sha256": "3e632736ae7d27c2f38791f8dfd6d26a27026375660b601681290e2ccf5cfb65"
+    },
+    {
+      "path": "images/community/hotel-delhi-andaz-delhi-0.jpg",
+      "bytes": 38274,
+      "sha256": "7b57197c5a71921d20be35882d5af2204f21ffab9f4d8a01679969ad5e7c20cc"
+    },
+    {
+      "path": "images/community/hotel-delhi-taj-mahal-new-delhi-0.jpg",
+      "bytes": 60192,
+      "sha256": "dc1e7e88ed1606018b50bb3c2a1176d9b60c1f5b57b420a52db86ae6923f6a55"
+    },
+    {
+      "path": "images/community/hotel-delhi-taj-mahal-new-delhi-1.jpg",
+      "bytes": 145282,
+      "sha256": "ddbe775d8747e2de3d72666570f2d8ef2609ef47c97692dc770ccc40129434a7"
+    },
+    {
+      "path": "images/community/hotel-delhi-the-leela-ambience-convention-hotel-delhi-0.jpg",
+      "bytes": 143437,
+      "sha256": "c88482209ebd4040c00c5df1f5847cc30fa3c1098b651e33227e0a8c738c5566"
+    },
+    {
+      "path": "images/community/hotel-delhi-the-oberoi-gurgaon-0.jpg",
+      "bytes": 64352,
+      "sha256": "daae5387c598f291d7a8b492c76eacf0e7d038c70024f221077444249ff173c3"
+    },
+    {
+      "path": "images/community/hotel-delhi-the-oberoi-new-delhi-0.jpg",
+      "bytes": 41228,
+      "sha256": "94aac2f795a5aed41b81a72b69a4c25299f68a3cb7f4ab796e74cea98bf44003"
+    },
+    {
+      "path": "images/community/hotel-dhaka-intercontinental-dhaka-0.jpg",
+      "bytes": 63288,
+      "sha256": "6cca3a2875b6faff2d9f82d3a9c2c762d517a7ac19dc99ecf06680b41520a40c"
+    },
+    {
+      "path": "images/community/hotel-dhaka-pan-pacific-sonargaon-dhaka-0.jpg",
+      "bytes": 61912,
+      "sha256": "7f65587e9e25f08ead34e5339dac84db1b90ff5ec4d44ac52b775b33b1ed0e5c"
+    },
+    {
+      "path": "images/community/hotel-dhaka-pan-pacific-sonargaon-dhaka-1.jpg",
+      "bytes": 93121,
+      "sha256": "835138c1c81760ce5c29053134808c801c5cd537889255640238a16067489320"
+    },
+    {
+      "path": "images/community/hotel-guangzhou-conrad-guangzhou-0.jpg",
+      "bytes": 58568,
+      "sha256": "bcfab4254fd27d2620fcac9d5942b1d45d8bc139f97f58f275c67c972650caaa"
+    },
+    {
+      "path": "images/community/hotel-guangzhou-four-seasons-hotel-guangzhou-0.jpg",
+      "bytes": 51953,
+      "sha256": "280e723de44ef71ebb81b1785f96d77ad7bc3a1804cbf03294940520b7cfec74"
+    },
+    {
+      "path": "images/community/hotel-guangzhou-grand-hyatt-guangzhou-0.jpg",
+      "bytes": 104338,
+      "sha256": "46569450fe997a65388c20cfd4f4833c4e6bc6314b26892f62ee9cea8099a99e"
+    },
+    {
+      "path": "images/community/hotel-guangzhou-mandarin-oriental-guangzhou-0.jpg",
+      "bytes": 42597,
+      "sha256": "817e31a8f8e19538955dc172dd274d57a21269d393d712e33cee747a84822be9"
+    },
+    {
+      "path": "images/community/hotel-guangzhou-shangri-la-guangzhou-0.jpg",
+      "bytes": 99024,
+      "sha256": "883b2be7e86d7b21654bca4ffe0bef26a2634af9a2d02956b04085cabd46bdc9"
+    },
+    {
+      "path": "images/community/hotel-jakarta-grand-hyatt-jakarta-0.jpg",
+      "bytes": 93277,
+      "sha256": "fd5960bc7619a9a7215fdcf208ce7008c0bb7450c404e1a4092ea65d861a7700"
+    },
+    {
+      "path": "images/community/hotel-jakarta-grand-hyatt-jakarta-1.jpg",
+      "bytes": 101960,
+      "sha256": "c0830cb10b0edb6e20dc5ec0fa814412b51b3d9a6d9d2cd8439181e73c40ca1f"
+    },
+    {
+      "path": "images/community/hotel-jakarta-hotel-mulia-senayan-0.jpg",
+      "bytes": 67535,
+      "sha256": "aa99a616e3eadddd73eb706dff84607fcba2a06d6e49d697386a1ecef9a12a93"
+    },
+    {
+      "path": "images/community/hotel-jakarta-mandarin-oriental-jakarta-0.jpg",
+      "bytes": 124867,
+      "sha256": "bb5c8a28d037990dc78bfe1684e5dc6fe9fd849dc284cacb86084583784bc38f"
+    },
+    {
+      "path": "images/community/hotel-jakarta-mandarin-oriental-jakarta-1.jpg",
+      "bytes": 109798,
+      "sha256": "140ccb771e4cd55698262e6b11fecbeab9b3171ffff865bbc9236b121f8c900b"
+    },
+    {
+      "path": "images/community/hotel-jakarta-the-ritz-carlton-jakarta-pacific-place-0.jpg",
+      "bytes": 95733,
+      "sha256": "769f4c01cb25ca8f074499899689be49a466d773c56659be2c7e85b73512d734"
+    },
+    {
+      "path": "images/community/hotel-jakarta-the-ritz-carlton-jakarta-pacific-place-1.jpg",
+      "bytes": 115296,
+      "sha256": "2f98d23dff20ba2a3002336e0dbb77323d9dc44359adcf34e35d2b5ebdaf7806"
+    },
+    {
+      "path": "images/community/hotel-kolkata-itc-royal-bengal-a-luxury-collection-hotel-kolkata-0.jpg",
+      "bytes": 54097,
+      "sha256": "99b4615fb486c7ac0f57a0e312daeaa6fc316e3cd7d4df1f4c595bd51d2b859a"
+    },
+    {
+      "path": "images/community/hotel-kolkata-itc-royal-bengal-a-luxury-collection-hotel-kolkata-1.jpg",
+      "bytes": 30728,
+      "sha256": "2dac602c31dfcc5a487a3d59d276be5bad4966825ad1cb66a1a6457b56e5eb41"
+    },
+    {
+      "path": "images/community/hotel-kolkata-itc-sonar-a-luxury-collection-hotel-kolkata-0.jpg",
+      "bytes": 94108,
+      "sha256": "32e4fbbcd49ea2f9ae2d75f1488b9dbdcbdf0f55f4f6a7a8a07fa8c82dbb3143"
+    },
+    {
+      "path": "images/community/hotel-kolkata-itc-sonar-a-luxury-collection-hotel-kolkata-1.jpg",
+      "bytes": 59400,
+      "sha256": "a05b903d3a4e5479458179009f7aa2f7b1f5198172a5b41129a253e3f4b3f34f"
+    },
+    {
+      "path": "images/community/hotel-kolkata-taj-bengal-kolkata-0.jpg",
+      "bytes": 80871,
+      "sha256": "dd177cc67ef4a85914fc46bb3fcf06196f28c145817552d65aa03a2f8a61b9bc"
+    },
+    {
+      "path": "images/community/hotel-los-angeles-andaz-west-hollywood-0.jpg",
+      "bytes": 59995,
+      "sha256": "43cdab693eaf44beb24e814f025e85811e4b6b228a0c3ea301b213f4c51a42c2"
+    },
+    {
+      "path": "images/community/hotel-los-angeles-andaz-west-hollywood-1.jpg",
+      "bytes": 82114,
+      "sha256": "e447d95af68f3267f96138262adb8d794fe41e53c7fe452a89ff337bd981500c"
+    },
+    {
+      "path": "images/community/hotel-los-angeles-beverly-wilshire-beverly-hills-a-four-seasons-hotel-0.jpg",
+      "bytes": 60369,
+      "sha256": "f63682d92bc42c5021c6762c4476449af77735748f266255876a677ad43fecbe"
+    },
+    {
+      "path": "images/community/hotel-los-angeles-beverly-wilshire-beverly-hills-a-four-seasons-hotel-1.jpg",
+      "bytes": 56012,
+      "sha256": "734be1d746a98bbb6536df09a41ead680997ae01937faf3bb04cf1f2947c6012"
+    },
+    {
+      "path": "images/community/hotel-los-angeles-conrad-los-angeles-0.jpg",
+      "bytes": 119095,
+      "sha256": "23d15de6e55247792e7a376232a1bf8ca1cc6c8d75b1d70bfde6fe467b007525"
+    },
+    {
+      "path": "images/community/hotel-los-angeles-conrad-los-angeles-1.jpg",
+      "bytes": 102290,
+      "sha256": "4de9c59e4440f5ddf76c414e0bb8909113d807c01c3234e58d2c4d0aaf50b805"
+    },
+    {
+      "path": "images/community/hotel-los-angeles-fairmont-miramar-hotel-bungalows-0.jpg",
+      "bytes": 70134,
+      "sha256": "753d9b3afc51f31c36de8349d8751ce6197d5d7662f903fb252ec9640c6dfd98"
+    },
+    {
+      "path": "images/community/hotel-los-angeles-four-seasons-hotel-los-angeles-at-beverly-hills-0.jpg",
+      "bytes": 64400,
+      "sha256": "7e6546ec65c1ba879af7e3552e65a0438859ecb598baac839d7413115555c497"
+    },
+    {
+      "path": "images/community/hotel-los-angeles-four-seasons-hotel-los-angeles-at-beverly-hills-1.jpg",
+      "bytes": 88705,
+      "sha256": "a08075c9a8a621307615b74ea2ec9774200c4413238b2eb2c74d8fdbdb058bcd"
+    },
+    {
+      "path": "images/community/hotel-los-angeles-four-seasons-hotel-westlake-village-0.jpg",
+      "bytes": 79699,
+      "sha256": "f4413732c151e8381fe6ad7f6b0ef85e451f3a1d66b14013115dd08a3cb6cd7b"
+    },
+    {
+      "path": "images/community/hotel-los-angeles-four-seasons-hotel-westlake-village-1.jpg",
+      "bytes": 43373,
+      "sha256": "c467b215e67fdb46a313141c2eecfd2469d9b4cbdf623f635ce35feca6b6c32d"
+    },
+    {
+      "path": "images/community/hotel-los-angeles-hotel-bel-air-0.jpg",
+      "bytes": 59328,
+      "sha256": "7317ba55318a2c000d723856496ae13ae07745fa1d422f7196fa9120a261ba81"
+    },
+    {
+      "path": "images/community/hotel-los-angeles-hotel-bel-air-1.jpg",
+      "bytes": 73897,
+      "sha256": "ce66bc0cf70705f0b21aafb5a6093726d6e2dc3b34944b5ae28df0f2ac5e0eec"
+    },
+    {
+      "path": "images/community/hotel-los-angeles-hotel-per-la-autograph-collection-0.jpg",
+      "bytes": 102330,
+      "sha256": "802673b4b32080dc86c103d922d7ead1c32703d0f6bddbf0347a21ea2fdc5e97"
+    },
+    {
+      "path": "images/community/hotel-los-angeles-intercontinental-los-angeles-downtown-0.jpg",
+      "bytes": 115792,
+      "sha256": "10b4cdf388df5bcbca1367c0234ad4677eee48ee22fcc840b0d1bf530b73c6fc"
+    },
+    {
+      "path": "images/community/hotel-los-angeles-intercontinental-los-angeles-downtown-1.jpg",
+      "bytes": 110499,
+      "sha256": "1a1f2b334bea8cf21d726dab3e82e3c8591902d6a67882a3a25280d4003e10ab"
+    },
+    {
+      "path": "images/community/hotel-los-angeles-jw-marriott-los-angeles-l-a-live-0.jpg",
+      "bytes": 65215,
+      "sha256": "96172183d0b0d34cd447ac9c37a9e385394fc96809971fc1462e76a57f71abd8"
+    },
+    {
+      "path": "images/community/hotel-los-angeles-jw-marriott-los-angeles-l-a-live-1.jpg",
+      "bytes": 114636,
+      "sha256": "ce317e5b8879e294f24d4bc302fc3479ed966790ccbf6cd21e554998264ff89b"
+    },
+    {
+      "path": "images/community/hotel-los-angeles-sofitel-los-angeles-at-beverly-hills-0.jpg",
+      "bytes": 62037,
+      "sha256": "8e04d1ab1cdef473b2bf8c6929b48bb4e9d20a1c75730ea2337a6832fc0049ae"
+    },
+    {
+      "path": "images/community/hotel-los-angeles-the-beverly-hills-hotel-0.jpg",
+      "bytes": 111258,
+      "sha256": "ce354830e8112ca62f839b71993174da1ec48d77e519ad6c1e4dca0557266328"
+    },
+    {
+      "path": "images/community/hotel-los-angeles-the-beverly-hills-hotel-1.jpg",
+      "bytes": 132042,
+      "sha256": "7384fa60d8d0b3f7f695f6f7e1601fce3a0d2e4fd5bbb3616f8105435b11102f"
+    },
+    {
+      "path": "images/community/hotel-los-angeles-the-langham-huntington-pasadena-los-angeles-0.jpg",
+      "bytes": 43403,
+      "sha256": "336c2faf845ea295c9c836bb046f222bb526a437b2e7c4b6d5b57f0931abba93"
+    },
+    {
+      "path": "images/community/hotel-los-angeles-the-peninsula-beverly-hills-0.jpg",
+      "bytes": 57471,
+      "sha256": "e8178e93918ca0b81c4ac16130c5ea26d8f671b80523f27dd7b18f72d9febaf0"
+    },
+    {
+      "path": "images/community/hotel-los-angeles-the-ritz-carlton-laguna-niguel-0.jpg",
+      "bytes": 80656,
+      "sha256": "3a7749826686a90db107a19e4d9b3f3ee3d8fa4ea3457ac0f85b72cfc928d881"
+    },
+    {
+      "path": "images/community/hotel-los-angeles-the-ritz-carlton-laguna-niguel-1.jpg",
+      "bytes": 65454,
+      "sha256": "461b2c5919abc6958e1150725947a6e8189f791b6b80ea1fdd523ba97dddd467"
+    },
+    {
+      "path": "images/community/hotel-los-angeles-the-ritz-carlton-los-angeles-0.jpg",
+      "bytes": 93712,
+      "sha256": "7b208d11d3180163daaa9060b8d8f0ed1114b37fcb7727146e2245520cd1a7da"
+    },
+    {
+      "path": "images/community/hotel-los-angeles-the-ritz-carlton-los-angeles-1.jpg",
+      "bytes": 132513,
+      "sha256": "9d168a3879a74896332663bc78ca0893d6b6f7b35406e88e50cb376b0511f8d8"
+    },
+    {
+      "path": "images/community/hotel-los-angeles-the-ritz-carlton-marina-del-rey-0.jpg",
+      "bytes": 41694,
+      "sha256": "69808b80fd0df7855b52579648f0ddb0a039caec563241c311ba0dc13ec3e73c"
+    },
+    {
+      "path": "images/community/hotel-los-angeles-viceroy-santa-monica-0.jpg",
+      "bytes": 58869,
+      "sha256": "98c4da40b582052d2e028e683a8ff3438dedbb305532e8cb0f9328482b9d4b14"
+    },
+    {
+      "path": "images/community/hotel-los-angeles-waldorf-astoria-beverly-hills-0.jpg",
+      "bytes": 55989,
+      "sha256": "8d7545d69fa5df817976b00d663f4887d7d276b429deb2118289692429004c86"
+    },
+    {
+      "path": "images/community/hotel-los-angeles-waldorf-astoria-beverly-hills-1.jpg",
+      "bytes": 57824,
+      "sha256": "100c54b44a0c912b503e16196c6016464b772b9a38fb706202ecf28d1af17320"
+    },
+    {
+      "path": "images/community/hotel-los-angeles-waldorf-astoria-monarch-beach-0.jpg",
+      "bytes": 54671,
+      "sha256": "2c3df7a0b65fb959277df4658d4cde7a70c97cefbafc0f635e73cc218197b7f1"
+    },
+    {
+      "path": "images/community/hotel-manila-conrad-manila-0.jpg",
+      "bytes": 61614,
+      "sha256": "2d8c0ad4169b68b2dec60b022c82306b20ba4f2a48311f10bf2a4859ff91f5a2"
+    },
+    {
+      "path": "images/community/hotel-manila-edsa-shangri-la-manila-0.jpg",
+      "bytes": 86592,
+      "sha256": "00d32aa20e4033dc8b0b8c47ff67e2620b6d5d09cee85ae8866c76a7ddb8bd84"
+    },
+    {
+      "path": "images/community/hotel-manila-fairmont-makati-0.jpg",
+      "bytes": 50954,
+      "sha256": "ed48afa9ffc3e3bc65eb19e774bd4b338e49b1d99ca40302d78a8dd4fab043d7"
+    },
+    {
+      "path": "images/community/hotel-manila-fairmont-makati-1.jpg",
+      "bytes": 100243,
+      "sha256": "3ad8aa52cb4a8f142c78e6aa60f7ddec91f289393b730f78f1e9c98b7592917b"
+    },
+    {
+      "path": "images/community/hotel-manila-the-peninsula-manila-0.jpg",
+      "bytes": 74463,
+      "sha256": "584a043d6e19e212108c81e8bb873424ee37460ee6e1242096659a17e726a8c6"
+    },
+    {
+      "path": "images/community/hotel-mexico-city-andaz-mexico-city-condesa-0.jpg",
+      "bytes": 120760,
+      "sha256": "2bab2fe787ae85480f9fd1cb208f74167a968dfb8ddc5f8ab7edeb4229f1490a"
+    },
+    {
+      "path": "images/community/hotel-mexico-city-andaz-mexico-city-condesa-1.jpg",
+      "bytes": 84580,
+      "sha256": "fe07ab2fa63afe2f4b3e422378c309e2ee9d435de0f9688e6385dc2f028c307b"
+    },
+    {
+      "path": "images/community/hotel-mexico-city-four-seasons-hotel-mexico-city-0.jpg",
+      "bytes": 100499,
+      "sha256": "7d74471d1f6b75b4b587687cc3d2ca35972adbde8449ba23ea0139a0d3cdb3f6"
+    },
+    {
+      "path": "images/community/hotel-mexico-city-four-seasons-hotel-mexico-city-1.jpg",
+      "bytes": 82736,
+      "sha256": "f9d8a4a784a5123c0119ca5b7fac5123b38d53307efffbb034024409507f8fa9"
+    },
+    {
+      "path": "images/community/hotel-mexico-city-intercontinental-presidente-mexico-city-0.jpg",
+      "bytes": 131964,
+      "sha256": "b43a718eaa1be28aafa2ff982bc5b998baf356f418b979223f419a7f045fa1d3"
+    },
+    {
+      "path": "images/community/hotel-mexico-city-sofitel-mexico-city-reforma-0.jpg",
+      "bytes": 60925,
+      "sha256": "19b7ea77dc4e7745453544762b0477151e0c76c5d23c73024bacbf8d475bf18c"
+    },
+    {
+      "path": "images/community/hotel-mexico-city-the-st-regis-mexico-city-0.jpg",
+      "bytes": 155096,
+      "sha256": "953f657357e762b9d669ca0deb4697e3cb0c5fa21aad3e483b4d8b3f10a37880"
+    },
+    {
+      "path": "images/community/hotel-mexico-city-the-st-regis-mexico-city-1.jpg",
+      "bytes": 87854,
+      "sha256": "7bc597f9732f3fbe718e5b34f3ecd930e3d22fc11860dd0ff23639c84c53d3ac"
+    },
+    {
+      "path": "images/community/hotel-mumbai-four-seasons-hotel-mumbai-0.jpg",
+      "bytes": 59736,
+      "sha256": "1eb3eedce678d034b902015566776c8bbed4e25f9e4640a5c58138b241e1e3c8"
+    },
+    {
+      "path": "images/community/hotel-mumbai-four-seasons-hotel-mumbai-1.jpg",
+      "bytes": 49488,
+      "sha256": "be0b896b203f13c043078a143b14160d9142e59940c0711dc7c9d921a95f7683"
+    },
+    {
+      "path": "images/community/hotel-mumbai-grand-hyatt-mumbai-hotel-residences-0.jpg",
+      "bytes": 54313,
+      "sha256": "e90ebb3f4f6f3bd821bc5f40071694d395ed1d4f32ebf6134afe32e70446cbc1"
+    },
+    {
+      "path": "images/community/hotel-mumbai-intercontinental-marine-drive-mumbai-0.jpg",
+      "bytes": 89928,
+      "sha256": "bb02523a3b358bae5baa0174ed55430d68d75a2d94376bcf883d560d4ee6d8c5"
+    },
+    {
+      "path": "images/community/hotel-mumbai-itc-grand-central-a-luxury-collection-hotel-mumbai-0.jpg",
+      "bytes": 46639,
+      "sha256": "4257fa202af4061d929f28cecb6ffba8578aeddcb215c4e621979541bad7f56a"
+    },
+    {
+      "path": "images/community/hotel-mumbai-itc-maratha-a-luxury-collection-hotel-mumbai-0.jpg",
+      "bytes": 97045,
+      "sha256": "05b85ca703c741bcd625416912d3a0033378b623bd9457609efb57a90cc311c1"
+    },
+    {
+      "path": "images/community/hotel-mumbai-itc-maratha-a-luxury-collection-hotel-mumbai-1.jpg",
+      "bytes": 165387,
+      "sha256": "3e0ea7d1a889a2d7c4ff62e2b01ce096eb24a46c079d88bb0f2fc3fe36c52c28"
+    },
+    {
+      "path": "images/community/hotel-mumbai-taj-lands-end-mumbai-0.jpg",
+      "bytes": 87626,
+      "sha256": "d7162d5b87529e6dc755443b160221cccb3275e58d6aec9b1e3fa6e50cca6b06"
+    },
+    {
+      "path": "images/community/hotel-mumbai-the-oberoi-mumbai-0.jpg",
+      "bytes": 57357,
+      "sha256": "a7e60dbf26a3830365c74888f53dba866dc055b4d0b808bba206ce4a7e8a99e0"
+    },
+    {
+      "path": "images/community/hotel-mumbai-the-taj-mahal-palace-mumbai-0.jpg",
+      "bytes": 38061,
+      "sha256": "b11296b020e410c1c8012b9700e0c8861ed264e96be54558b1a8678474cde405"
+    },
+    {
+      "path": "images/community/hotel-mumbai-the-taj-mahal-palace-mumbai-1.jpg",
+      "bytes": 57480,
+      "sha256": "424cc4f83f25d68d8feddbffd99efad3ba3f4470300c7237faf6796ab0ed7ada"
+    },
+    {
+      "path": "images/community/hotel-new-york-aman-new-york-0.jpg",
+      "bytes": 87957,
+      "sha256": "b93ff8088322d28f838771383816cc810826086a3675a6dc3666d41bd67da01b"
+    },
+    {
+      "path": "images/community/hotel-new-york-aman-new-york-1.jpg",
+      "bytes": 86991,
+      "sha256": "bf4dfe5abf9cfdb08bdcd3f3b5831b147c11c58a0ee2cea0f7e0247e2a8d3da0"
+    },
+    {
+      "path": "images/community/hotel-new-york-conrad-new-york-downtown-0.jpg",
+      "bytes": 32536,
+      "sha256": "b1320c9f64c7081d77e202e416975f7d40557bd73a145f2ad757dcd776bf2f6c"
+    },
+    {
+      "path": "images/community/hotel-new-york-envue-autograph-collection-0.jpg",
+      "bytes": 35216,
+      "sha256": "c791ad143a15ff1d134eb33344a4d7130af0eb7fe02066e0fd718d758261b5a3"
+    },
+    {
+      "path": "images/community/hotel-new-york-four-seasons-hotel-new-york-0.jpg",
+      "bytes": 57841,
+      "sha256": "7bce390e6c042df0f0bdccfa75614b3028ab3c84e1f044694168f59639b1e086"
+    },
+    {
+      "path": "images/community/hotel-new-york-four-seasons-hotel-new-york-1.jpg",
+      "bytes": 108825,
+      "sha256": "25abf6e1f80c80e19c2ca5bffbc6f006b4d972f8f0b1fc166f61c8fcb001867c"
+    },
+    {
+      "path": "images/community/hotel-new-york-four-seasons-hotel-new-york-downtown-0.jpg",
+      "bytes": 114484,
+      "sha256": "f165902acf78501d1d9cc5689ede17adfba9ccbb6e0255a66796dac67022354d"
+    },
+    {
+      "path": "images/community/hotel-new-york-intercontinental-new-york-barclay-0.jpg",
+      "bytes": 147816,
+      "sha256": "cf87349203e516cbc454dd1e8d26eed2033a94aef351e43fe028e2dd158e72ef"
+    },
+    {
+      "path": "images/community/hotel-new-york-intercontinental-new-york-barclay-1.jpg",
+      "bytes": 87887,
+      "sha256": "29f978b979bbb12d1fced8a5523326a68f1a14c6d1e69f2afdf56a3ed61be767"
+    },
+    {
+      "path": "images/community/hotel-new-york-intercontinental-new-york-times-square-0.jpg",
+      "bytes": 62853,
+      "sha256": "ec3808c931b6d10a65bffa4ee83258025fe1ae121034f3c4d89f82477af65597"
+    },
+    {
+      "path": "images/community/hotel-new-york-intercontinental-new-york-times-square-1.jpg",
+      "bytes": 102894,
+      "sha256": "94d2b31e30a2584c7f275b33e19d7076e91ceeb545467e56db46b2ea1e251af6"
+    },
+    {
+      "path": "images/community/hotel-new-york-jw-marriott-essex-house-new-york-0.jpg",
+      "bytes": 150576,
+      "sha256": "35ec44ee2bc5d6cbfa94b91ad0dae88b2dbd029853168503acbd4a18e4b0b7f8"
+    },
+    {
+      "path": "images/community/hotel-new-york-jw-marriott-essex-house-new-york-1.jpg",
+      "bytes": 69133,
+      "sha256": "600eb744e1d185d3230e5503472a86d55f776fcf1bb8edcbe9f5703dd4739732"
+    },
+    {
+      "path": "images/community/hotel-new-york-mandarin-oriental-new-york-0.jpg",
+      "bytes": 65486,
+      "sha256": "00433b52127fe13f3bb3f2ef62823df83953ec686aa25ddedb18d4a588554c88"
+    },
+    {
+      "path": "images/community/hotel-new-york-mandarin-oriental-new-york-1.jpg",
+      "bytes": 51923,
+      "sha256": "061afc8fe32bfd833878a29c749f799f4abb30eabd2ef00fd7e975487ea9fc7c"
+    },
+    {
+      "path": "images/community/hotel-new-york-park-hyatt-new-york-0.jpg",
+      "bytes": 102728,
+      "sha256": "30a6053d651dedd3466b0f440db09fa9c8f4a9315a94e497310feb8924201b66"
+    },
+    {
+      "path": "images/community/hotel-new-york-park-hyatt-new-york-1.jpg",
+      "bytes": 105355,
+      "sha256": "257d859bd593d19a4822fd63b2f2251d7cfee809bf61f2c87346b834d9167c0a"
+    },
+    {
+      "path": "images/community/hotel-new-york-sofitel-new-york-0.jpg",
+      "bytes": 99026,
+      "sha256": "17e5e48e365f3c94c3b8c4431e2129d4d471260826a47e91bfb986f0edb71aa2"
+    },
+    {
+      "path": "images/community/hotel-new-york-sofitel-new-york-1.jpg",
+      "bytes": 106995,
+      "sha256": "744bf6227b31c5cba67354b5246790bf8a4264098d53574ecfbd1e7dcb035b8c"
+    },
+    {
+      "path": "images/community/hotel-new-york-the-beekman-a-thompson-hotel-0.jpg",
+      "bytes": 140819,
+      "sha256": "af0b703087e54a583696e2c538ed3663f9ff401b7fe41fe6b08a1fffc20a85fb"
+    },
+    {
+      "path": "images/community/hotel-new-york-the-beekman-a-thompson-hotel-1.jpg",
+      "bytes": 69219,
+      "sha256": "bd0e0bae232f20bb1aa3b8358b92c610152716220e6f959cc2c7ff16f47832f1"
+    },
+    {
+      "path": "images/community/hotel-new-york-the-carlyle-a-rosewood-hotel-0.jpg",
+      "bytes": 80841,
+      "sha256": "0e1d401372086f45ac2459f0b7c208280a109076196ad3023eb37cbab069debe"
+    },
+    {
+      "path": "images/community/hotel-new-york-the-langham-new-york-fifth-avenue-0.jpg",
+      "bytes": 125213,
+      "sha256": "b1c5fa125e58e5152666fddaf004d801eb94da7b0cb7a3f905e08b44273d590c"
+    },
+    {
+      "path": "images/community/hotel-new-york-the-langham-new-york-fifth-avenue-1.jpg",
+      "bytes": 29057,
+      "sha256": "517a42f27cf2e4a8e47a92153c95c59f3fb4dce5fa4c25c0749cdfb3169dd9dd"
+    },
+    {
+      "path": "images/community/hotel-new-york-the-lexington-hotel-autograph-collection-0.jpg",
+      "bytes": 147824,
+      "sha256": "3cf3c79c9d38b16147c93e8adaed55cab9164acab49de1062a0289c4f56f5e91"
+    },
+    {
+      "path": "images/community/hotel-new-york-the-new-york-edition-0.jpg",
+      "bytes": 92501,
+      "sha256": "63deff2f33edfe098e91feb2aa06f3ea27af3e087f1a4971c5ae4b8705218316"
+    },
+    {
+      "path": "images/community/hotel-new-york-the-new-york-edition-1.jpg",
+      "bytes": 101815,
+      "sha256": "ccca6040efda0151ffbebebf030962946a19a06e8358cc9e337748ed6fedac98"
+    },
+    {
+      "path": "images/community/hotel-new-york-the-peninsula-new-york-0.jpg",
+      "bytes": 75191,
+      "sha256": "e26db1207ce34b85380d6833492afb8d0f1378150c691953a1becfc9b5c0d56c"
+    },
+    {
+      "path": "images/community/hotel-new-york-the-peninsula-new-york-1.jpg",
+      "bytes": 57180,
+      "sha256": "e7f83dc47224ad3f69c80e11662e57ffe9386ea8dd024dcb21f92b2c9d56841b"
+    },
+    {
+      "path": "images/community/hotel-new-york-the-pierre-a-taj-hotel-new-york-0.jpg",
+      "bytes": 132727,
+      "sha256": "0385e9db169a696088be629f092160bb869cc058ba462ce9a4480094254da68c"
+    },
+    {
+      "path": "images/community/hotel-new-york-the-pierre-a-taj-hotel-new-york-1.jpg",
+      "bytes": 127726,
+      "sha256": "2f2773c0d28b5121f67195639e2375ac567f7816cc3af66c7059f761c5644ec2"
+    },
+    {
+      "path": "images/community/hotel-new-york-the-plaza-a-fairmont-hotel-0.jpg",
+      "bytes": 116000,
+      "sha256": "cccaf1b79d187c22d67a88336e204e26bf27b0aabfed340780984ad568712f85"
+    },
+    {
+      "path": "images/community/hotel-new-york-the-plaza-a-fairmont-hotel-1.jpg",
+      "bytes": 44516,
+      "sha256": "0de10f4922a2bc678ad20a44764a475e0bf989b74adab5616871fe34ea3ea5bd"
+    },
+    {
+      "path": "images/community/hotel-new-york-the-ritz-carlton-new-york-central-park-0.jpg",
+      "bytes": 105011,
+      "sha256": "4ae01a8906760b77aad47fbfe1dfeba3aaceba6fc845052b9351a041c41bb3e9"
+    },
+    {
+      "path": "images/community/hotel-new-york-the-ritz-carlton-new-york-central-park-1.jpg",
+      "bytes": 153933,
+      "sha256": "4900ca81d1be28599e6815a00cbe42910179041aa3657c297d15020231c6ca83"
+    },
+    {
+      "path": "images/community/hotel-new-york-the-ritz-carlton-new-york-nomad-0.jpg",
+      "bytes": 48518,
+      "sha256": "a05009d622a0c5adaadaf50b1e033023f29cccd7855836ddcbfa6027ceb03d33"
+    },
+    {
+      "path": "images/community/hotel-new-york-the-st-regis-new-york-0.jpg",
+      "bytes": 84414,
+      "sha256": "e845e1d6080c925a9f253be75720c17719d3f28f5e86f23b4fb7c67a02e4d793"
+    },
+    {
+      "path": "images/community/hotel-new-york-the-st-regis-new-york-1.jpg",
+      "bytes": 68237,
+      "sha256": "95df5efa41547b4cb7fc05858b421611ddf7f111eb9e6e91aebd3bf87ac5a709"
+    },
+    {
+      "path": "images/community/hotel-new-york-the-standard-east-village-0.jpg",
+      "bytes": 103093,
+      "sha256": "af3f9b7b5f43d12ba4a59e46a941b98ddae8ec4f3d2ee21b0e36ae11bd2f0660"
+    },
+    {
+      "path": "images/community/hotel-new-york-the-times-square-edition-0.jpg",
+      "bytes": 108348,
+      "sha256": "b983d79385bcf977d2f13b8eef7f590de25b597ecba122e4215bca80149e1690"
+    },
+    {
+      "path": "images/community/hotel-new-york-thompson-central-park-new-york-0.jpg",
+      "bytes": 131460,
+      "sha256": "7d3ecef013b5a52fa62a5126de3879b447e9ab2466cffc10f81a3eda90112b7e"
+    },
+    {
+      "path": "images/community/hotel-new-york-thompson-central-park-new-york-1.jpg",
+      "bytes": 49526,
+      "sha256": "78c9e4491d29e7d6e6f96cb76fdb16c5b6ced296a9663c8cae156e493c16bc08"
+    },
+    {
+      "path": "images/community/hotel-new-york-w-hoboken-0.jpg",
+      "bytes": 90232,
+      "sha256": "b6384b87b544db13cfd866cd3e2c88f271808e803db2ef860b70236c37db7f43"
+    },
+    {
+      "path": "images/community/hotel-new-york-w-hoboken-1.jpg",
+      "bytes": 120463,
+      "sha256": "6107238e18de7742b1a86b37a18f7b52727fec6812bfbc2e5791a39ccaa8324c"
+    },
+    {
+      "path": "images/community/hotel-new-york-w-new-york-union-square-0.jpg",
+      "bytes": 159452,
+      "sha256": "fa3c60440144a80f6bdb12b977595af6d10bf05b2d6e67c26bc7d107f47629df"
+    },
+    {
+      "path": "images/community/hotel-new-york-waldorf-astoria-new-york-0.jpg",
+      "bytes": 66843,
+      "sha256": "aab280b759b72701e21e7a47554331cae83ca6839da99b02c73d3787d5e25c30"
+    },
+    {
+      "path": "images/community/hotel-new-york-waldorf-astoria-new-york-1.jpg",
+      "bytes": 113270,
+      "sha256": "af43bdcdc6e95058aac250e1895d15140e6bc30e102985143baf0eab6f5ec5fc"
+    },
+    {
+      "path": "images/community/hotel-sao-paulo-grand-hyatt-sao-paulo-0.jpg",
+      "bytes": 35531,
+      "sha256": "1e54255184d01b834179361ef5b3f112b320f2f42b3027f5bbcc4f8182fcebfc"
+    },
+    {
+      "path": "images/community/hotel-sao-paulo-grand-hyatt-sao-paulo-1.jpg",
+      "bytes": 36085,
+      "sha256": "f2414e354044aee67bff3b3a867d0c140e01ccb6fe2a112c47933ec55bbca93f"
+    },
+    {
+      "path": "images/community/hotel-sao-paulo-palacio-tangara-0.jpg",
+      "bytes": 65635,
+      "sha256": "c98329eaaa1c90fa9b36ca1fa3fd18018289b60d9d2be4b77a9eb7cd7f281a08"
+    },
+    {
+      "path": "images/community/hotel-sao-paulo-palacio-tangara-1.jpg",
+      "bytes": 78997,
+      "sha256": "72d333d04ee24935a7c49c605bc88effc53bfe96c6f16aedf1c6b0c628dbf88f"
+    },
+    {
+      "path": "images/community/hotel-seoul-grand-hyatt-seoul-0.jpg",
+      "bytes": 80467,
+      "sha256": "58382e3e427270c6219285b7c6733ccad66f64c164c91de38aeca23b3387ad42"
+    },
+    {
+      "path": "images/community/hotel-seoul-grand-hyatt-seoul-1.jpg",
+      "bytes": 56837,
+      "sha256": "880ec2d7e27f2af9e3dadb18a2ee8343e111e1841b127196cc0fe2e8eedbc173"
+    },
+    {
+      "path": "images/community/hotel-seoul-jw-marriott-dongdaemun-square-seoul-0.jpg",
+      "bytes": 68051,
+      "sha256": "ad1a3a44c1e2aa98988739d2e606c509d5197a7c34567288bc78a67e6b417520"
+    },
+    {
+      "path": "images/community/hotel-seoul-the-shilla-seoul-0.jpg",
+      "bytes": 40950,
+      "sha256": "93dbdb2893e1f29f8c7e52708b9f116d479285062dd0053032010678d3b5dbab"
+    },
+    {
+      "path": "images/community/hotel-seoul-the-shilla-seoul-1.jpg",
+      "bytes": 43995,
+      "sha256": "0b20cc8c2522e082bcd17a727ca044186b358f057bcad5e6176629e1a650b214"
+    },
+    {
+      "path": "images/community/hotel-shanghai-fairmont-peace-hotel-0.jpg",
+      "bytes": 89014,
+      "sha256": "6d99c066fee938df124d579f951359afe31e0e4c1a5243251a35237c548614a7"
+    },
+    {
+      "path": "images/community/hotel-shanghai-grand-hyatt-shanghai-0.jpg",
+      "bytes": 73815,
+      "sha256": "2605e6a480efce123ab0a41ea4012d77d8b8fac4e99ff571a5eec8f9356d6f44"
+    },
+    {
+      "path": "images/community/hotel-shanghai-grand-hyatt-shanghai-1.jpg",
+      "bytes": 169681,
+      "sha256": "8f4cd9a413f66376e1ec1a3b84cb9187873523a6f2075126084dc587def978ba"
+    },
+    {
+      "path": "images/community/hotel-shanghai-hyatt-on-the-bund-shanghai-0.jpg",
+      "bytes": 109335,
+      "sha256": "33088fec148be6887366bdd1b0905820852450071b9bf3ec0241a39d82de714f"
+    },
+    {
+      "path": "images/community/hotel-shanghai-hyatt-on-the-bund-shanghai-1.jpg",
+      "bytes": 133395,
+      "sha256": "fd3fe20feaa311d941d0198299f83e6b9ec32e8224f3a91ea37bc4002c5b895a"
+    },
+    {
+      "path": "images/community/hotel-shanghai-intercontinental-shanghai-pudong-0.jpg",
+      "bytes": 66793,
+      "sha256": "8c4c58e091617414f8df401b4336eaa1f1f524087b8979d8a294a5b51b3c1d8e"
+    },
+    {
+      "path": "images/community/hotel-shanghai-intercontinental-shanghai-ruijin-0.jpg",
+      "bytes": 48635,
+      "sha256": "12ecab6b730303fa288ae7bd9bae5c5a7751b9546f593f32a714f07beb99bd26"
+    },
+    {
+      "path": "images/community/hotel-shanghai-jw-marriott-hotel-shanghai-at-tomorrow-square-0.jpg",
+      "bytes": 47226,
+      "sha256": "6c18274cb704a4e6a990e166f773a88e0c1266df0d591673bceced62e17da765"
+    },
+    {
+      "path": "images/community/hotel-shanghai-jw-marriott-hotel-shanghai-at-tomorrow-square-1.jpg",
+      "bytes": 105591,
+      "sha256": "a261734a05380ff1e9569e60a4d953b778b66b635c7ff86aa3e25633931655a5"
+    },
+    {
+      "path": "images/community/hotel-shanghai-pudong-shangri-la-shanghai-0.jpg",
+      "bytes": 126773,
+      "sha256": "1162bc37dfa7bfe6fa0a28b1359f3e00fc598c08dfd3227633f1a6b89e13b923"
+    },
+    {
+      "path": "images/community/hotel-shanghai-shangri-la-qiantan-shanghai-0.jpg",
+      "bytes": 114165,
+      "sha256": "55a4694bec28115d311557bf342bd3aa5cd0ce0b00e96df677719134f5c7a41f"
+    },
+    {
+      "path": "images/community/hotel-shanghai-shangri-la-qiantan-shanghai-1.jpg",
+      "bytes": 57796,
+      "sha256": "e47addf9edf01108ec5794a0eb4cacc0be39c417ffae73642d5e5b8cefe21aff"
+    },
+    {
+      "path": "images/community/hotel-shanghai-the-peninsula-shanghai-0.jpg",
+      "bytes": 46047,
+      "sha256": "c580c951755430e6b4f25a44db7af53e68892d2b78ca77a1379663036c39c8b9"
+    },
+    {
+      "path": "images/community/hotel-shanghai-the-peninsula-shanghai-1.jpg",
+      "bytes": 33320,
+      "sha256": "3d24f56c0c543b92a8f0b58c1cb28347d6e90a850882e3913dad4a49f18ae1b2"
+    },
+    {
+      "path": "images/community/hotel-shanghai-the-portman-ritz-carlton-shanghai-0.jpg",
+      "bytes": 55500,
+      "sha256": "309d5ac52a1db9e82cc44a9fefa718bc6d28fd192f75b4743987f1ac97a0b51e"
+    },
+    {
+      "path": "images/community/hotel-shanghai-the-portman-ritz-carlton-shanghai-1.jpg",
+      "bytes": 58989,
+      "sha256": "d17300562c6441be20241a555cfaa4c75c993d1acb7a0043c3604b2ddee436c0"
+    },
+    {
+      "path": "images/community/hotel-shanghai-waldorf-astoria-shanghai-on-the-bund-0.jpg",
+      "bytes": 42727,
+      "sha256": "09475e2a1614b14deb6b71032e724292b3e21179c13a35921be30ef15d3de33f"
+    },
+    {
+      "path": "images/community/hotel-shanghai-waldorf-astoria-shanghai-on-the-bund-1.jpg",
+      "bytes": 66227,
+      "sha256": "82746c74a6d9f747be3751317f45b3020c8a08a63dfd4b94dedfe88090227928"
+    },
+    {
+      "path": "images/community/hotel-tokyo-aman-tokyo-0.jpg",
+      "bytes": 75981,
+      "sha256": "b44514d859db36918729b71a06773e123702ebce4cdf2d60fa51c2392277c883"
+    },
+    {
+      "path": "images/community/hotel-tokyo-andaz-tokyo-toranomon-hills-0.jpg",
+      "bytes": 51550,
+      "sha256": "36e32863abebe5e16187b9b96fffc55f6fe576e09300e0ec116463cd2c37fb2c"
+    },
+    {
+      "path": "images/community/hotel-tokyo-andaz-tokyo-toranomon-hills-1.jpg",
+      "bytes": 57192,
+      "sha256": "2d986f9d5996fadaee9bed44d734ab0a90e6b53446b46f50c49230f3ab5e8342"
+    },
+    {
+      "path": "images/community/hotel-tokyo-conrad-tokyo-0.jpg",
+      "bytes": 127013,
+      "sha256": "4de87296a09ca8fcaa5d11085c365e74a0a5ea9077d6ef9885a29740274f7f8f"
+    },
+    {
+      "path": "images/community/hotel-tokyo-conrad-tokyo-1.jpg",
+      "bytes": 125301,
+      "sha256": "ef2f194da124ce4fb11653f59049bb65b235ce43e23a9436d14aeb93914345ff"
+    },
+    {
+      "path": "images/community/hotel-tokyo-fairmont-tokyo-0.jpg",
+      "bytes": 51709,
+      "sha256": "65ed5aeeb00868ec3d98566a9026643f40d82e606abb51cde0c43fd77b05181d"
+    },
+    {
+      "path": "images/community/hotel-tokyo-four-seasons-hotel-tokyo-at-marunouchi-0.jpg",
+      "bytes": 99100,
+      "sha256": "4fcf3bf762caf6e9eaea9933c38fa13c4afcdeba25b995ef48ed7610d16cdf3c"
+    },
+    {
+      "path": "images/community/hotel-tokyo-gajoen-tokyo-lxr-hotels-resorts-0.jpg",
+      "bytes": 53070,
+      "sha256": "8ad6a47db3065158316bd2ff87753d40d01b0fabd86bb697ca9fc4fdb303dcce"
+    },
+    {
+      "path": "images/community/hotel-tokyo-gajoen-tokyo-lxr-hotels-resorts-1.jpg",
+      "bytes": 76706,
+      "sha256": "715869c5dd16ce966a69fb5b0c67a4298de7368633ff808226a9a7d6b934e495"
+    },
+    {
+      "path": "images/community/hotel-tokyo-grand-hyatt-tokyo-0.jpg",
+      "bytes": 113338,
+      "sha256": "c96736a9f0a2473163ea0fc711e626163ee208bd82ca90697a52df9eb7898173"
+    },
+    {
+      "path": "images/community/hotel-tokyo-grand-hyatt-tokyo-1.jpg",
+      "bytes": 59148,
+      "sha256": "a7365433912b97a6bd365e4c91d8bfb09926c4da57a804b5c341149811f0b4de"
+    },
+    {
+      "path": "images/community/hotel-tokyo-hoshinoya-tokyo-0.jpg",
+      "bytes": 116087,
+      "sha256": "c289a5b712c2941da6abd9653748728e3e2791bf8eaf324af93b0f28bd791fcb"
+    },
+    {
+      "path": "images/community/hotel-tokyo-intercontinental-ana-tokyo-0.jpg",
+      "bytes": 111162,
+      "sha256": "33f07c48d93990ff241c3517693528d4eacffd6e5ecdd87d829d990a656a70ac"
+    },
+    {
+      "path": "images/community/hotel-tokyo-intercontinental-the-strings-tokyo-0.jpg",
+      "bytes": 102983,
+      "sha256": "5b2c9f8df87c97e6b82b947d06efead9492b0e41359622edce27df2268d8c50b"
+    },
+    {
+      "path": "images/community/hotel-tokyo-intercontinental-tokyo-bay-0.jpg",
+      "bytes": 99637,
+      "sha256": "f75cbe9b7597fdd1170b7cdd37a02220e611a0c7b869014d82b4b9319bfb0d70"
+    },
+    {
+      "path": "images/community/hotel-tokyo-intercontinental-tokyo-bay-1.jpg",
+      "bytes": 50723,
+      "sha256": "d9fc87933ce02a18974ef6e1f83f4c1ba7505979f40de369d2058c31e764d812"
+    },
+    {
+      "path": "images/community/hotel-tokyo-intercontinental-yokohama-grand-0.jpg",
+      "bytes": 75391,
+      "sha256": "dd38bb10530c5177782a076e7a7ac7c40756b7225abc240451e2c9f196d5b845"
+    },
+    {
+      "path": "images/community/hotel-tokyo-intercontinental-yokohama-pier-8-0.jpg",
+      "bytes": 70031,
+      "sha256": "ebc2b1957d2d8043bef7d859d444d82e1b7272b17b55fcc6e0f80fe280d0068e"
+    },
+    {
+      "path": "images/community/hotel-tokyo-jw-marriott-hotel-tokyo-0.jpg",
+      "bytes": 36982,
+      "sha256": "6b9791c8c5d1b665602b4114ddd8a9ef9125183eff1e1066a46d6a6ef143d596"
+    },
+    {
+      "path": "images/community/hotel-tokyo-jw-marriott-hotel-tokyo-1.jpg",
+      "bytes": 37352,
+      "sha256": "b735d96220c3248db101b80039fb67ce6082a4ac5bc80e287edfdf33cfe08b07"
+    },
+    {
+      "path": "images/community/hotel-tokyo-mandarin-oriental-tokyo-0.jpg",
+      "bytes": 116268,
+      "sha256": "f366f1e4b220c1a647f1ab3599497843194721887a9922bc10356a8771dca6de"
+    },
+    {
+      "path": "images/community/hotel-tokyo-mandarin-oriental-tokyo-1.jpg",
+      "bytes": 77041,
+      "sha256": "bd4774440a7c0ed8f81b1fa39dcbe643a521a3b541bd3b3de0d8b1fb08510488"
+    },
+    {
+      "path": "images/community/hotel-tokyo-park-hyatt-tokyo-0.jpg",
+      "bytes": 112873,
+      "sha256": "d15c205c9617cff38960797dba005cc84eb0402cbc816869066ca4599935086f"
+    },
+    {
+      "path": "images/community/hotel-tokyo-park-hyatt-tokyo-1.jpg",
+      "bytes": 105652,
+      "sha256": "41b6a5d64122bd70714512533b1e6292d7e63e2ebe313bee60b07f5afe31ed99"
+    },
+    {
+      "path": "images/community/hotel-tokyo-shangri-la-tokyo-0.jpg",
+      "bytes": 81427,
+      "sha256": "13b89358ed4417f976d89cbbc137d0e7166a6e2fad09ad23b9214be10bdc197c"
+    },
+    {
+      "path": "images/community/hotel-tokyo-the-peninsula-tokyo-0.jpg",
+      "bytes": 92869,
+      "sha256": "bcb451899db35cfa45b7557718524348d1610f0e23cc00783c8940e94b7ad219"
+    },
+    {
+      "path": "images/community/hotel-tokyo-the-peninsula-tokyo-1.jpg",
+      "bytes": 94813,
+      "sha256": "f89d0dba37651c232b2b9e7fc8964e6e756e05bfaa46f51d89df4ec4bb22353c"
+    },
+    {
+      "path": "images/community/hotel-tokyo-the-prince-gallery-tokyo-kioicho-a-luxury-collection-hotel-0.jpg",
+      "bytes": 40497,
+      "sha256": "02048bb0b7088f7b6b0094948f8f6e7fa2fb3e7377beaf3923f4c4a47213aecf"
+    },
+    {
+      "path": "images/community/hotel-tokyo-the-prince-gallery-tokyo-kioicho-a-luxury-collection-hotel-1.jpg",
+      "bytes": 130506,
+      "sha256": "82e3277bf5d1ce6257336068297c37bd92a3152fb3bc26e7a5b1742bfa29d458"
+    },
+    {
+      "path": "images/community/hotel-tokyo-the-prince-sakura-tower-tokyo-autograph-collection-0.jpg",
+      "bytes": 91795,
+      "sha256": "ac28239c1b3be85590ddde91d0bebc82986d5182e77ba3085505c1d1688dee17"
+    },
+    {
+      "path": "images/community/hotel-tokyo-the-prince-sakura-tower-tokyo-autograph-collection-1.jpg",
+      "bytes": 70517,
+      "sha256": "e6f7061b53fbcdcab7625cf54a911fe1e39e5bce7e68e3255f289ef3925cc967"
+    },
+    {
+      "path": "images/community/international-commerce-centre-0.jpg",
+      "bytes": 150257,
+      "sha256": "0ad6c64a46e37b88c19c186eeae044c97161e8014ade9b587b5a4d78e2607308"
+    },
+    {
+      "path": "images/community/international-commerce-centre-1.jpg",
+      "bytes": 225778,
+      "sha256": "1666e71cb8a65e1dcd706245dd7923233dd6501da06126d685674ab4f95beea7"
+    },
+    {
+      "path": "images/community/international-commerce-centre-2.jpg",
+      "bytes": 118982,
+      "sha256": "c70c86e6a4c740f7c0e6fbff2d112f98e945d0d0c1b362ed4892af996a52f5c6"
+    },
+    {
+      "path": "images/community/jin-mao-tower-0.jpg",
+      "bytes": 286985,
+      "sha256": "ced465fa58aa578529f1e097f4a084140a1d41e4686cf65754a458910272e464"
+    },
+    {
+      "path": "images/community/jin-mao-tower-1.jpg",
+      "bytes": 67263,
+      "sha256": "4ec1ecec5ca751fb28f996fdbfcb1d64e25794b9314f535f204ef637b3735b53"
+    },
+    {
+      "path": "images/community/laforet-harajuku-0.jpg",
+      "bytes": 93873,
+      "sha256": "f8342437bfe7b244c31436c5cd4645386fae7e2469a49640f7de9e73a1d82236"
+    },
+    {
+      "path": "images/community/laforet-harajuku-1.jpg",
+      "bytes": 94343,
+      "sha256": "4780dd9c86aac05e2a153cfe67c641bc23b65cd439a6a2f8983811d7dcc809c7"
+    },
+    {
+      "path": "images/community/lakhta-center-0.jpg",
+      "bytes": 218916,
+      "sha256": "6c429b618484905ce4423d013229e617393a6c1af1496f2b001a343dec01b88e"
+    },
+    {
+      "path": "images/community/lakhta-center-1.jpg",
+      "bytes": 111861,
+      "sha256": "7c431230368a3f53155928479071c03e08248ee6b4907543b74d6d8fd52dd244"
+    },
+    {
+      "path": "images/community/lct-the-sharp-landmark-tower-0.jpg",
+      "bytes": 134988,
+      "sha256": "bd0f4607a307a82ea123fb344361a7b7a3d45b31de803690df3a5221e2e38b87"
+    },
+    {
+      "path": "images/community/lct-the-sharp-landmark-tower-1.jpg",
+      "bytes": 77002,
+      "sha256": "6a0523171260a47e2195d051c7d0920114982652659b47dfe45e9419614f1866"
+    },
+    {
+      "path": "images/community/lotte-world-tower-0.jpg",
+      "bytes": 75496,
+      "sha256": "8cefafbc03520793bb2c7b3f8a84bbdaded4fdb45f958622424be9dbe5c4625e"
+    },
+    {
+      "path": "images/community/lotte-world-tower-1.jpg",
+      "bytes": 40214,
+      "sha256": "3cf8512657b7f02b339442ebfa3352ca3d9974a3ce9ef0b6cbcb64b9dbc4a6bf"
+    },
+    {
+      "path": "images/community/lotte-world-tower-2.jpg",
+      "bytes": 136252,
+      "sha256": "4c5a7458bd0f8418f652ade32c796ae423043ec9d8f584b4b5f4b4d8cd57ab33"
+    },
+    {
+      "path": "images/community/makkah-royal-clock-tower-0.jpg",
+      "bytes": 84746,
+      "sha256": "6af724659c204b9dce192943f2af65b39a39bf7ebdec4e8d0c93ddb92b8586fb"
+    },
+    {
+      "path": "images/community/makkah-royal-clock-tower-1.jpg",
+      "bytes": 258700,
+      "sha256": "efaed268bea336a1ae8e136ee0c8d7e82366fb1831951912cee6f8a8448fc674"
+    },
+    {
+      "path": "images/community/menara-merdeka-maybank-0.jpg",
+      "bytes": 167944,
+      "sha256": "854e2ff74049f91a8ac79b0da62fed1f822527ae48c1c7e32a46896ef7d6f88b"
+    },
+    {
+      "path": "images/community/mori-jp-tower-0.jpg",
+      "bytes": 208944,
+      "sha256": "8b2a8b14a5e9d7a6dd13304ebc5f2c08604581c1bbd48302809b4077f528db81"
+    },
+    {
+      "path": "images/community/mori-jp-tower-1.jpg",
+      "bytes": 242568,
+      "sha256": "0676625939abc0a57a48d15590de35620d0fd816ea0cf91c37dc27c37701281a"
+    },
+    {
+      "path": "images/community/motoazabu-hills-0.jpg",
+      "bytes": 132860,
+      "sha256": "50dce2c5ef56dec8e194bb918d7a269140628de0af87abd7e1e66d7bc2035023"
+    },
+    {
+      "path": "images/community/motoazabu-hills-1.jpg",
+      "bytes": 182224,
+      "sha256": "e59631cfab9689afa246bacd7a6651321e6a49c9ee9f33cee8e24b1880897fee"
+    },
+    {
+      "path": "images/community/new-street-square-0.jpg",
+      "bytes": 127228,
+      "sha256": "8419ada5b61aa1b8c18dd7e7b8d4f002569d20f42d4f65d3083c52116d42dc59"
+    },
+    {
+      "path": "images/community/new-street-square-1.jpg",
+      "bytes": 149611,
+      "sha256": "cfb9fc79702dbc14e430aaabb1122c4bb4f6d1e8c3b716af4b371cda7928d2ec"
+    },
+    {
+      "path": "images/community/omotesando-hills-0.jpg",
+      "bytes": 63093,
+      "sha256": "e1e655d7520b42a32b3f5ee7460b3d27197a1b9ac4237e8f9baaad3e4aab5d84"
+    },
+    {
+      "path": "images/community/omotesando-hills-1.jpg",
+      "bytes": 75514,
+      "sha256": "8dd386be1200452cfff7b5fc89372256d2beaca2c5c100a9dd10e549e972fd5a"
+    },
+    {
+      "path": "images/community/one-new-change-0.jpg",
+      "bytes": 132075,
+      "sha256": "64e9766f6befc80639a582ab7c8574bbe42b5d775a5909822f74fef1931e2db4"
+    },
+    {
+      "path": "images/community/one-new-change-1.jpg",
+      "bytes": 60526,
+      "sha256": "caa772c94d18046c6a15a294c76bc0e74b2123a7ce42783e20b549d76afb174c"
+    },
+    {
+      "path": "images/community/one-vanderbilt-avenue-0.jpg",
+      "bytes": 170411,
+      "sha256": "1c7cb4324fb6d8de5227f46a66d023754a3f173a57c1761b904f75c0fc113902"
+    },
+    {
+      "path": "images/community/one-vanderbilt-avenue-1.jpg",
+      "bytes": 334597,
+      "sha256": "6bee011c8a733d6078305e7631aa2425e4cb1f0049a85cc0cde476537868c76d"
+    },
+    {
+      "path": "images/community/one-world-trade-center-0.jpg",
+      "bytes": 175748,
+      "sha256": "e34bd2bb94a76b048863e79f624fe69eae6d6f45c52291b8dd76b7587cf83c38"
+    },
+    {
+      "path": "images/community/one-world-trade-center-1.jpg",
+      "bytes": 275838,
+      "sha256": "7d9588a002542e6afba0eab3a23cc90a4a65163409279738c6c95830eec47cc8"
+    },
+    {
+      "path": "images/community/one-world-trade-center-2.jpg",
+      "bytes": 266721,
+      "sha256": "223fe3f5b4351783b62783a3e41fcbee67ffc44c4f8fc05de3c07db49c274934"
+    },
+    {
+      "path": "images/community/pacific-place-0.jpg",
+      "bytes": 116226,
+      "sha256": "6fe9e2eb6a9c947d8cc616aec6beef1a9524a818a34993ffff003d4ec1f0e6f0"
+    },
+    {
+      "path": "images/community/pacific-place-1.jpg",
+      "bytes": 119831,
+      "sha256": "3a8b1663d2aef27ccbf545c17021a94da175d9727aecd2274e8b0bad0c706fd2"
+    },
+    {
+      "path": "images/community/petronas-twin-tower-1-0.jpg",
+      "bytes": 376128,
+      "sha256": "fe30306bc60208c7ddb476d9bfc8cf47765870e3384fd56669e7fb797d408bbe"
+    },
+    {
+      "path": "images/community/petronas-twin-tower-1-1.jpg",
+      "bytes": 393050,
+      "sha256": "ac8a7c9ea82ea0734493e5361f245f66dfe5bf58670e2be021a6507fc65ef157"
+    },
+    {
+      "path": "images/community/petronas-twin-tower-1-2.jpg",
+      "bytes": 124679,
+      "sha256": "3b6a0a70e3ef4f660cbbca9d7c78ed637de140a7ec1e089b36fdec5d60f45e57"
+    },
+    {
+      "path": "images/community/petronas-twin-tower-2-0.jpg",
+      "bytes": 277536,
+      "sha256": "d87f83be2316b00825a7c7e2bab3dcb7356f28af565c682ed50f7fb2d58ed7d5"
+    },
+    {
+      "path": "images/community/petronas-twin-tower-2-1.jpg",
+      "bytes": 393050,
+      "sha256": "ac8a7c9ea82ea0734493e5361f245f66dfe5bf58670e2be021a6507fc65ef157"
+    },
+    {
+      "path": "images/community/pif-tower-0.jpg",
+      "bytes": 406120,
+      "sha256": "bc6efd103244d419269b887052459cf0c6d21f27aea77ce8252710b177f8545c"
+    },
+    {
+      "path": "images/community/pif-tower-1.jpg",
+      "bytes": 255497,
+      "sha256": "83f835e74aa951e4e68a1fae2ebdda984f6d3a64a8b1d9b20910eca3208c6a6e"
+    },
+    {
+      "path": "images/community/ping-an-finance-center-0.jpg",
+      "bytes": 182748,
+      "sha256": "57776d4c61f9da1e718644db406fac30f06118201b5f9c403fcdef470887b5ca"
+    },
+    {
+      "path": "images/community/ping-an-finance-center-1.jpg",
+      "bytes": 198418,
+      "sha256": "1cfc08ff23afd2f47c926a8d9145dd055855ef28b0208b060278dea58bfd029f"
+    },
+    {
+      "path": "images/community/roppongi-hills-0.jpg",
+      "bytes": 98104,
+      "sha256": "0dbf975069fbde7abbdba7a4816e0e9b4d992877bfad9f6698217ff8ecbb7987"
+    },
+    {
+      "path": "images/community/roppongi-hills-1.jpg",
+      "bytes": 118487,
+      "sha256": "396481ef9cb6b36ffd0d98b72062877a9dfd9da4844f84d42baa82f15141aa72"
+    },
+    {
+      "path": "images/community/shanghai-tower-0.jpg",
+      "bytes": 173368,
+      "sha256": "0425b1536eba110a4873f038161d0025630d18df6b6a4c16d88c235bf55b6f3e"
+    },
+    {
+      "path": "images/community/shanghai-tower-1.jpg",
+      "bytes": 139195,
+      "sha256": "65f642eeec9601e4816e6b89b0ee88f1ecbef9afb2bd5e6b0f51e1b210b5cba0"
+    },
+    {
+      "path": "images/community/shanghai-tower-2.jpg",
+      "bytes": 234183,
+      "sha256": "f5f1c4a7f8602d9c67ae8c8f6206608585604c44dd94053ea109b38e779799c3"
+    },
+    {
+      "path": "images/community/shanghai-world-financial-center-0.jpg",
+      "bytes": 148665,
+      "sha256": "5bb02a2214b502b4e31e72f91ed12f9e67e08f32ea8436e18ad3a6f6df9ced3d"
+    },
+    {
+      "path": "images/community/shanghai-world-financial-center-1.jpg",
+      "bytes": 225177,
+      "sha256": "fed2de980c2f0564f93630b8d02aec40de009e41c6dedcad141dfe43ea20d089"
+    },
+    {
+      "path": "images/community/shanghai-world-financial-center-2.jpg",
+      "bytes": 462336,
+      "sha256": "49476a3fab174af793c108d0f849bca5b5037a789948557528987b62f1ab54b6"
+    },
+    {
+      "path": "images/community/taikoo-hui-0.jpg",
+      "bytes": 108485,
+      "sha256": "f52bc53111508cfaf25f68e68c2d9fc7834ee26a800d3ac8f27c8ac8c8da1651"
+    },
+    {
+      "path": "images/community/taikoo-hui-1.jpg",
+      "bytes": 138047,
+      "sha256": "ecd654f906e779065a7c94ded32c02149bdce9bc0079d6da3c94c545378ef29d"
+    },
+    {
+      "path": "images/community/taikoo-li-chengdu-0.jpg",
+      "bytes": 52508,
+      "sha256": "70348519635fdbf897d9dbd2fb6a4d2b077cf12637f70c2af81c16a82c94b0b3"
+    },
+    {
+      "path": "images/community/taikoo-li-chengdu-1.jpg",
+      "bytes": 114354,
+      "sha256": "9d50418ebc385bc9f71507f5a17b5b6edaacbd7686ee9366b69e1510fd581468"
+    },
+    {
+      "path": "images/community/taikoo-li-qiantan-0.jpg",
+      "bytes": 61093,
+      "sha256": "510dad5826ab5896c6f182b734414f3ed9ab31bba644ec7347bb45b4261294df"
+    },
+    {
+      "path": "images/community/taikoo-li-qiantan-1.jpg",
+      "bytes": 72084,
+      "sha256": "401a8fed4cc77a46d0fe99b33ec50401eb5159535db574c2a486d9f71f40d72b"
+    },
+    {
+      "path": "images/community/taikoo-li-sanlitun-0.jpg",
+      "bytes": 71523,
+      "sha256": "6a7520d84ff230de7d83a7377edf5de3f5872672ef7acdd7d74d00c2b772e87a"
+    },
+    {
+      "path": "images/community/taikoo-li-sanlitun-1.jpg",
+      "bytes": 71138,
+      "sha256": "a0688c55a31f73afaaa44c85c1a257429e69b8a78ba385d9d7179d8bde5f5f7e"
+    },
+    {
+      "path": "images/community/taipei-101-0.jpg",
+      "bytes": 132289,
+      "sha256": "181c6360e3f7fccb233d615fd0ba96a2de532cdfe816d916cb887a590862754c"
+    },
+    {
+      "path": "images/community/taipei-101-1.jpg",
+      "bytes": 269103,
+      "sha256": "01db93e46c1103b39a40c302e494c87be2e8ce9fd4a0a2e9e3696a2e395fe491"
+    },
+    {
+      "path": "images/community/the-exchange-106-0.jpg",
+      "bytes": 190354,
+      "sha256": "b8c65c0e29453a5748c636d93314698c8e119d037a7950ba80286e632d3784a4"
+    },
+    {
+      "path": "images/community/the-exchange-106-1.jpg",
+      "bytes": 129278,
+      "sha256": "e0a3ba282bdebec241b2858b80c9fb5b87a6461b387457f2739f7696471036dc"
+    },
+    {
+      "path": "images/community/the-shard-0.jpg",
+      "bytes": 105191,
+      "sha256": "30af11e19c972273d70ecd1b16cc52f998d31957a4f721831b8fcbc47d56126f"
+    },
+    {
+      "path": "images/community/the-shard-1.jpg",
+      "bytes": 171686,
+      "sha256": "22262d6f60e186c06d474222efe61fef4bcfd34ca900e9935768c8afec05caf3"
+    },
+    {
+      "path": "images/community/the-st-regis-chicago-0.jpg",
+      "bytes": 160257,
+      "sha256": "5c34d6df0552845204a365eef3e50896b3f6b3c348826a255ada0392122c3dc8"
+    },
+    {
+      "path": "images/community/the-st-regis-chicago-1.jpg",
+      "bytes": 187971,
+      "sha256": "2340f5770ae1d12653675f0790c450eeef1268385191648b54aa8c14f331fce8"
+    },
+    {
+      "path": "images/community/tianjin-ctf-finance-centre-0.jpg",
+      "bytes": 60118,
+      "sha256": "6a4cf7bce83b066b809c3f4a704737f862c44fbefd3d2acdf05561c464da8152"
+    },
+    {
+      "path": "images/community/tianjin-ctf-finance-centre-1.jpg",
+      "bytes": 204210,
+      "sha256": "2c9566496373f7fb3a3ff174955384b03dfdaf806ad3e896a352d0330681022e"
+    },
+    {
+      "path": "images/community/toranomon-hills-0.jpg",
+      "bytes": 93371,
+      "sha256": "722efea27605c5f71f3d2fbf8a0611a40fcf2432618abbcc9b53a2332a87be4e"
+    },
+    {
+      "path": "images/community/toranomon-hills-1.jpg",
+      "bytes": 46409,
+      "sha256": "adae9cdbf2eaa0a5aeae1c12dfff9dbebd76fcaf2913927e307dfb8c06d717d1"
+    },
+    {
+      "path": "images/community/two-international-finance-centre-0.jpg",
+      "bytes": 211698,
+      "sha256": "5610ecb079fbc4a00c91f627c68794132f6ee876a3c71b7d451f57aa938fd3de"
+    },
+    {
+      "path": "images/community/two-international-finance-centre-1.jpg",
+      "bytes": 200767,
+      "sha256": "babca4e73c81474eef66ba2d9e1e3475537824032a6cbbbdafd76148929dbbd3"
+    },
+    {
+      "path": "images/community/varso-tower-0.jpg",
+      "bytes": 248265,
+      "sha256": "ad28303ab22dbbb9ce687ae238ccebf7933433cc456697f0f7f061b258382b22"
+    },
+    {
+      "path": "images/community/varso-tower-1.jpg",
+      "bytes": 212162,
+      "sha256": "15d0bfd3741525c78c19361dd5fc764cc7b2586e0cb34603b41177f47ba3f72e"
+    },
+    {
+      "path": "images/community/vincom-landmark-81-0.jpg",
+      "bytes": 255949,
+      "sha256": "81a5d0068bc13f1df9bac8f5e2cdaaf3706e5db7fa74d7d1d3db716b456568b6"
+    },
+    {
+      "path": "images/community/vincom-landmark-81-1.jpg",
+      "bytes": 242682,
+      "sha256": "2b88e5ee71a3d2f17d029a6e1bdda6b6387843afc7c8d5cb1345a12d5951892d"
+    },
+    {
+      "path": "images/community/vincom-landmark-81-2.jpg",
+      "bytes": 186298,
+      "sha256": "c459c0f2a14fcc1c8f27b2c798238d87ab3c5624ee0352b79b1ad015f9a5883c"
+    },
+    {
+      "path": "images/community/westgate-oxford-0.jpg",
+      "bytes": 76644,
+      "sha256": "d5c4a1f9de019527ef98fd342d75bb1a8513bc640d148bec3db3df8ba002a40f"
+    },
+    {
+      "path": "images/community/westgate-oxford-1.jpg",
+      "bytes": 85364,
+      "sha256": "ff7b2fbb86fd23ddebf14b3c837f5e967f171493e2388c880452f984c4ee35da"
+    },
+    {
+      "path": "images/community/willis-tower-0.jpg",
+      "bytes": 46505,
+      "sha256": "8c94281904101bfd709ffff80ed541bc2a7f8402d5bedd5d0d47e5e71780139c"
+    },
+    {
+      "path": "images/community/willis-tower-1.jpg",
+      "bytes": 68728,
+      "sha256": "c709f026adbdb2b3bb6407ac543c5d46e86486452062073a42f5f701ea8d17e1"
+    },
+    {
+      "path": "images/community/zifeng-tower-0.jpg",
+      "bytes": 138419,
+      "sha256": "75959805b6260e501ed09833d62a9b04a633d3d190310dd5f1bc3d6d14eab95e"
+    },
+    {
+      "path": "images/community/zifeng-tower-1.jpg",
+      "bytes": 275800,
+      "sha256": "4a993fbca8a9033ee4833e8a6e53a620afc760dbb267f14c1dd351f0f6d35717"
+    },
+    {
+      "path": "images/credits.csv",
+      "bytes": 127801,
+      "sha256": "ca15b5c9b846a067edfadadfcaea1d58bfcc18bcb4aa30397c6e7db778827916"
+    },
+    {
+      "path": "images/credits.json",
+      "bytes": 210585,
+      "sha256": "29f5cf8e147a240bda8eec728f6a34d6be3c5b5eca51e2c34b44638604050ab6"
+    },
+    {
+      "path": "index/brands.csv",
+      "bytes": 10510,
+      "sha256": "e8a1199ccacf0717fae1cb760af1777008715353ce9583ce423b824e9825a3de"
+    },
+    {
+      "path": "index/brands.json",
+      "bytes": 22743,
+      "sha256": "1fbf9d30d90e51aa3aae91a35cc1ddb9deaa3abcee9cd4ae89263529b4a3d17a"
+    },
+    {
+      "path": "index/category-scores.csv",
+      "bytes": 26228,
+      "sha256": "63715ca53f470b7245841ef979b203fb174d5f390a630298bcfdbe80d7a2334d"
+    },
+    {
+      "path": "index/category-scores.json",
+      "bytes": 53069,
+      "sha256": "ff7d33527e70778281c8ed0bfb0a5ff323164864c383457759ebc4dbd6e7a1c4"
+    },
+    {
+      "path": "index/component-scores.csv",
+      "bytes": 173668,
+      "sha256": "8f531ec6aec1a0494e81f6d158c21d1652d9be9573dd51c147b721fed2bf0a94"
+    },
+    {
+      "path": "index/component-scores.json",
+      "bytes": 346919,
+      "sha256": "64803fadab5cf1ae76ef6898d08b247e3ffde4364b8daa407912246b017d1890"
+    },
+    {
+      "path": "index/data-sources.md",
+      "bytes": 39370,
+      "sha256": "fe6fbb5eedf2cfcf2c80743439c1f183c10a6c814c376379c9c71f2f6381f2d3"
+    },
+    {
+      "path": "index/hotels.csv",
+      "bytes": 95509,
+      "sha256": "a20f5e5b35d646545cd593fea10eec24168cd192f675af0d5935fd94ac67db34"
+    },
+    {
+      "path": "index/hotels.json",
+      "bytes": 200962,
+      "sha256": "9e0c3f996feb9111e692dc54aff2738195e41ce32535baf807bb3a2a16e07af7"
+    },
+    {
+      "path": "index/input-register.csv",
+      "bytes": 3864118,
+      "sha256": "829cffb44d6ccc5af4172d7e87eab877648d5281fa2070029e2df4111d487923"
+    },
+    {
+      "path": "index/methodology.json",
+      "bytes": 10645,
+      "sha256": "04754c47278a3e84553c62f9864da413a83d41b474d4c476894d141a394b3e59"
+    },
+    {
+      "path": "index/methodology.md",
+      "bytes": 16303,
+      "sha256": "520d99eeb0b4f54aa652d8d30dc068e501cc743cd574f16d1535a15a41bca978"
+    },
+    {
+      "path": "index/metros.csv",
+      "bytes": 13281,
+      "sha256": "df7987a91e50fa32074a7533c55454f89a6f5970eaff924c3aea730a49068201"
+    },
+    {
+      "path": "index/metros.json",
+      "bytes": 27280,
+      "sha256": "ddb89477454165ed09f84533e389b7ba19c9197d6fa9bdd975a946eaa73da024"
+    },
+    {
+      "path": "index/observations.csv",
+      "bytes": 2953785,
+      "sha256": "02df8dc02645e2882e3592e5dd085ff572f796e16c274d477e6833deab78c86f"
+    },
+    {
+      "path": "index/observations.json",
+      "bytes": 4379372,
+      "sha256": "6f25aeb193a6264a30cc1236fa5807e8d23c06851e54652286a8e2c8657753f9"
+    },
+    {
+      "path": "index/profiles/bangkok.json",
+      "bytes": 356613,
+      "sha256": "17286ea20977e67def12f4d905aaff248253e8b5098a37566618194beb7871b0"
+    },
+    {
+      "path": "index/profiles/bangkok.md",
+      "bytes": 82360,
+      "sha256": "aacee12ddf89dd874d9e9dcfb839cfae3d44799c39700cca7fc1c15ac92516bf"
+    },
+    {
+      "path": "index/profiles/beijing.json",
+      "bytes": 427509,
+      "sha256": "3c40cb1311505c2094860697b0c9554e8829f3df6d2513de16b94fe009bd1532"
+    },
+    {
+      "path": "index/profiles/beijing.md",
+      "bytes": 99185,
+      "sha256": "92b07c1ea570fac40721abf493f0306b535a1be699be4a1a125bfb7ecc0029b2"
+    },
+    {
+      "path": "index/profiles/cairo.json",
+      "bytes": 373185,
+      "sha256": "3a3dfcddfd75968426f8df0d16c1b37b2171fa50a9523527d2b5ca51f152a6dc"
+    },
+    {
+      "path": "index/profiles/cairo.md",
+      "bytes": 90408,
+      "sha256": "0e0792e093b838090c96fa00e13be3dc54a631660313e5d32ab7f0837b9e8a9a"
+    },
+    {
+      "path": "index/profiles/delhi.json",
+      "bytes": 379078,
+      "sha256": "2e8a115013279f73ab9c752b871898891c04a1b681f6a938f670c744262010d4"
+    },
+    {
+      "path": "index/profiles/delhi.md",
+      "bytes": 92305,
+      "sha256": "45e701a2a4e1b519269dd0f79787271bad59b7be86b1b0cbbdb9e381f9163ccf"
+    },
+    {
+      "path": "index/profiles/dhaka.json",
+      "bytes": 333588,
+      "sha256": "f0d6dfaa0f39b887428d1d67eb8e3cda2b0c89510968b5b112b35f2ffe86aaed"
+    },
+    {
+      "path": "index/profiles/dhaka.md",
+      "bytes": 78878,
+      "sha256": "80a1ff44fa9a0d2e5aa67fa1a9600c1dd5561746558ec3b21f46fe3bbb3d1531"
+    },
+    {
+      "path": "index/profiles/guangzhou.json",
+      "bytes": 334645,
+      "sha256": "5bc377225d00f5353e0a53b54505f317f490874f44c73a37084444765ebaa801"
+    },
+    {
+      "path": "index/profiles/guangzhou.md",
+      "bytes": 80002,
+      "sha256": "74617193d61a8bf6d8e0ab2d0f5a0d6c46b6b44282e29ce13bec6d7b41be25a9"
+    },
+    {
+      "path": "index/profiles/jakarta.json",
+      "bytes": 368415,
+      "sha256": "8360cc701f734dbc7aaa62b4848ff60023d9399a985e6895920147580a226189"
+    },
+    {
+      "path": "index/profiles/jakarta.md",
+      "bytes": 88329,
+      "sha256": "f89ea8d06718a1dfcc1a2f8f59edb8aa58f118afbe1a69ba30abf10d8380a7b4"
+    },
+    {
+      "path": "index/profiles/karachi.json",
+      "bytes": 286699,
+      "sha256": "e242d5d27d6300e91189f1f763cc71ef58e924b55f8263b6463935104f59f5b2"
+    },
+    {
+      "path": "index/profiles/karachi.md",
+      "bytes": 69446,
+      "sha256": "975a0bb2ca11ec75e0c7e049e7436c457837157c722ca0387fed3e746be92382"
+    },
+    {
+      "path": "index/profiles/kolkata.json",
+      "bytes": 356412,
+      "sha256": "f3c728e4106247adbc4f2be405b7e4fb946e96d127f80b11daab1b9ea64f4748"
+    },
+    {
+      "path": "index/profiles/kolkata.md",
+      "bytes": 86851,
+      "sha256": "d41eb7bf16f433f0c2d8509117f9c72877e6c8c065dfa1b489a48d275e3c6380"
+    },
+    {
+      "path": "index/profiles/lahore.json",
+      "bytes": 285224,
+      "sha256": "780d45e0240e4b54d81f70ef1d690708e2fc3814db21ee20ccc99eae07d9122b"
+    },
+    {
+      "path": "index/profiles/lahore.md",
+      "bytes": 68955,
+      "sha256": "9564e0041dc062422a5a91c9e7d904a52b0a25a6ce6c282626c0bb4ae680aaf1"
+    },
+    {
+      "path": "index/profiles/los-angeles.json",
+      "bytes": 404030,
+      "sha256": "c968129b8448455f86e65e83f5442ee8a1c6b0673663283f8c16ee2e697d6b82"
+    },
+    {
+      "path": "index/profiles/los-angeles.md",
+      "bytes": 92351,
+      "sha256": "4a14b15577eebf83bbc0d552a8f0fa4b9e0ebc8930788f717de07b91a9ceda92"
+    },
+    {
+      "path": "index/profiles/manila.json",
+      "bytes": 357377,
+      "sha256": "4a86b3836743d374f39604f948706d6dc651af030d74d57d83cdda64ff9d752b"
+    },
+    {
+      "path": "index/profiles/manila.md",
+      "bytes": 88272,
+      "sha256": "66a69b06cc875444d217385eb06923e4db14d5454d470d6bbd1fdebf2a2e60bb"
+    },
+    {
+      "path": "index/profiles/mexico-city.json",
+      "bytes": 340827,
+      "sha256": "9b0ddcdc484555d1b30a7fcedfa025aa01c644f876fa947e90594f5438c99484"
+    },
+    {
+      "path": "index/profiles/mexico-city.md",
+      "bytes": 82441,
+      "sha256": "0aa552bb2e5d48c7e33f4d8104d5279472a24502935f6f9cac1b6cea83b2f41f"
+    },
+    {
+      "path": "index/profiles/moscow.json",
+      "bytes": 302699,
+      "sha256": "2411da0bc6708701ae22bb88336cd79eb52018e2b146932e1d8fd6bed3c2b4bc"
+    },
+    {
+      "path": "index/profiles/moscow.md",
+      "bytes": 70103,
+      "sha256": "5e2621758baaa2e17b8660f879886ebbc9c58c47e03fb5d9d198f70803184806"
+    },
+    {
+      "path": "index/profiles/mumbai.json",
+      "bytes": 384333,
+      "sha256": "449cee94b7fc70a2467ea18228aab3fb2905d145291dbfafa60f23e83dcaf213"
+    },
+    {
+      "path": "index/profiles/mumbai.md",
+      "bytes": 91990,
+      "sha256": "ae23bf9f9bfd67f9f03e685476936cb7ba3eb18263dad15fd496f99fe1810da2"
+    },
+    {
+      "path": "index/profiles/new-york.json",
+      "bytes": 422141,
+      "sha256": "cfab3e1b429b32c5ee23894e931deafeef28ccd376b7640692109a494338555d"
+    },
+    {
+      "path": "index/profiles/new-york.md",
+      "bytes": 95487,
+      "sha256": "a9f6ec5d6992999d94e057b6b72979e1f471f4fb3d601da1fe147a79268088ae"
+    },
+    {
+      "path": "index/profiles/sao-paulo.json",
+      "bytes": 302947,
+      "sha256": "c2fafae280a00c0c19e53510275ceddbf5ef204ef77cfd969e426192755c4d6d"
+    },
+    {
+      "path": "index/profiles/sao-paulo.md",
+      "bytes": 71960,
+      "sha256": "2e65526c20db2ef7aac7f03b12a0e4779f30591bf9edbddf04b8f009261185dd"
+    },
+    {
+      "path": "index/profiles/seoul.json",
+      "bytes": 449762,
+      "sha256": "fc051e600461a3b8860117a7be6f514e9e6d317ad5515eb85a51f5e1d06a0aa1"
+    },
+    {
+      "path": "index/profiles/seoul.md",
+      "bytes": 107545,
+      "sha256": "340afcf8d7093391831248ece660abb511dfa5a95e3456416407b088bd20b0ff"
+    },
+    {
+      "path": "index/profiles/shanghai.json",
+      "bytes": 451127,
+      "sha256": "c6fe6404cc3dfca768b0a02d480a7814388477ef4f7bc8a47f072204ea04fe58"
+    },
+    {
+      "path": "index/profiles/shanghai.md",
+      "bytes": 104674,
+      "sha256": "0df211583702618f9af56c1a2c9156964db2167837ccb0ddd24bc6d69587bb4a"
+    },
+    {
+      "path": "index/profiles/tokyo.json",
+      "bytes": 435160,
+      "sha256": "cc5d398b5c5d5cd6ba6d6bbb2cdb0153daecbe2f84b8cf29bea79ae2df467277"
+    },
+    {
+      "path": "index/profiles/tokyo.md",
+      "bytes": 98580,
+      "sha256": "418d49d30b9c4f57ca0622e87354bcfab52de0c34efa8cadc91fa9d6c357d56c"
+    },
+    {
+      "path": "index/profiles/warsaw.json",
+      "bytes": 309498,
+      "sha256": "547aa7a315f48a7dd680cda38538436d5e456f9f000d468fd00e82572f96d80b"
+    },
+    {
+      "path": "index/profiles/warsaw.md",
+      "bytes": 75056,
+      "sha256": "27ae6a6b9b5372b7bc39f6c0d2e7b4445b1c8fafb580fa8f10d2ee593662b107"
+    },
+    {
+      "path": "index/rankings.csv",
+      "bytes": 3472,
+      "sha256": "21112a0c6bcc073c8e3acebd0340740629c98790bb72e9b8e37bfb95565c142b"
+    },
+    {
+      "path": "index/rankings.json",
+      "bytes": 24706,
+      "sha256": "0d54731efc9cc64ea1e985d9831742cf6483c4835c60f6bb8df828c859519e19"
+    },
+    {
+      "path": "index/score-snapshot.json",
+      "bytes": 47150,
+      "sha256": "5054d3352bb7f37a20c6a7df6301daeec7490ef23b6fcc8b29f5e42ecebd69de"
+    },
+    {
+      "path": "index/skyline.csv",
+      "bytes": 11037,
+      "sha256": "0c1ddfcc74285c524012d07ff983d93a34c368329bb345c92be47d1ba394f9d3"
+    },
+    {
+      "path": "index/skyline.json",
+      "bytes": 28053,
+      "sha256": "010ce5e6787d0ea9730c545d0dcb97d3c049a13952b8e6ef24685cf78a33849d"
+    },
+    {
+      "path": "index/source-evidence.json",
+      "bytes": 3100764,
+      "sha256": "3aa79104bb5314d3b7aeb511ec8d56fa45c702dd9a94f408391bc25b488d088a"
+    },
+    {
+      "path": "index/stats.json",
+      "bytes": 945,
+      "sha256": "43f377ebd306cf7005b6c07ead2a5e2a1081b79a3ac3963fc53b7f7957cad6a6"
+    }
+  ]
+}

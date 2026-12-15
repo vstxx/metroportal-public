@@ -1,0 +1,239 @@
+id,city,country,metro,entries,skyscrapers,investments,hotels,tallest,tallestHeight,votes
+argentina-buenos-aires,Buenos Aires,Argentina,,11,11,0,0,Alvear Tower,235,0
+australia-brisbane,Brisbane,Australia,,22,22,0,0,Brisbane Skytower,274.3,0
+australia-gold-coast,Gold Coast,Australia,,4,4,0,0,Q1,322.5,0
+australia-melbourne,Melbourne,Australia,,75,75,0,0,Australia 108,316.7,1
+australia-perth,Perth,Australia,,4,4,0,0,Central Park,252.9,0
+australia-sydney,Sydney,Australia,,53,53,0,0,Crown Sydney,271,0
+austria-vienna,Vienna,Austria,,5,5,0,0,DC Tower I,250,0
+azerbaijan-baku,Baku,Azerbaijan,,10,10,0,0,Baku Tower,276.3,0
+bangladesh-dhaka,Dhaka,Bangladesh,dhaka,2,0,0,2,,,0
+brazil-balneario-camboriu,Balneário Camboriú,Brazil,,31,31,0,0,Yachthouse Residence Club Tower 2,294.1,0
+brazil-barueri,Barueri,Brazil,,2,2,0,0,Brascan Century Plaza,154,0
+brazil-cuiaba,Cuiabá,Brazil,,1,1,0,0,Edifício American Diamond,155,0
+brazil-curitiba,Curitiba,Brazil,,1,1,0,0,Universe Life Square,152,0
+brazil-goiania,Goiânia,Brazil,,2,2,0,0,Complexo Orion,191,0
+brazil-itapema,Itapema,Brazil,,1,1,0,0,Noah Residence,150,0
+brazil-joao-pessoa,João Pessoa,Brazil,,2,2,0,0,Tour Geneve,183,0
+brazil-lajeado,Lajeado,Brazil,,1,1,0,0,Residencial São Cristóvão,151,0
+brazil-nova-lima,Nova Lima,Brazil,,1,1,0,0,Concórdia Corporate,172,0
+brazil-praia-grande,Praia Grande,Brazil,,2,2,0,0,Jardim do Mar 1,150,0
+brazil-rio-de-janeiro,Rio de Janeiro,Brazil,,2,2,0,0,Rio Sul Center,163.1,0
+brazil-sao-paulo,São Paulo,Brazil,sao-paulo,23,17,0,6,Platina 220,172,0
+canada-burnaby,Burnaby,Canada,,16,16,0,0,Solo District - Altus,187.8,0
+canada-calgary,Calgary,Canada,,20,20,0,0,Brookfield Place East,247,0
+canada-edmonton,Edmonton,Canada,,2,2,0,0,Stantec Tower,248.9,0
+canada-mississauga,Mississauga,Canada,,6,6,0,0,M2 Condominiums,200,0
+canada-montreal,Montreal,Canada,,18,18,0,0,1250 René-Lévesque,226.5,0
+canada-toronto,Toronto,Canada,,107,107,0,0,First Canadian Place,298.3,0
+canada-vancouver,Vancouver,Canada,,7,7,0,0,Living Shangri-La,200.9,0
+canada-vaughan,Vaughan,Canada,,7,7,0,0,Festival Tower A,187.6,0
+chile-santiago,Santiago,Chile,,2,2,0,0,Gran Torre Santiago,300,0
+china-beijing,Beijing,China,beijing,93,66,1,26,CITIC Tower,528,0
+china-changsha,Changsha,China,,44,44,0,0,Changsha IFS Tower T1,452.1,0
+china-changzhou,Changzhou,China,,1,1,0,0,Modern Media Center,333,0
+china-chengdu,Chengdu,China,,45,44,1,0,Tiantou International Business Center 1,284,0
+china-chongqing,Chongqing,China,,60,60,0,0,Raffles City Chongqing T3N,354.5,0
+china-dalian,Dalian,China,,58,58,0,0,Eton Place Dalian Tower 1,383.2,0
+china-dongguan,Dongguan,China,,1,1,0,0,Dongguan International Trade Center 1,422.6,0
+china-fuzhou,Fuzhou,China,,1,1,0,0,Shenglong Global Center,280,0
+china-guangzhou,Guangzhou,China,guangzhou,171,154,1,16,Guangzhou CTF Finance Centre,530,7
+china-guiyang,Guiyang,China,,26,26,0,0,Guiyang International Financial Center T1,401,0
+china-hangzhou,Hangzhou,China,,31,31,0,0,Greenland Hangzhou Century Center South Tower,303.7,0
+china-hong-kong,Hong Kong,China,,179,177,2,0,International Commerce Centre,484,4
+china-jinan,Jinan,China,,3,3,0,0,Ping An Finance Center Tower 1,360,0
+china-kunming,Kunming,China,,31,31,0,0,Spring City 66,349,0
+china-lanzhou,Lanzhou,China,,10,10,0,0,Honglou Times Square,313,0
+china-liuzhou,Liuzhou,China,,1,1,0,0,Diwang International Fortune Center,303,0
+china-macau,Macau,China,,71,71,0,0,Grand Lisboa,261,0
+china-nanchang,Nanchang,China,,2,2,0,0,Jiangxi Greenland Central Plaza 1,303,0
+china-nanjing,Nanjing,China,,38,38,0,0,Zifeng Tower,450,1
+china-nanning,Nanning,China,,36,36,0,0,Guangxi China Resources Tower,402.7,0
+china-ningbo,Ningbo,China,,1,1,0,0,Ningbo Central Plaza Tower 1,409,0
+china-qingdao,Qingdao,China,,35,35,0,0,Qingdao Hai Tian Center,368.9,0
+china-shanghai,Shanghai,China,shanghai,117,70,2,45,Shanghai Tower,632,22
+china-shenyang,Shenyang,China,,30,30,0,0,Forum 66 Tower 1,350.6,0
+china-shenzhen,Shenzhen,China,,137,137,0,0,Ping An Finance Center,599,4
+china-shijiazhuang,Shijiazhuang,China,,15,15,0,0,Kaiyuan Finance Center,246,0
+china-suzhou,Suzhou,China,,22,22,0,0,Suzhou IFS,450,0
+china-tianjin,Tianjin,China,,34,34,0,0,Tianjin CTF Finance Centre,530,0
+china-wenzhou,Wenzhou,China,,3,3,0,0,Junkang Center,339,0
+china-wuhan,Wuhan,China,,70,70,0,0,Wuhan Greenland Center,475.6,0
+china-wuxi,Wuxi,China,,4,4,0,0,Wuxi IFS,339,0
+china-xi-an,Xi'an,China,,1,1,0,0,Xi'an Glory International Financial Center,350,0
+china-xiamen,Xiamen,China,,16,16,0,0,Xiamen Shimao Straits Tower B,295.3,0
+china-yantai,Yantai,China,,1,1,0,0,Yantai Shimao No.1 The Harbour,323,0
+china-zhenjiang,Zhenjiang,China,,1,1,0,0,"Suning Plaza, Zhenjiang",338,0
+china-zhongshan,Zhongshan,China,,1,1,0,0,Zhongshan International Trade Center,305,0
+china-zhuhai,Zhuhai,China,,3,3,0,0,Hengqin International Finance Center,337.7,0
+colombia-barranquilla,Barranquilla,Colombia,,3,3,0,0,The Icon,175,0
+colombia-bogota,Bogotá,Colombia,,13,13,0,0,BD Bacatá (South Tower),216,0
+colombia-bucaramanga,Bucaramanga,Colombia,,2,2,0,0,Edificio Majestic,163,0
+colombia-cali,Cali,Colombia,,1,1,0,0,Cali Tower,183.5,0
+colombia-cartagena,Cartagena,Colombia,,5,5,0,0,Hotel Estelar Bocagrande,202,0
+colombia-medellin,Medellín,Colombia,,2,2,0,0,Coltejer Building,175,0
+egypt-cairo,Cairo,Egypt,cairo,13,0,0,13,,,0
+egypt-new-administrative-capital,New Administrative Capital,Egypt,,11,11,0,0,New Administrative Capital Building D01,196,0
+egypt-new-alamein,New Alamein,Egypt,,2,2,0,0,Gate Towers East,170,0
+france-paris,Paris,France,,23,23,0,0,Tour First,231,0
+germany-berlin,Berlin,Germany,,1,1,0,0,Estrel Tower,176,0
+germany-bonn,Bonn,Germany,,1,1,0,0,Post Tower,162.5,0
+germany-frankfurt,Frankfurt,Germany,,14,14,0,0,Westendstrasse 1,208,0
+india-bangalore,Bangalore,India,,2,2,0,0,CNTC Presidential Tower,161,0
+india-chennai,Chennai,India,,2,2,0,0,Highliving District Tower-H—SPR City,172,0
+india-delhi,Delhi,India,delhi,14,0,0,14,,,1
+india-gurgaon,Gurgaon,India,,13,13,0,0,Trump Towers Delhi NCR (T-1),201.5,0
+india-hyderabad,Hyderabad,India,,4,4,0,0,Sumadhura Olympus Tower A,153.3,0
+india-kolkata,Kolkata,India,kolkata,22,15,0,7,The 42,260,0
+india-mumbai,Mumbai,India,mumbai,233,216,0,17,Lokhandwala Minerva,301,0
+india-pune,Pune,India,,1,1,0,0,Amanora Gateway Towers,165,0
+india-thane,Thane,India,,27,27,0,0,Rustomjee Urbania Azziano A,156,0
+indonesia-jakarta,Jakarta,Indonesia,jakarta,150,132,0,18,Autograph Tower,383,2
+indonesia-surabaya,Surabaya,Indonesia,,17,17,0,0,The Peak (Tunjungan Plaza 5),201,0
+iran-tehran,Tehran,Iran,,2,2,0,0,Tehran International Tower,162,0
+israel-ashdod,Ashdod,Israel,,1,1,0,0,Dimri Tower,154,0
+israel-bat-yam,Bat Yam,Israel,,4,4,0,0,Eden Tower,168.5,0
+israel-bnei-brak,Bnei Brak,Israel,,7,7,0,0,Nimrodi Tower,211.3,0
+israel-givatayim,Givatayim,Israel,,2,2,0,0,Hi Tower,226.7,0
+israel-petah-tikva,Petah Tikva,Israel,,1,1,0,0,Global Towers 1,152,0
+israel-ramat-gan,Ramat Gan,Israel,,6,6,0,0,Moshe Aviv Tower,235,0
+israel-ramat-hasharon,Ramat HaSharon,Israel,,1,1,0,0,Big Fashion Glilot 1,190,0
+israel-tel-aviv,Tel Aviv,Israel,,24,24,0,0,Azrieli Sarona Tower,238,0
+italy-milan,Milan,Italy,,5,5,0,0,Unicredit Tower – Tower A,217.7,0
+japan-hamamatsu,Hamamatsu,Japan,,1,1,0,0,Act Tower,213,0
+japan-hiroshima,Hiroshima,Japan,,5,5,0,0,City Tower Hiroshima,198,0
+japan-izumisano,Izumisano,Japan,,1,1,0,0,Rinku Gate Tower Building,256,0
+japan-kawasaki,Kawasaki,Japan,,2,2,0,0,Park City Musashi-Kosugi Mid Sky Tower,204,0
+japan-kobe,Kobe,Japan,,1,1,0,0,City Tower Kobe Sannomiya,190,0
+japan-nagoya,Nagoya,Japan,,14,14,0,0,Midland Square,247,0
+japan-osaka,Osaka,Japan,,53,53,0,0,Abeno Harukas,300,0
+japan-sapporo,Sapporo,Japan,,2,2,0,0,ONE Sapporo Station Tower ONE札幌ステーションタワー,175.2,0
+japan-tokyo,Tokyo,Japan,tokyo,130,95,7,28,Mori JP Tower,325,3
+japan-yokohama,Yokohama,Japan,,11,11,0,0,Yokohama Landmark Tower,296,0
+jordan-amman,Amman,Jordan,,4,4,0,0,Jordan Gate (Northern tower),200,0
+kazakhstan-almaty,Almaty,Kazakhstan,,1,1,0,0,Esentai Tower,162,0
+kazakhstan-astana,Astana,Kazakhstan,,8,8,0,0,Abu Dhabi Plaza,311,0
+kenya-nairobi,Nairobi,Kenya,,3,3,0,0,Britam Tower,200.1,0
+kuwait-kuwait-city,Kuwait City,Kuwait,,18,18,0,0,Al Hamra Tower,413,3
+malaysia-alor-setar,Alor Setar,Malaysia,,1,1,0,0,Alor Setar Tower,165.5,0
+malaysia-genting-highlands,Genting Highlands,Malaysia,,1,1,0,0,Wyndham Ion Majestic,253,0
+malaysia-iskandar-puteri,Iskandar Puteri,Malaysia,,2,2,0,0,Carnelian Tower 1,196,0
+malaysia-johor-bahru,Johor Bahru,Malaysia,,39,39,0,0,The Astaka Tower A,278.8,0
+malaysia-kuala-lumpur,Kuala Lumpur,Malaysia,,151,151,0,0,Menara Merdeka Maybank,679,12
+malaysia-kuantan,Kuantan,Malaysia,,1,1,0,0,Kuantan 188,188.1,0
+malaysia-malacca-city,Malacca City,Malaysia,,1,1,0,0,Silverscape Residences,190.1,0
+malaysia-nilai,Nilai,Malaysia,,1,1,0,0,Mesahill Premier,158.3,0
+malaysia-penang,Penang,Malaysia,,39,39,0,0,Komtar,248.7,0
+malaysia-shah-alam,Shah Alam,Malaysia,,2,2,0,0,Wyndham Grand i-City,232,0
+mexico-guadalajara,Guadalajara,Mexico,,2,2,0,0,Hotel Riu Plaza Guadalajara,204,0
+mexico-leon,León,Mexico,,1,1,0,0,Torre 40 Lumiére,162,0
+mexico-merida,Merida,Mexico,,1,1,0,0,The Sky,160,0
+mexico-mexico-city,Mexico City,Mexico,mexico-city,47,35,0,12,Torre Mitikah A,267,2
+mexico-monterrey,Monterrey,Mexico,,14,14,0,0,T.Op Torre 1,305.3,0
+mexico-puebla,Puebla,Mexico,,2,2,0,0,Torre Inxignia JV,225,0
+mexico-queretaro,Querétaro,Mexico,,1,1,0,0,Hospital San José Moscati,155,0
+mexico-zapopan,Zapopan,Mexico,,3,3,0,0,Hyatt Regency Andares,173,0
+monaco-monaco,Monaco,Monaco,,1,1,0,0,Odeon Tower,170,0
+netherlands-amsterdam,Amsterdam,Netherlands,,1,1,0,0,Rembrandt Tower,150,0
+netherlands-rotterdam,Rotterdam,Netherlands,,7,7,0,0,De Zalmhaven,215,0
+new-zealand-auckland,Auckland,New Zealand,,7,7,0,0,PwC Tower at Commercial Bay,180.1,0
+pakistan-faisalabad,Faisalabad,Pakistan,,1,1,0,0,The Grand Central Mall Faisalabad,191,0
+pakistan-islamabad,Islamabad,Pakistan,,3,3,0,0,Movenpick Hotel,182.7,0
+pakistan-karachi,Karachi,Pakistan,karachi,5,5,0,0,Bahria Icon Tower,300,0
+pakistan-lahore,Lahore,Pakistan,lahore,5,5,0,0,Orient Square,170,0
+pakistan-rawalpindi,Rawalpindi,Pakistan,,8,8,0,0,Blue World Trade Center,155,0
+panama-panama-city,Panama City,Panama,,49,49,0,0,JW Marriott Panama,284,0
+philippines-cebu,Cebu,Philippines,,5,5,0,0,Horizons 101 Tower 1,185,0
+philippines-manila,Manila,Philippines,manila,170,160,0,10,Metrobank Center,318,0
+poland-gdansk,Gdańsk,Poland,,1,1,0,0,Olivia Star,156,0
+poland-rzeszow,Rzeszów,Poland,,1,1,0,0,Olszynki Park,220.7,0
+poland-warsaw,Warsaw,Poland,warsaw,18,12,0,6,Varso Tower,310,8
+qatar-doha,Doha,Qatar,,66,66,0,0,Aspire Tower,300,0
+qatar-lusail,Lusail,Qatar,,6,6,0,0,Lusail Plaza Tower 3,301,0
+russia-moscow,Moscow,Russia,moscow,103,103,0,0,Federation Tower,374,2
+russia-st-petersburg,St. Petersburg,Russia,,1,1,0,0,Lakhta Center,462,1
+saudi-arabia-dammam,Dammam,Saudi Arabia,,1,1,0,0,AKH Tower,150,0
+saudi-arabia-jeddah,Jeddah,Saudi Arabia,,9,9,0,0,Burj Assila/ Shangri-La Hotel & Residences Jeddah,264.7,0
+saudi-arabia-mecca,Mecca,Saudi Arabia,,15,15,0,0,Makkah Royal Clock Tower,601,3
+saudi-arabia-riyadh,Riyadh,Saudi Arabia,,31,31,0,0,PIF Tower,385,1
+saudi-arabia-taif,Taif,Saudi Arabia,,1,1,0,0,Taif Heart Tower,150,0
+singapore-singapore,Singapore,Singapore,,140,140,0,0,Guoco Tower,283.7,0
+slovakia-bratislava,Bratislava,Slovakia,,1,1,0,0,Eurovea Tower,168,0
+south-africa-durban,Durban,South Africa,,1,1,0,0,Pearl Dawn,152,0
+south-africa-johannesburg,Johannesburg,South Africa,,5,5,0,0,The Leonardo,234,0
+south-korea-bucheon,Bucheon,South Korea,,2,2,0,0,Jungdong Gumho Richensia Tower 1,238,0
+south-korea-busan,Busan,South Korea,,70,70,0,0,LCT The Sharp Landmark Tower,412,3
+south-korea-cheonan,Cheonan,South Korea,,1,1,0,0,Cheonan Pentaport Tower 103,239,0
+south-korea-daegu,Daegu,South Korea,,2,2,0,0,Suseong SK Leader's View Tower A,225,0
+south-korea-goyang,Goyang,South Korea,,14,14,0,0,Ilsan Doosan We've The Zenith 105,230,0
+south-korea-hwaseong,Hwaseong,South Korea,,4,4,0,0,Metapolis 101,249,0
+south-korea-incheon,Incheon,South Korea,,86,86,0,0,Northeast Asia Trade Tower,305,0
+south-korea-seoul,Seoul,South Korea,seoul,146,127,0,19,Lotte World Tower,555,4
+south-korea-ulsan,Ulsan,South Korea,,2,2,0,0,Taehwa-River Iaan Exordium Tower 1,201,0
+spain-barcelona,Barcelona,Spain,,2,2,0,0,Hotel Arts,154,0
+spain-benidorm,Benidorm,Spain,,3,3,0,0,Intempo,202.5,0
+spain-bilbao,Bilbao,Spain,,1,1,0,0,Torre Iberdrola,165,0
+spain-madrid,Madrid,Spain,,6,6,0,0,Torre de Cristal,249,0
+spain-sevilla,Sevilla,Spain,,1,1,0,0,Torre Sevilla,180.5,0
+sri-lanka-colombo,Colombo,Sri Lanka,,20,20,0,0,606 The Address: Residential Tower,262,0
+sri-lanka-kotte,Kotte,Sri Lanka,,1,1,0,0,Clearpoint Residencies,185,0
+taiwan-kaohsiung,Kaohsiung,Taiwan,,12,12,0,0,85 Sky Tower,348,1
+taiwan-new-taipei-city,New Taipei City,Taiwan,,19,19,0,0,Far Eastern Mega Tower,220.6,0
+taiwan-taichung,Taichung,Taiwan,,21,21,0,0,Taichung Commercial Bank Headquarters,225,0
+taiwan-taipei,Taipei,Taiwan,,39,39,0,0,TAIPEI 101,508,4
+taiwan-taoyuan,Taoyuan,Taiwan,,4,4,0,0,ChungYuet Royal Landmark A,153,0
+tanzania-dar-es-salaam,Dar es Salaam,Tanzania,,3,3,0,0,PPF Towers 2,160,0
+thailand-bangkok,Bangkok,Thailand,bangkok,229,199,0,30,Magnolias Waterfront Residences Iconsiam,315,5
+thailand-chonburi,Chonburi,Thailand,,3,3,0,0,Oakwood Hotel & Residence Sri Racha,167,0
+thailand-hat-yai,Hat Yai,Thailand,,1,1,0,0,Napalai Place,192,0
+thailand-nonthaburi,Nonthaburi,Thailand,,5,5,0,0,The Politan Aqua West Tower,214.3,0
+thailand-pattaya,Pattaya,Thailand,,11,11,0,0,Reflection Jomtien Beach Oceanfront Tower,234,0
+thailand-samut-prakan,Samut Prakan,Thailand,,3,3,0,0,Whizdom The Forestias Destinia Tower,193,0
+turkiye-ankara,Ankara,Türkiye,,13,13,0,0,Elya Royal Tower,195,0
+turkiye-gaziantep,Gaziantep,Türkiye,,1,1,0,0,Iconova R Block,162,0
+turkiye-istanbul,Istanbul,Türkiye,,59,59,0,0,Central Bank of the Republic of Türkiye,354,2
+turkiye-izmir,Izmir,Türkiye,,8,8,0,0,Mistral Office Tower,216,0
+turkiye-konya,Konya,Türkiye,,1,1,0,0,Seljuk Tower,163,0
+turkiye-mersin,Mersin,Türkiye,,1,1,0,0,Mertim,176.8,0
+united-arab-emirates-abu-dhabi,Abu Dhabi,United Arab Emirates,,25,25,0,0,Burj Mohammed Bin Rashid,381,0
+united-arab-emirates-ajman,Ajman,United Arab Emirates,,1,1,0,0,Corniche Tower,213,0
+united-arab-emirates-dubai,Dubai,United Arab Emirates,,137,137,0,0,Burj Khalifa,828,6
+united-arab-emirates-sharjah,Sharjah,United Arab Emirates,,7,7,0,0,Nestle Plaza,225,0
+united-kingdom-greenhithe,Greenhithe,United Kingdom,,1,0,1,0,,,0
+united-kingdom-london,London,United Kingdom,,45,42,3,0,The Shard,306,3
+united-kingdom-manchester,Manchester,United Kingdom,,7,7,0,0,Deansgate Square South Tower,201,0
+united-kingdom-oxford,Oxford,United Kingdom,,1,0,1,0,,,0
+united-states-atlanta,Atlanta,United States,,17,17,0,0,Bank of America Plaza,311.8,0
+united-states-austin,Austin,United States,,17,17,0,0,Sixth and Guadalupe,266.7,0
+united-states-baltimore,Baltimore,United States,,4,4,0,0,100 Light Street,161.2,0
+united-states-boston,Boston,United States,,25,25,0,0,John Hancock Tower,241,0
+united-states-charlotte,Charlotte,United States,,8,8,0,0,Bank of America Corporate Center,265,0
+united-states-chicago,Chicago,United States,,135,135,0,0,Willis Tower,442,4
+united-states-cincinnati,Cincinnati,United States,,3,3,0,0,Great American Tower at Queen City Square,202.7,0
+united-states-cleveland,Cleveland,United States,,5,5,0,0,Key Tower,288.7,0
+united-states-dallas,Dallas,United States,,20,20,0,0,Bank of America Plaza,280.7,0
+united-states-denver,Denver,United States,,8,8,0,0,Republic Plaza,217.6,0
+united-states-detroit,Detroit,United States,,9,9,0,0,Detroit Marriott at the Renaissance Center,221.5,0
+united-states-fort-lauderdale,Fort Lauderdale,United States,,3,3,0,0,Veneto Las Olas,152.1,0
+united-states-hartford,Hartford,United States,,3,3,0,0,City Place I,163,0
+united-states-houston,Houston,United States,,40,40,0,0,JPMorgan Chase Tower,305.4,0
+united-states-indianapolis,Indianapolis,United States,,3,3,0,0,Salesforce Tower,247.2,0
+united-states-jersey-city,Jersey City,United States,,20,20,0,0,99 Hudson Street,271,0
+united-states-los-angeles,Los Angeles,United States,los-angeles,69,32,0,37,Wilshire Grand Center,335.3,4
+united-states-miami,Miami,United States,,68,67,1,0,Panorama Tower,264.6,0
+united-states-milwaukee,Milwaukee,United States,,4,4,0,0,U.S. Bank Center,183.2,0
+united-states-minneapolis,Minneapolis,United States,,11,11,0,0,IDS Center,241.4,0
+united-states-new-orleans,New Orleans,United States,,4,4,0,0,Hancock Whitney Center,212.5,0
+united-states-new-york,New York,United States,new-york,142,105,0,37,One World Trade Center,541,34
+united-states-oklahoma-city,Oklahoma City,United States,,2,2,0,0,Devon Energy Center,257.2,0
+united-states-philadelphia,Philadelphia,United States,,17,17,0,0,Comcast Technology Center,339.1,0
+united-states-pittsburgh,Pittsburgh,United States,,9,9,0,0,U.S. Steel Tower,256.3,0
+united-states-san-francisco,San Francisco,United States,,27,27,0,0,Salesforce Tower,326,0
+united-states-seattle,Seattle,United States,,22,22,0,0,Columbia Center,286,0
+united-states-sunny-isles-beach,Sunny Isles Beach,United States,,17,17,0,0,Estates at Acqualina South,204.8,0
+united-states-tulsa,Tulsa,United States,,4,4,0,0,BOK Tower,203.3,0
+venezuela-caracas,Caracas,Venezuela,,6,6,0,0,Torres Este de Parque Central,255,0
+vietnam-a-nang,Đà Nẵng,Vietnam,,9,9,0,0,Times Square CT1,190,0
+vietnam-hanoi,Hanoi,Vietnam,,43,43,0,0,Landmark 72,336,0
+vietnam-ho-chi-minh-city,Ho Chi Minh City,Vietnam,,41,41,0,0,Vincom Landmark 81,461,4
+vietnam-hue,Huế,Vietnam,,1,1,0,0,Meliá Vinpearl Hue,160,0

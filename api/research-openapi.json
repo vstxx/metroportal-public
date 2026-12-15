@@ -1,0 +1,3895 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "Metroportal research API",
+    "version": "1.7.0",
+    "description": "Read-only JSON and CSV access to the Metropolitan Prestige Index 1.7.0 (data as of 2026-12-15): 21 metros, rankings with category scores, 347 tracked hotels, 57 brands, skyline counts and all 3275 cited source observations. Updated with each release. The sites’ text, design, code and the compiled index are © Metroportal. You may quote and cite them with a link to the source page. Data, photos, fonts and maps from third parties remain under their own licences. See Credits and disclaimers.",
+    "contact": {
+      "email": "contact@vstxx.com"
+    },
+    "termsOfService": "https://mp.vstxx.com/terms/"
+  },
+  "servers": [
+    {
+      "url": "https://mp.vstxx.com"
+    }
+  ],
+  "paths": {
+    "/api/v1/metros": {
+      "get": {
+        "operationId": "list_metros",
+        "summary": "Metros (functional urban areas) with population, area, score and rank",
+        "description": "Every metro in the release: the 20 most populous JRC/OECD functional urban areas plus special additions. Population is the JRC GHS-WUP-POP grid summed over the 2015 functional boundary. links.evidence is the full evidence file with every citation.",
+        "parameters": [
+          {
+            "name": "q",
+            "in": "query",
+            "required": false,
+            "description": "Free-text search, case- and accent-insensitive. Every word must appear in name, country, boundaryName.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "id",
+            "in": "query",
+            "required": false,
+            "description": "Exact match on id. Separate several values with commas to match any of them.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "name",
+            "in": "query",
+            "required": false,
+            "description": "Exact match on name. Separate several values with commas to match any of them.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "country",
+            "in": "query",
+            "required": false,
+            "description": "Exact match on country. Separate several values with commas to match any of them.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "countryCode",
+            "in": "query",
+            "required": false,
+            "description": "Exact match on countryCode. Separate several values with commas to match any of them.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "fuaId",
+            "in": "query",
+            "required": false,
+            "description": "Exact match on fuaId. Separate several values with commas to match any of them.",
+            "schema": {
+              "type": "integer"
+            }
+          },
+          {
+            "name": "selection",
+            "in": "query",
+            "required": false,
+            "description": "Exact match on selection. Separate several values with commas to match any of them.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "worldPopulationRank",
+            "in": "query",
+            "required": false,
+            "description": "Exact match on worldPopulationRank. Separate several values with commas to match any of them.",
+            "schema": {
+              "type": "integer"
+            }
+          },
+          {
+            "name": "worldPopulationRank_min",
+            "in": "query",
+            "required": false,
+            "description": "Minimum worldPopulationRank, inclusive.",
+            "schema": {
+              "type": "integer"
+            }
+          },
+          {
+            "name": "worldPopulationRank_max",
+            "in": "query",
+            "required": false,
+            "description": "Maximum worldPopulationRank, inclusive.",
+            "schema": {
+              "type": "integer"
+            }
+          },
+          {
+            "name": "population2025",
+            "in": "query",
+            "required": false,
+            "description": "Exact match on population2025. Separate several values with commas to match any of them.",
+            "schema": {
+              "type": "integer"
+            }
+          },
+          {
+            "name": "population2025_min",
+            "in": "query",
+            "required": false,
+            "description": "Minimum population2025, inclusive.",
+            "schema": {
+              "type": "integer"
+            }
+          },
+          {
+            "name": "population2025_max",
+            "in": "query",
+            "required": false,
+            "description": "Maximum population2025, inclusive.",
+            "schema": {
+              "type": "integer"
+            }
+          },
+          {
+            "name": "population2015",
+            "in": "query",
+            "required": false,
+            "description": "Exact match on population2015. Separate several values with commas to match any of them.",
+            "schema": {
+              "type": "integer"
+            }
+          },
+          {
+            "name": "population2015_min",
+            "in": "query",
+            "required": false,
+            "description": "Minimum population2015, inclusive.",
+            "schema": {
+              "type": "integer"
+            }
+          },
+          {
+            "name": "population2015_max",
+            "in": "query",
+            "required": false,
+            "description": "Maximum population2015, inclusive.",
+            "schema": {
+              "type": "integer"
+            }
+          },
+          {
+            "name": "areaKm2",
+            "in": "query",
+            "required": false,
+            "description": "Exact match on areaKm2. Separate several values with commas to match any of them.",
+            "schema": {
+              "type": "number"
+            }
+          },
+          {
+            "name": "areaKm2_min",
+            "in": "query",
+            "required": false,
+            "description": "Minimum areaKm2, inclusive.",
+            "schema": {
+              "type": "number"
+            }
+          },
+          {
+            "name": "areaKm2_max",
+            "in": "query",
+            "required": false,
+            "description": "Maximum areaKm2, inclusive.",
+            "schema": {
+              "type": "number"
+            }
+          },
+          {
+            "name": "density",
+            "in": "query",
+            "required": false,
+            "description": "Exact match on density. Separate several values with commas to match any of them.",
+            "schema": {
+              "type": "integer"
+            }
+          },
+          {
+            "name": "density_min",
+            "in": "query",
+            "required": false,
+            "description": "Minimum density, inclusive.",
+            "schema": {
+              "type": "integer"
+            }
+          },
+          {
+            "name": "density_max",
+            "in": "query",
+            "required": false,
+            "description": "Maximum density, inclusive.",
+            "schema": {
+              "type": "integer"
+            }
+          },
+          {
+            "name": "prestigeRank",
+            "in": "query",
+            "required": false,
+            "description": "Exact match on prestigeRank. Separate several values with commas to match any of them.",
+            "schema": {
+              "type": "integer"
+            }
+          },
+          {
+            "name": "prestigeRank_min",
+            "in": "query",
+            "required": false,
+            "description": "Minimum prestigeRank, inclusive.",
+            "schema": {
+              "type": "integer"
+            }
+          },
+          {
+            "name": "prestigeRank_max",
+            "in": "query",
+            "required": false,
+            "description": "Maximum prestigeRank, inclusive.",
+            "schema": {
+              "type": "integer"
+            }
+          },
+          {
+            "name": "prestigeScore",
+            "in": "query",
+            "required": false,
+            "description": "Exact match on prestigeScore. Separate several values with commas to match any of them.",
+            "schema": {
+              "type": "number"
+            }
+          },
+          {
+            "name": "prestigeScore_min",
+            "in": "query",
+            "required": false,
+            "description": "Minimum prestigeScore, inclusive.",
+            "schema": {
+              "type": "number"
+            }
+          },
+          {
+            "name": "prestigeScore_max",
+            "in": "query",
+            "required": false,
+            "description": "Maximum prestigeScore, inclusive.",
+            "schema": {
+              "type": "number"
+            }
+          },
+          {
+            "name": "completenessRecorded",
+            "in": "query",
+            "required": false,
+            "description": "Exact match on completenessRecorded. Separate several values with commas to match any of them.",
+            "schema": {
+              "type": "integer"
+            }
+          },
+          {
+            "name": "completenessRecorded_min",
+            "in": "query",
+            "required": false,
+            "description": "Minimum completenessRecorded, inclusive.",
+            "schema": {
+              "type": "integer"
+            }
+          },
+          {
+            "name": "completenessRecorded_max",
+            "in": "query",
+            "required": false,
+            "description": "Maximum completenessRecorded, inclusive.",
+            "schema": {
+              "type": "integer"
+            }
+          },
+          {
+            "name": "cityProperPopulation",
+            "in": "query",
+            "required": false,
+            "description": "Exact match on cityProperPopulation. Separate several values with commas to match any of them.",
+            "schema": {
+              "type": "integer"
+            }
+          },
+          {
+            "name": "cityProperPopulation_min",
+            "in": "query",
+            "required": false,
+            "description": "Minimum cityProperPopulation, inclusive.",
+            "schema": {
+              "type": "integer"
+            }
+          },
+          {
+            "name": "cityProperPopulation_max",
+            "in": "query",
+            "required": false,
+            "description": "Maximum cityProperPopulation, inclusive.",
+            "schema": {
+              "type": "integer"
+            }
+          },
+          {
+            "name": "sort",
+            "in": "query",
+            "required": false,
+            "description": "Sort field, with a leading - for descending order. One of: id, name, country, countryCode, selection, worldPopulationRank, population2025, population2015, areaKm2, density, prestigeRank, prestigeScore, completenessRecorded, cityProperPopulation. Default: prestigeRank. Empty values sort last.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "required": false,
+            "description": "Items per page, 1–500. Default 50.",
+            "schema": {
+              "type": "integer"
+            }
+          },
+          {
+            "name": "offset",
+            "in": "query",
+            "required": false,
+            "description": "Number of matching items to skip. Default 0.",
+            "schema": {
+              "type": "integer"
+            }
+          },
+          {
+            "name": "format",
+            "in": "query",
+            "required": false,
+            "description": "json (default) or csv.",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "json",
+                "csv"
+              ]
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Matching items, with the exact total before paging. X-Total-Count repeats the total; Link gives next and prev pages.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "data": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "id": {
+                            "type": "string",
+                            "description": "Metro id, used in every other collection and in page URLs."
+                          },
+                          "name": {
+                            "type": "string",
+                            "description": "Metro name."
+                          },
+                          "country": {
+                            "type": "string",
+                            "description": "Country."
+                          },
+                          "countryCode": {
+                            "type": "string",
+                            "description": "ISO 3166-1 alpha-2 country code."
+                          },
+                          "fuaId": {
+                            "type": "integer",
+                            "description": "JRC/OECD functional urban area id."
+                          },
+                          "boundaryName": {
+                            "type": "string",
+                            "description": "Name of the functional urban area in the JRC dataset."
+                          },
+                          "selection": {
+                            "type": "string",
+                            "description": "population: among the 20 most populous areas. special: editorial addition outside that selection."
+                          },
+                          "worldPopulationRank": {
+                            "type": "integer",
+                            "description": "Rank by 2025 population among all functional urban areas."
+                          },
+                          "population2025": {
+                            "type": "integer",
+                            "description": "Projected 2025 population inside the functional boundary."
+                          },
+                          "population2015": {
+                            "type": "integer",
+                            "description": "Estimated 2015 population inside the functional boundary."
+                          },
+                          "areaKm2": {
+                            "type": "number",
+                            "description": "Area of the functional boundary in km²."
+                          },
+                          "density": {
+                            "type": "integer",
+                            "description": "2025 population per km²."
+                          },
+                          "latitude": {
+                            "type": "number",
+                            "description": "Representative latitude."
+                          },
+                          "longitude": {
+                            "type": "number",
+                            "description": "Representative longitude."
+                          },
+                          "prestigeRank": {
+                            "type": [
+                              "integer",
+                              "null"
+                            ],
+                            "description": "Rank on the Metropolitan Prestige Index. Tied scores share a rank."
+                          },
+                          "prestigeScore": {
+                            "type": [
+                              "number",
+                              "null"
+                            ],
+                            "description": "Published Prestige Index score, 0–100, one decimal."
+                          },
+                          "completenessRecorded": {
+                            "type": "integer",
+                            "description": "Required research fields with evidence."
+                          },
+                          "completenessRequired": {
+                            "type": "integer",
+                            "description": "Required research fields."
+                          },
+                          "cityProperPopulation": {
+                            "type": [
+                              "integer",
+                              "null"
+                            ],
+                            "description": "Population of the core city as an administrative unit, where an official figure exists."
+                          },
+                          "cityProperPopulationSource": {
+                            "type": [
+                              "string",
+                              "null"
+                            ],
+                            "description": "Publisher of the city-proper figure."
+                          }
+                        },
+                        "additionalProperties": true
+                      }
+                    },
+                    "meta": {
+                      "type": "object",
+                      "properties": {
+                        "total": {
+                          "type": "integer",
+                          "description": "Exact number of matching items."
+                        },
+                        "count": {
+                          "type": "integer"
+                        },
+                        "limit": {
+                          "type": "integer"
+                        },
+                        "offset": {
+                          "type": "integer"
+                        },
+                        "sort": {
+                          "type": "string"
+                        },
+                        "filters": {
+                          "type": "object"
+                        },
+                        "next": {
+                          "type": [
+                            "string",
+                            "null"
+                          ]
+                        },
+                        "previous": {
+                          "type": [
+                            "string",
+                            "null"
+                          ]
+                        }
+                      }
+                    },
+                    "attribution": {
+                      "type": "object",
+                      "description": "Who published the data, how to cite it and the terms of use.",
+                      "properties": {
+                        "publisher": {
+                          "type": "string"
+                        },
+                        "dataset": {
+                          "type": "string"
+                        },
+                        "version": {
+                          "type": "string"
+                        },
+                        "asOf": {
+                          "type": "string"
+                        },
+                        "citation": {
+                          "type": "string"
+                        },
+                        "terms": {
+                          "type": "string"
+                        },
+                        "termsUrl": {
+                          "type": "string"
+                        },
+                        "sources": {
+                          "type": "string"
+                        },
+                        "methodology": {
+                          "type": "string"
+                        }
+                      }
+                    },
+                    "links": {
+                      "type": "object"
+                    }
+                  }
+                }
+              },
+              "text/csv": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid parameter. The body names it and lists what is accepted.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "error": {
+                      "type": "string"
+                    },
+                    "docs": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "error"
+                  ]
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Not found.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "error": {
+                      "type": "string"
+                    },
+                    "docs": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "error"
+                  ]
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/metros/{id}": {
+      "get": {
+        "operationId": "get_metros",
+        "summary": "One metros item by id",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "description": "The item’s id.",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "The item.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "data": {
+                      "type": "object",
+                      "properties": {
+                        "id": {
+                          "type": "string",
+                          "description": "Metro id, used in every other collection and in page URLs."
+                        },
+                        "name": {
+                          "type": "string",
+                          "description": "Metro name."
+                        },
+                        "country": {
+                          "type": "string",
+                          "description": "Country."
+                        },
+                        "countryCode": {
+                          "type": "string",
+                          "description": "ISO 3166-1 alpha-2 country code."
+                        },
+                        "fuaId": {
+                          "type": "integer",
+                          "description": "JRC/OECD functional urban area id."
+                        },
+                        "boundaryName": {
+                          "type": "string",
+                          "description": "Name of the functional urban area in the JRC dataset."
+                        },
+                        "selection": {
+                          "type": "string",
+                          "description": "population: among the 20 most populous areas. special: editorial addition outside that selection."
+                        },
+                        "worldPopulationRank": {
+                          "type": "integer",
+                          "description": "Rank by 2025 population among all functional urban areas."
+                        },
+                        "population2025": {
+                          "type": "integer",
+                          "description": "Projected 2025 population inside the functional boundary."
+                        },
+                        "population2015": {
+                          "type": "integer",
+                          "description": "Estimated 2015 population inside the functional boundary."
+                        },
+                        "areaKm2": {
+                          "type": "number",
+                          "description": "Area of the functional boundary in km²."
+                        },
+                        "density": {
+                          "type": "integer",
+                          "description": "2025 population per km²."
+                        },
+                        "latitude": {
+                          "type": "number",
+                          "description": "Representative latitude."
+                        },
+                        "longitude": {
+                          "type": "number",
+                          "description": "Representative longitude."
+                        },
+                        "prestigeRank": {
+                          "type": [
+                            "integer",
+                            "null"
+                          ],
+                          "description": "Rank on the Metropolitan Prestige Index. Tied scores share a rank."
+                        },
+                        "prestigeScore": {
+                          "type": [
+                            "number",
+                            "null"
+                          ],
+                          "description": "Published Prestige Index score, 0–100, one decimal."
+                        },
+                        "completenessRecorded": {
+                          "type": "integer",
+                          "description": "Required research fields with evidence."
+                        },
+                        "completenessRequired": {
+                          "type": "integer",
+                          "description": "Required research fields."
+                        },
+                        "cityProperPopulation": {
+                          "type": [
+                            "integer",
+                            "null"
+                          ],
+                          "description": "Population of the core city as an administrative unit, where an official figure exists."
+                        },
+                        "cityProperPopulationSource": {
+                          "type": [
+                            "string",
+                            "null"
+                          ],
+                          "description": "Publisher of the city-proper figure."
+                        }
+                      },
+                      "additionalProperties": true
+                    },
+                    "attribution": {
+                      "type": "object",
+                      "description": "Who published the data, how to cite it and the terms of use.",
+                      "properties": {
+                        "publisher": {
+                          "type": "string"
+                        },
+                        "dataset": {
+                          "type": "string"
+                        },
+                        "version": {
+                          "type": "string"
+                        },
+                        "asOf": {
+                          "type": "string"
+                        },
+                        "citation": {
+                          "type": "string"
+                        },
+                        "terms": {
+                          "type": "string"
+                        },
+                        "termsUrl": {
+                          "type": "string"
+                        },
+                        "sources": {
+                          "type": "string"
+                        },
+                        "methodology": {
+                          "type": "string"
+                        }
+                      }
+                    },
+                    "links": {
+                      "type": "object"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid parameter. The body names it and lists what is accepted.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "error": {
+                      "type": "string"
+                    },
+                    "docs": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "error"
+                  ]
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Not found.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "error": {
+                      "type": "string"
+                    },
+                    "docs": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "error"
+                  ]
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/rankings": {
+      "get": {
+        "operationId": "list_rankings",
+        "summary": "Prestige Index rankings with category scores and points",
+        "description": "One row per scored metro. Each category has a 0–100 score and its points toward the index (score × weight). Ranks use the published one-decimal score.",
+        "parameters": [
+          {
+            "name": "q",
+            "in": "query",
+            "required": false,
+            "description": "Free-text search, case- and accent-insensitive. Every word must appear in metro, country.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "rank",
+            "in": "query",
+            "required": false,
+            "description": "Exact match on rank. Separate several values with commas to match any of them.",
+            "schema": {
+              "type": "integer"
+            }
+          },
+          {
+            "name": "rank_min",
+            "in": "query",
+            "required": false,
+            "description": "Minimum rank, inclusive.",
+            "schema": {
+              "type": "integer"
+            }
+          },
+          {
+            "name": "rank_max",
+            "in": "query",
+            "required": false,
+            "description": "Maximum rank, inclusive.",
+            "schema": {
+              "type": "integer"
+            }
+          },
+          {
+            "name": "metroId",
+            "in": "query",
+            "required": false,
+            "description": "Exact match on metroId. Separate several values with commas to match any of them.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "metro",
+            "in": "query",
+            "required": false,
+            "description": "Exact match on metro. Separate several values with commas to match any of them.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "country",
+            "in": "query",
+            "required": false,
+            "description": "Exact match on country. Separate several values with commas to match any of them.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "selection",
+            "in": "query",
+            "required": false,
+            "description": "Exact match on selection. Separate several values with commas to match any of them.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "score",
+            "in": "query",
+            "required": false,
+            "description": "Exact match on score. Separate several values with commas to match any of them.",
+            "schema": {
+              "type": "number"
+            }
+          },
+          {
+            "name": "score_min",
+            "in": "query",
+            "required": false,
+            "description": "Minimum score, inclusive.",
+            "schema": {
+              "type": "number"
+            }
+          },
+          {
+            "name": "score_max",
+            "in": "query",
+            "required": false,
+            "description": "Maximum score, inclusive.",
+            "schema": {
+              "type": "number"
+            }
+          },
+          {
+            "name": "hospitalityLuxuryScore",
+            "in": "query",
+            "required": false,
+            "description": "Exact match on hospitalityLuxuryScore. Separate several values with commas to match any of them.",
+            "schema": {
+              "type": "number"
+            }
+          },
+          {
+            "name": "hospitalityLuxuryScore_min",
+            "in": "query",
+            "required": false,
+            "description": "Minimum hospitalityLuxuryScore, inclusive.",
+            "schema": {
+              "type": "number"
+            }
+          },
+          {
+            "name": "hospitalityLuxuryScore_max",
+            "in": "query",
+            "required": false,
+            "description": "Maximum hospitalityLuxuryScore, inclusive.",
+            "schema": {
+              "type": "number"
+            }
+          },
+          {
+            "name": "economicCommandScore",
+            "in": "query",
+            "required": false,
+            "description": "Exact match on economicCommandScore. Separate several values with commas to match any of them.",
+            "schema": {
+              "type": "number"
+            }
+          },
+          {
+            "name": "economicCommandScore_min",
+            "in": "query",
+            "required": false,
+            "description": "Minimum economicCommandScore, inclusive.",
+            "schema": {
+              "type": "number"
+            }
+          },
+          {
+            "name": "economicCommandScore_max",
+            "in": "query",
+            "required": false,
+            "description": "Maximum economicCommandScore, inclusive.",
+            "schema": {
+              "type": "number"
+            }
+          },
+          {
+            "name": "connectivityScore",
+            "in": "query",
+            "required": false,
+            "description": "Exact match on connectivityScore. Separate several values with commas to match any of them.",
+            "schema": {
+              "type": "number"
+            }
+          },
+          {
+            "name": "connectivityScore_min",
+            "in": "query",
+            "required": false,
+            "description": "Minimum connectivityScore, inclusive.",
+            "schema": {
+              "type": "number"
+            }
+          },
+          {
+            "name": "connectivityScore_max",
+            "in": "query",
+            "required": false,
+            "description": "Maximum connectivityScore, inclusive.",
+            "schema": {
+              "type": "number"
+            }
+          },
+          {
+            "name": "skylineArchitectureScore",
+            "in": "query",
+            "required": false,
+            "description": "Exact match on skylineArchitectureScore. Separate several values with commas to match any of them.",
+            "schema": {
+              "type": "number"
+            }
+          },
+          {
+            "name": "skylineArchitectureScore_min",
+            "in": "query",
+            "required": false,
+            "description": "Minimum skylineArchitectureScore, inclusive.",
+            "schema": {
+              "type": "number"
+            }
+          },
+          {
+            "name": "skylineArchitectureScore_max",
+            "in": "query",
+            "required": false,
+            "description": "Maximum skylineArchitectureScore, inclusive.",
+            "schema": {
+              "type": "number"
+            }
+          },
+          {
+            "name": "governanceInstitutionsScore",
+            "in": "query",
+            "required": false,
+            "description": "Exact match on governanceInstitutionsScore. Separate several values with commas to match any of them.",
+            "schema": {
+              "type": "number"
+            }
+          },
+          {
+            "name": "governanceInstitutionsScore_min",
+            "in": "query",
+            "required": false,
+            "description": "Minimum governanceInstitutionsScore, inclusive.",
+            "schema": {
+              "type": "number"
+            }
+          },
+          {
+            "name": "governanceInstitutionsScore_max",
+            "in": "query",
+            "required": false,
+            "description": "Maximum governanceInstitutionsScore, inclusive.",
+            "schema": {
+              "type": "number"
+            }
+          },
+          {
+            "name": "cultureTourismScore",
+            "in": "query",
+            "required": false,
+            "description": "Exact match on cultureTourismScore. Separate several values with commas to match any of them.",
+            "schema": {
+              "type": "number"
+            }
+          },
+          {
+            "name": "cultureTourismScore_min",
+            "in": "query",
+            "required": false,
+            "description": "Minimum cultureTourismScore, inclusive.",
+            "schema": {
+              "type": "number"
+            }
+          },
+          {
+            "name": "cultureTourismScore_max",
+            "in": "query",
+            "required": false,
+            "description": "Maximum cultureTourismScore, inclusive.",
+            "schema": {
+              "type": "number"
+            }
+          },
+          {
+            "name": "knowledgeInnovationScore",
+            "in": "query",
+            "required": false,
+            "description": "Exact match on knowledgeInnovationScore. Separate several values with commas to match any of them.",
+            "schema": {
+              "type": "number"
+            }
+          },
+          {
+            "name": "knowledgeInnovationScore_min",
+            "in": "query",
+            "required": false,
+            "description": "Minimum knowledgeInnovationScore, inclusive.",
+            "schema": {
+              "type": "number"
+            }
+          },
+          {
+            "name": "knowledgeInnovationScore_max",
+            "in": "query",
+            "required": false,
+            "description": "Maximum knowledgeInnovationScore, inclusive.",
+            "schema": {
+              "type": "number"
+            }
+          },
+          {
+            "name": "urbanQualityPublicRealmScore",
+            "in": "query",
+            "required": false,
+            "description": "Exact match on urbanQualityPublicRealmScore. Separate several values with commas to match any of them.",
+            "schema": {
+              "type": "number"
+            }
+          },
+          {
+            "name": "urbanQualityPublicRealmScore_min",
+            "in": "query",
+            "required": false,
+            "description": "Minimum urbanQualityPublicRealmScore, inclusive.",
+            "schema": {
+              "type": "number"
+            }
+          },
+          {
+            "name": "urbanQualityPublicRealmScore_max",
+            "in": "query",
+            "required": false,
+            "description": "Maximum urbanQualityPublicRealmScore, inclusive.",
+            "schema": {
+              "type": "number"
+            }
+          },
+          {
+            "name": "sort",
+            "in": "query",
+            "required": false,
+            "description": "Sort field, with a leading - for descending order. One of: rank, metroId, metro, country, selection, score, scoreTwoDecimals, hospitalityLuxuryScore, hospitalityLuxuryPoints, economicCommandScore, economicCommandPoints, connectivityScore, connectivityPoints, skylineArchitectureScore, skylineArchitecturePoints, governanceInstitutionsScore, governanceInstitutionsPoints, cultureTourismScore, cultureTourismPoints, knowledgeInnovationScore, knowledgeInnovationPoints, urbanQualityPublicRealmScore, urbanQualityPublicRealmPoints. Default: rank. Empty values sort last.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "required": false,
+            "description": "Items per page, 1–500. Default 50.",
+            "schema": {
+              "type": "integer"
+            }
+          },
+          {
+            "name": "offset",
+            "in": "query",
+            "required": false,
+            "description": "Number of matching items to skip. Default 0.",
+            "schema": {
+              "type": "integer"
+            }
+          },
+          {
+            "name": "format",
+            "in": "query",
+            "required": false,
+            "description": "json (default) or csv.",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "json",
+                "csv"
+              ]
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Matching items, with the exact total before paging. X-Total-Count repeats the total; Link gives next and prev pages.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "data": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "rank": {
+                            "type": "integer",
+                            "description": "Rank. Tied scores share a rank."
+                          },
+                          "metroId": {
+                            "type": "string",
+                            "description": "Metro id, as in /api/v1/metros."
+                          },
+                          "metro": {
+                            "type": "string",
+                            "description": "Metro name."
+                          },
+                          "country": {
+                            "type": "string",
+                            "description": "Country of the metro."
+                          },
+                          "selection": {
+                            "type": "string",
+                            "description": "population or special."
+                          },
+                          "score": {
+                            "type": "number",
+                            "description": "Published score, 0–100, one decimal."
+                          },
+                          "scoreTwoDecimals": {
+                            "type": "number",
+                            "description": "Score to two decimals."
+                          },
+                          "hospitalityLuxuryScore": {
+                            "type": [
+                              "number",
+                              "null"
+                            ],
+                            "description": "hospitalityLuxury category score, 0–100."
+                          },
+                          "hospitalityLuxuryPoints": {
+                            "type": [
+                              "number",
+                              "null"
+                            ],
+                            "description": "hospitalityLuxury points toward the index (score × weight)."
+                          },
+                          "economicCommandScore": {
+                            "type": [
+                              "number",
+                              "null"
+                            ],
+                            "description": "economicCommand category score, 0–100."
+                          },
+                          "economicCommandPoints": {
+                            "type": [
+                              "number",
+                              "null"
+                            ],
+                            "description": "economicCommand points toward the index (score × weight)."
+                          },
+                          "connectivityScore": {
+                            "type": [
+                              "number",
+                              "null"
+                            ],
+                            "description": "connectivity category score, 0–100."
+                          },
+                          "connectivityPoints": {
+                            "type": [
+                              "number",
+                              "null"
+                            ],
+                            "description": "connectivity points toward the index (score × weight)."
+                          },
+                          "skylineArchitectureScore": {
+                            "type": [
+                              "number",
+                              "null"
+                            ],
+                            "description": "skylineArchitecture category score, 0–100."
+                          },
+                          "skylineArchitecturePoints": {
+                            "type": [
+                              "number",
+                              "null"
+                            ],
+                            "description": "skylineArchitecture points toward the index (score × weight)."
+                          },
+                          "governanceInstitutionsScore": {
+                            "type": [
+                              "number",
+                              "null"
+                            ],
+                            "description": "governanceInstitutions category score, 0–100."
+                          },
+                          "governanceInstitutionsPoints": {
+                            "type": [
+                              "number",
+                              "null"
+                            ],
+                            "description": "governanceInstitutions points toward the index (score × weight)."
+                          },
+                          "cultureTourismScore": {
+                            "type": [
+                              "number",
+                              "null"
+                            ],
+                            "description": "cultureTourism category score, 0–100."
+                          },
+                          "cultureTourismPoints": {
+                            "type": [
+                              "number",
+                              "null"
+                            ],
+                            "description": "cultureTourism points toward the index (score × weight)."
+                          },
+                          "knowledgeInnovationScore": {
+                            "type": [
+                              "number",
+                              "null"
+                            ],
+                            "description": "knowledgeInnovation category score, 0–100."
+                          },
+                          "knowledgeInnovationPoints": {
+                            "type": [
+                              "number",
+                              "null"
+                            ],
+                            "description": "knowledgeInnovation points toward the index (score × weight)."
+                          },
+                          "urbanQualityPublicRealmScore": {
+                            "type": [
+                              "number",
+                              "null"
+                            ],
+                            "description": "urbanQualityPublicRealm category score, 0–100."
+                          },
+                          "urbanQualityPublicRealmPoints": {
+                            "type": [
+                              "number",
+                              "null"
+                            ],
+                            "description": "urbanQualityPublicRealm points toward the index (score × weight)."
+                          }
+                        },
+                        "additionalProperties": true
+                      }
+                    },
+                    "meta": {
+                      "type": "object",
+                      "properties": {
+                        "total": {
+                          "type": "integer",
+                          "description": "Exact number of matching items."
+                        },
+                        "count": {
+                          "type": "integer"
+                        },
+                        "limit": {
+                          "type": "integer"
+                        },
+                        "offset": {
+                          "type": "integer"
+                        },
+                        "sort": {
+                          "type": "string"
+                        },
+                        "filters": {
+                          "type": "object"
+                        },
+                        "next": {
+                          "type": [
+                            "string",
+                            "null"
+                          ]
+                        },
+                        "previous": {
+                          "type": [
+                            "string",
+                            "null"
+                          ]
+                        }
+                      }
+                    },
+                    "attribution": {
+                      "type": "object",
+                      "description": "Who published the data, how to cite it and the terms of use.",
+                      "properties": {
+                        "publisher": {
+                          "type": "string"
+                        },
+                        "dataset": {
+                          "type": "string"
+                        },
+                        "version": {
+                          "type": "string"
+                        },
+                        "asOf": {
+                          "type": "string"
+                        },
+                        "citation": {
+                          "type": "string"
+                        },
+                        "terms": {
+                          "type": "string"
+                        },
+                        "termsUrl": {
+                          "type": "string"
+                        },
+                        "sources": {
+                          "type": "string"
+                        },
+                        "methodology": {
+                          "type": "string"
+                        }
+                      }
+                    },
+                    "links": {
+                      "type": "object"
+                    }
+                  }
+                }
+              },
+              "text/csv": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid parameter. The body names it and lists what is accepted.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "error": {
+                      "type": "string"
+                    },
+                    "docs": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "error"
+                  ]
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Not found.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "error": {
+                      "type": "string"
+                    },
+                    "docs": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "error"
+                  ]
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/rankings/{id}": {
+      "get": {
+        "operationId": "get_rankings",
+        "summary": "One rankings item by metroId",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "description": "The item’s metroId.",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "The item.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "data": {
+                      "type": "object",
+                      "properties": {
+                        "rank": {
+                          "type": "integer",
+                          "description": "Rank. Tied scores share a rank."
+                        },
+                        "metroId": {
+                          "type": "string",
+                          "description": "Metro id, as in /api/v1/metros."
+                        },
+                        "metro": {
+                          "type": "string",
+                          "description": "Metro name."
+                        },
+                        "country": {
+                          "type": "string",
+                          "description": "Country of the metro."
+                        },
+                        "selection": {
+                          "type": "string",
+                          "description": "population or special."
+                        },
+                        "score": {
+                          "type": "number",
+                          "description": "Published score, 0–100, one decimal."
+                        },
+                        "scoreTwoDecimals": {
+                          "type": "number",
+                          "description": "Score to two decimals."
+                        },
+                        "hospitalityLuxuryScore": {
+                          "type": [
+                            "number",
+                            "null"
+                          ],
+                          "description": "hospitalityLuxury category score, 0–100."
+                        },
+                        "hospitalityLuxuryPoints": {
+                          "type": [
+                            "number",
+                            "null"
+                          ],
+                          "description": "hospitalityLuxury points toward the index (score × weight)."
+                        },
+                        "economicCommandScore": {
+                          "type": [
+                            "number",
+                            "null"
+                          ],
+                          "description": "economicCommand category score, 0–100."
+                        },
+                        "economicCommandPoints": {
+                          "type": [
+                            "number",
+                            "null"
+                          ],
+                          "description": "economicCommand points toward the index (score × weight)."
+                        },
+                        "connectivityScore": {
+                          "type": [
+                            "number",
+                            "null"
+                          ],
+                          "description": "connectivity category score, 0–100."
+                        },
+                        "connectivityPoints": {
+                          "type": [
+                            "number",
+                            "null"
+                          ],
+                          "description": "connectivity points toward the index (score × weight)."
+                        },
+                        "skylineArchitectureScore": {
+                          "type": [
+                            "number",
+                            "null"
+                          ],
+                          "description": "skylineArchitecture category score, 0–100."
+                        },
+                        "skylineArchitecturePoints": {
+                          "type": [
+                            "number",
+                            "null"
+                          ],
+                          "description": "skylineArchitecture points toward the index (score × weight)."
+                        },
+                        "governanceInstitutionsScore": {
+                          "type": [
+                            "number",
+                            "null"
+                          ],
+                          "description": "governanceInstitutions category score, 0–100."
+                        },
+                        "governanceInstitutionsPoints": {
+                          "type": [
+                            "number",
+                            "null"
+                          ],
+                          "description": "governanceInstitutions points toward the index (score × weight)."
+                        },
+                        "cultureTourismScore": {
+                          "type": [
+                            "number",
+                            "null"
+                          ],
+                          "description": "cultureTourism category score, 0–100."
+                        },
+                        "cultureTourismPoints": {
+                          "type": [
+                            "number",
+                            "null"
+                          ],
+                          "description": "cultureTourism points toward the index (score × weight)."
+                        },
+                        "knowledgeInnovationScore": {
+                          "type": [
+                            "number",
+                            "null"
+                          ],
+                          "description": "knowledgeInnovation category score, 0–100."
+                        },
+                        "knowledgeInnovationPoints": {
+                          "type": [
+                            "number",
+                            "null"
+                          ],
+                          "description": "knowledgeInnovation points toward the index (score × weight)."
+                        },
+                        "urbanQualityPublicRealmScore": {
+                          "type": [
+                            "number",
+                            "null"
+                          ],
+                          "description": "urbanQualityPublicRealm category score, 0–100."
+                        },
+                        "urbanQualityPublicRealmPoints": {
+                          "type": [
+                            "number",
+                            "null"
+                          ],
+                          "description": "urbanQualityPublicRealm points toward the index (score × weight)."
+                        }
+                      },
+                      "additionalProperties": true
+                    },
+                    "attribution": {
+                      "type": "object",
+                      "description": "Who published the data, how to cite it and the terms of use.",
+                      "properties": {
+                        "publisher": {
+                          "type": "string"
+                        },
+                        "dataset": {
+                          "type": "string"
+                        },
+                        "version": {
+                          "type": "string"
+                        },
+                        "asOf": {
+                          "type": "string"
+                        },
+                        "citation": {
+                          "type": "string"
+                        },
+                        "terms": {
+                          "type": "string"
+                        },
+                        "termsUrl": {
+                          "type": "string"
+                        },
+                        "sources": {
+                          "type": "string"
+                        },
+                        "methodology": {
+                          "type": "string"
+                        }
+                      }
+                    },
+                    "links": {
+                      "type": "object"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid parameter. The body names it and lists what is accepted.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "error": {
+                      "type": "string"
+                    },
+                    "docs": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "error"
+                  ]
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Not found.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "error": {
+                      "type": "string"
+                    },
+                    "docs": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "error"
+                  ]
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/hotels": {
+      "get": {
+        "operationId": "list_hotels",
+        "summary": "Tracked luxury hotels",
+        "description": "Operating and announced properties of the tracked luxury brands inside each functional boundary, with the operator page used as the source.",
+        "parameters": [
+          {
+            "name": "q",
+            "in": "query",
+            "required": false,
+            "description": "Free-text search, case- and accent-insensitive. Every word must appear in name, brandName, operator, metro, country, locality.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "name",
+            "in": "query",
+            "required": false,
+            "description": "Exact match on name. Separate several values with commas to match any of them.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "brand",
+            "in": "query",
+            "required": false,
+            "description": "Exact match on brand. Separate several values with commas to match any of them.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "brandName",
+            "in": "query",
+            "required": false,
+            "description": "Exact match on brandName. Separate several values with commas to match any of them.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "tier",
+            "in": "query",
+            "required": false,
+            "description": "Exact match on tier. Separate several values with commas to match any of them.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "operator",
+            "in": "query",
+            "required": false,
+            "description": "Exact match on operator. Separate several values with commas to match any of them.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "status",
+            "in": "query",
+            "required": false,
+            "description": "Exact match on status. Separate several values with commas to match any of them.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "metroId",
+            "in": "query",
+            "required": false,
+            "description": "Exact match on metroId. Separate several values with commas to match any of them.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "metro",
+            "in": "query",
+            "required": false,
+            "description": "Exact match on metro. Separate several values with commas to match any of them.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "country",
+            "in": "query",
+            "required": false,
+            "description": "Exact match on country. Separate several values with commas to match any of them.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "locality",
+            "in": "query",
+            "required": false,
+            "description": "Exact match on locality. Separate several values with commas to match any of them.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "reviewedOn",
+            "in": "query",
+            "required": false,
+            "description": "Exact match on reviewedOn. Separate several values with commas to match any of them.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "sort",
+            "in": "query",
+            "required": false,
+            "description": "Sort field, with a leading - for descending order. One of: name, brand, brandName, tier, operator, status, metroId, metro, country, locality, reviewedOn. Default: name. Empty values sort last.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "required": false,
+            "description": "Items per page, 1–500. Default 50.",
+            "schema": {
+              "type": "integer"
+            }
+          },
+          {
+            "name": "offset",
+            "in": "query",
+            "required": false,
+            "description": "Number of matching items to skip. Default 0.",
+            "schema": {
+              "type": "integer"
+            }
+          },
+          {
+            "name": "format",
+            "in": "query",
+            "required": false,
+            "description": "json (default) or csv.",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "json",
+                "csv"
+              ]
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Matching items, with the exact total before paging. X-Total-Count repeats the total; Link gives next and prev pages.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "data": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "name": {
+                            "type": "string",
+                            "description": "Hotel name."
+                          },
+                          "brand": {
+                            "type": "string",
+                            "description": "Brand key, as in /api/v1/brands."
+                          },
+                          "brandName": {
+                            "type": "string",
+                            "description": "Brand name."
+                          },
+                          "tier": {
+                            "type": [
+                              "string",
+                              "null"
+                            ],
+                            "description": "ultraLuxury or premium."
+                          },
+                          "operator": {
+                            "type": "string",
+                            "description": "Operating group."
+                          },
+                          "status": {
+                            "type": "string",
+                            "description": "open, or another status the operator reports."
+                          },
+                          "metroId": {
+                            "type": "string",
+                            "description": "Metro id, as in /api/v1/metros."
+                          },
+                          "metro": {
+                            "type": "string",
+                            "description": "Metro name."
+                          },
+                          "country": {
+                            "type": "string",
+                            "description": "Country of the metro."
+                          },
+                          "locality": {
+                            "type": "string",
+                            "description": "Locality the operator gives."
+                          },
+                          "latitude": {
+                            "type": [
+                              "number",
+                              "null"
+                            ],
+                            "description": "Latitude."
+                          },
+                          "longitude": {
+                            "type": [
+                              "number",
+                              "null"
+                            ],
+                            "description": "Longitude."
+                          },
+                          "url": {
+                            "type": "string",
+                            "description": "Operator property page (the source)."
+                          },
+                          "reviewedOn": {
+                            "type": "string",
+                            "description": "Date the listing was checked, YYYY-MM-DD."
+                          }
+                        },
+                        "additionalProperties": true
+                      }
+                    },
+                    "meta": {
+                      "type": "object",
+                      "properties": {
+                        "total": {
+                          "type": "integer",
+                          "description": "Exact number of matching items."
+                        },
+                        "count": {
+                          "type": "integer"
+                        },
+                        "limit": {
+                          "type": "integer"
+                        },
+                        "offset": {
+                          "type": "integer"
+                        },
+                        "sort": {
+                          "type": "string"
+                        },
+                        "filters": {
+                          "type": "object"
+                        },
+                        "next": {
+                          "type": [
+                            "string",
+                            "null"
+                          ]
+                        },
+                        "previous": {
+                          "type": [
+                            "string",
+                            "null"
+                          ]
+                        }
+                      }
+                    },
+                    "attribution": {
+                      "type": "object",
+                      "description": "Who published the data, how to cite it and the terms of use.",
+                      "properties": {
+                        "publisher": {
+                          "type": "string"
+                        },
+                        "dataset": {
+                          "type": "string"
+                        },
+                        "version": {
+                          "type": "string"
+                        },
+                        "asOf": {
+                          "type": "string"
+                        },
+                        "citation": {
+                          "type": "string"
+                        },
+                        "terms": {
+                          "type": "string"
+                        },
+                        "termsUrl": {
+                          "type": "string"
+                        },
+                        "sources": {
+                          "type": "string"
+                        },
+                        "methodology": {
+                          "type": "string"
+                        }
+                      }
+                    },
+                    "links": {
+                      "type": "object"
+                    }
+                  }
+                }
+              },
+              "text/csv": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid parameter. The body names it and lists what is accepted.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "error": {
+                      "type": "string"
+                    },
+                    "docs": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "error"
+                  ]
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Not found.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "error": {
+                      "type": "string"
+                    },
+                    "docs": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "error"
+                  ]
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/brands": {
+      "get": {
+        "operationId": "list_brands",
+        "summary": "Tracked hospitality brands and the metros where each operates",
+        "description": "The ultra-luxury and premium brands scored by the index. metrosPresent comes from the scored brand evidence (each operator’s full portfolio checked against every boundary); trackedHotels counts the listed properties in /api/v1/hotels.",
+        "parameters": [
+          {
+            "name": "q",
+            "in": "query",
+            "required": false,
+            "description": "Free-text search, case- and accent-insensitive. Every word must appear in name, operators.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "key",
+            "in": "query",
+            "required": false,
+            "description": "Exact match on key. Separate several values with commas to match any of them.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "name",
+            "in": "query",
+            "required": false,
+            "description": "Exact match on name. Separate several values with commas to match any of them.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "tier",
+            "in": "query",
+            "required": false,
+            "description": "Exact match on tier. Separate several values with commas to match any of them.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "metrosPresent",
+            "in": "query",
+            "required": false,
+            "description": "Exact match on metrosPresent. Separate several values with commas to match any of them.",
+            "schema": {
+              "type": "integer"
+            }
+          },
+          {
+            "name": "metrosPresent_min",
+            "in": "query",
+            "required": false,
+            "description": "Minimum metrosPresent, inclusive.",
+            "schema": {
+              "type": "integer"
+            }
+          },
+          {
+            "name": "metrosPresent_max",
+            "in": "query",
+            "required": false,
+            "description": "Maximum metrosPresent, inclusive.",
+            "schema": {
+              "type": "integer"
+            }
+          },
+          {
+            "name": "metros",
+            "in": "query",
+            "required": false,
+            "description": "Exact match on metros. Separate several values with commas to match any of them.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "trackedHotels",
+            "in": "query",
+            "required": false,
+            "description": "Exact match on trackedHotels. Separate several values with commas to match any of them.",
+            "schema": {
+              "type": "integer"
+            }
+          },
+          {
+            "name": "trackedHotels_min",
+            "in": "query",
+            "required": false,
+            "description": "Minimum trackedHotels, inclusive.",
+            "schema": {
+              "type": "integer"
+            }
+          },
+          {
+            "name": "trackedHotels_max",
+            "in": "query",
+            "required": false,
+            "description": "Maximum trackedHotels, inclusive.",
+            "schema": {
+              "type": "integer"
+            }
+          },
+          {
+            "name": "sort",
+            "in": "query",
+            "required": false,
+            "description": "Sort field, with a leading - for descending order. One of: key, name, tier, metrosPresent, trackedHotels. Default: name. Empty values sort last.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "required": false,
+            "description": "Items per page, 1–500. Default 50.",
+            "schema": {
+              "type": "integer"
+            }
+          },
+          {
+            "name": "offset",
+            "in": "query",
+            "required": false,
+            "description": "Number of matching items to skip. Default 0.",
+            "schema": {
+              "type": "integer"
+            }
+          },
+          {
+            "name": "format",
+            "in": "query",
+            "required": false,
+            "description": "json (default) or csv.",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "json",
+                "csv"
+              ]
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Matching items, with the exact total before paging. X-Total-Count repeats the total; Link gives next and prev pages.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "data": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "key": {
+                            "type": "string",
+                            "description": "Brand key."
+                          },
+                          "name": {
+                            "type": "string",
+                            "description": "Brand name."
+                          },
+                          "tier": {
+                            "type": "string",
+                            "description": "ultraLuxury or premium."
+                          },
+                          "operators": {
+                            "type": [
+                              "string",
+                              "null"
+                            ],
+                            "description": "Operating groups seen in the tracked hotels, separated by semicolons."
+                          },
+                          "metrosPresent": {
+                            "type": "integer",
+                            "description": "Metros where the brand operates a hotel, per the scored evidence."
+                          },
+                          "metros": {
+                            "type": "array",
+                            "items": {
+                              "type": "string"
+                            },
+                            "description": "Ids of those metros. Filter with ?metros=tokyo to list brands present in a metro."
+                          },
+                          "trackedHotels": {
+                            "type": "integer",
+                            "description": "Listed properties in /api/v1/hotels."
+                          }
+                        },
+                        "additionalProperties": true
+                      }
+                    },
+                    "meta": {
+                      "type": "object",
+                      "properties": {
+                        "total": {
+                          "type": "integer",
+                          "description": "Exact number of matching items."
+                        },
+                        "count": {
+                          "type": "integer"
+                        },
+                        "limit": {
+                          "type": "integer"
+                        },
+                        "offset": {
+                          "type": "integer"
+                        },
+                        "sort": {
+                          "type": "string"
+                        },
+                        "filters": {
+                          "type": "object"
+                        },
+                        "next": {
+                          "type": [
+                            "string",
+                            "null"
+                          ]
+                        },
+                        "previous": {
+                          "type": [
+                            "string",
+                            "null"
+                          ]
+                        }
+                      }
+                    },
+                    "attribution": {
+                      "type": "object",
+                      "description": "Who published the data, how to cite it and the terms of use.",
+                      "properties": {
+                        "publisher": {
+                          "type": "string"
+                        },
+                        "dataset": {
+                          "type": "string"
+                        },
+                        "version": {
+                          "type": "string"
+                        },
+                        "asOf": {
+                          "type": "string"
+                        },
+                        "citation": {
+                          "type": "string"
+                        },
+                        "terms": {
+                          "type": "string"
+                        },
+                        "termsUrl": {
+                          "type": "string"
+                        },
+                        "sources": {
+                          "type": "string"
+                        },
+                        "methodology": {
+                          "type": "string"
+                        }
+                      }
+                    },
+                    "links": {
+                      "type": "object"
+                    }
+                  }
+                }
+              },
+              "text/csv": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid parameter. The body names it and lists what is accepted.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "error": {
+                      "type": "string"
+                    },
+                    "docs": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "error"
+                  ]
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Not found.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "error": {
+                      "type": "string"
+                    },
+                    "docs": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "error"
+                  ]
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/brands/{id}": {
+      "get": {
+        "operationId": "get_brands",
+        "summary": "One brands item by key",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "description": "The item’s key.",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "The item.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "data": {
+                      "type": "object",
+                      "properties": {
+                        "key": {
+                          "type": "string",
+                          "description": "Brand key."
+                        },
+                        "name": {
+                          "type": "string",
+                          "description": "Brand name."
+                        },
+                        "tier": {
+                          "type": "string",
+                          "description": "ultraLuxury or premium."
+                        },
+                        "operators": {
+                          "type": [
+                            "string",
+                            "null"
+                          ],
+                          "description": "Operating groups seen in the tracked hotels, separated by semicolons."
+                        },
+                        "metrosPresent": {
+                          "type": "integer",
+                          "description": "Metros where the brand operates a hotel, per the scored evidence."
+                        },
+                        "metros": {
+                          "type": "array",
+                          "items": {
+                            "type": "string"
+                          },
+                          "description": "Ids of those metros. Filter with ?metros=tokyo to list brands present in a metro."
+                        },
+                        "trackedHotels": {
+                          "type": "integer",
+                          "description": "Listed properties in /api/v1/hotels."
+                        }
+                      },
+                      "additionalProperties": true
+                    },
+                    "attribution": {
+                      "type": "object",
+                      "description": "Who published the data, how to cite it and the terms of use.",
+                      "properties": {
+                        "publisher": {
+                          "type": "string"
+                        },
+                        "dataset": {
+                          "type": "string"
+                        },
+                        "version": {
+                          "type": "string"
+                        },
+                        "asOf": {
+                          "type": "string"
+                        },
+                        "citation": {
+                          "type": "string"
+                        },
+                        "terms": {
+                          "type": "string"
+                        },
+                        "termsUrl": {
+                          "type": "string"
+                        },
+                        "sources": {
+                          "type": "string"
+                        },
+                        "methodology": {
+                          "type": "string"
+                        }
+                      }
+                    },
+                    "links": {
+                      "type": "object"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid parameter. The body names it and lists what is accepted.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "error": {
+                      "type": "string"
+                    },
+                    "docs": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "error"
+                  ]
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Not found.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "error": {
+                      "type": "string"
+                    },
+                    "docs": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "error"
+                  ]
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/skyline": {
+      "get": {
+        "operationId": "list_skyline",
+        "summary": "Completed tall buildings per metro",
+        "description": "Completed buildings of 150 m, 200 m and 300 m or more per functional boundary, counted from the CTBUH Skyscraper Center. The completed counts are the scored figures.",
+        "parameters": [
+          {
+            "name": "q",
+            "in": "query",
+            "required": false,
+            "description": "Free-text search, case- and accent-insensitive. Every word must appear in metro, country, cityEntries, note.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "metroId",
+            "in": "query",
+            "required": false,
+            "description": "Exact match on metroId. Separate several values with commas to match any of them.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "metro",
+            "in": "query",
+            "required": false,
+            "description": "Exact match on metro. Separate several values with commas to match any of them.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "country",
+            "in": "query",
+            "required": false,
+            "description": "Exact match on country. Separate several values with commas to match any of them.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "completed150m",
+            "in": "query",
+            "required": false,
+            "description": "Exact match on completed150m. Separate several values with commas to match any of them.",
+            "schema": {
+              "type": "integer"
+            }
+          },
+          {
+            "name": "completed150m_min",
+            "in": "query",
+            "required": false,
+            "description": "Minimum completed150m, inclusive.",
+            "schema": {
+              "type": "integer"
+            }
+          },
+          {
+            "name": "completed150m_max",
+            "in": "query",
+            "required": false,
+            "description": "Maximum completed150m, inclusive.",
+            "schema": {
+              "type": "integer"
+            }
+          },
+          {
+            "name": "completed200m",
+            "in": "query",
+            "required": false,
+            "description": "Exact match on completed200m. Separate several values with commas to match any of them.",
+            "schema": {
+              "type": "integer"
+            }
+          },
+          {
+            "name": "completed200m_min",
+            "in": "query",
+            "required": false,
+            "description": "Minimum completed200m, inclusive.",
+            "schema": {
+              "type": "integer"
+            }
+          },
+          {
+            "name": "completed200m_max",
+            "in": "query",
+            "required": false,
+            "description": "Maximum completed200m, inclusive.",
+            "schema": {
+              "type": "integer"
+            }
+          },
+          {
+            "name": "completed300m",
+            "in": "query",
+            "required": false,
+            "description": "Exact match on completed300m. Separate several values with commas to match any of them.",
+            "schema": {
+              "type": "integer"
+            }
+          },
+          {
+            "name": "completed300m_min",
+            "in": "query",
+            "required": false,
+            "description": "Minimum completed300m, inclusive.",
+            "schema": {
+              "type": "integer"
+            }
+          },
+          {
+            "name": "completed300m_max",
+            "in": "query",
+            "required": false,
+            "description": "Maximum completed300m, inclusive.",
+            "schema": {
+              "type": "integer"
+            }
+          },
+          {
+            "name": "sort",
+            "in": "query",
+            "required": false,
+            "description": "Sort field, with a leading - for descending order. One of: metroId, metro, country, completed150m, completed200m, completed300m, published150m, locatedWithCoordinates150m, unlocated150m. Default: -completed150m. Empty values sort last.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "required": false,
+            "description": "Items per page, 1–500. Default 50.",
+            "schema": {
+              "type": "integer"
+            }
+          },
+          {
+            "name": "offset",
+            "in": "query",
+            "required": false,
+            "description": "Number of matching items to skip. Default 0.",
+            "schema": {
+              "type": "integer"
+            }
+          },
+          {
+            "name": "format",
+            "in": "query",
+            "required": false,
+            "description": "json (default) or csv.",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "json",
+                "csv"
+              ]
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Matching items, with the exact total before paging. X-Total-Count repeats the total; Link gives next and prev pages.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "data": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "metroId": {
+                            "type": "string",
+                            "description": "Metro id, as in /api/v1/metros."
+                          },
+                          "metro": {
+                            "type": "string",
+                            "description": "Metro name."
+                          },
+                          "country": {
+                            "type": "string",
+                            "description": "Country of the metro."
+                          },
+                          "completed150m": {
+                            "type": "integer",
+                            "description": "Completed buildings of 150 m or more counted for the metro (the scored figure)."
+                          },
+                          "completed200m": {
+                            "type": "integer",
+                            "description": "Of 200 m or more."
+                          },
+                          "completed300m": {
+                            "type": "integer",
+                            "description": "Of 300 m or more (supertall)."
+                          },
+                          "published150m": {
+                            "type": [
+                              "integer",
+                              "null"
+                            ],
+                            "description": "Completed 150 m+ buildings in the CTBUH city entries used, inside or outside the boundary. Null where no entry lies wholly inside the metro (see note)."
+                          },
+                          "locatedWithCoordinates150m": {
+                            "type": "integer",
+                            "description": "Of the scored 150 m+ count, buildings whose coordinates fall inside the boundary."
+                          },
+                          "unlocated150m": {
+                            "type": "integer",
+                            "description": "Of the scored 150 m+ count, catalogued buildings without coordinates, assigned through a city entry that lies wholly inside the metro."
+                          },
+                          "cityEntries": {
+                            "type": [
+                              "string",
+                              "null"
+                            ],
+                            "description": "CTBUH city entries used, separated by semicolons."
+                          },
+                          "note": {
+                            "type": [
+                              "string",
+                              "null"
+                            ],
+                            "description": "How the metro was counted where it differs from the city entries."
+                          }
+                        },
+                        "additionalProperties": true
+                      }
+                    },
+                    "meta": {
+                      "type": "object",
+                      "properties": {
+                        "total": {
+                          "type": "integer",
+                          "description": "Exact number of matching items."
+                        },
+                        "count": {
+                          "type": "integer"
+                        },
+                        "limit": {
+                          "type": "integer"
+                        },
+                        "offset": {
+                          "type": "integer"
+                        },
+                        "sort": {
+                          "type": "string"
+                        },
+                        "filters": {
+                          "type": "object"
+                        },
+                        "next": {
+                          "type": [
+                            "string",
+                            "null"
+                          ]
+                        },
+                        "previous": {
+                          "type": [
+                            "string",
+                            "null"
+                          ]
+                        }
+                      }
+                    },
+                    "attribution": {
+                      "type": "object",
+                      "description": "Who published the data, how to cite it and the terms of use.",
+                      "properties": {
+                        "publisher": {
+                          "type": "string"
+                        },
+                        "dataset": {
+                          "type": "string"
+                        },
+                        "version": {
+                          "type": "string"
+                        },
+                        "asOf": {
+                          "type": "string"
+                        },
+                        "citation": {
+                          "type": "string"
+                        },
+                        "terms": {
+                          "type": "string"
+                        },
+                        "termsUrl": {
+                          "type": "string"
+                        },
+                        "sources": {
+                          "type": "string"
+                        },
+                        "methodology": {
+                          "type": "string"
+                        }
+                      }
+                    },
+                    "links": {
+                      "type": "object"
+                    }
+                  }
+                }
+              },
+              "text/csv": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid parameter. The body names it and lists what is accepted.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "error": {
+                      "type": "string"
+                    },
+                    "docs": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "error"
+                  ]
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Not found.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "error": {
+                      "type": "string"
+                    },
+                    "docs": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "error"
+                  ]
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/skyline/{id}": {
+      "get": {
+        "operationId": "get_skyline",
+        "summary": "One skyline item by metroId",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "description": "The item’s metroId.",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "The item.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "data": {
+                      "type": "object",
+                      "properties": {
+                        "metroId": {
+                          "type": "string",
+                          "description": "Metro id, as in /api/v1/metros."
+                        },
+                        "metro": {
+                          "type": "string",
+                          "description": "Metro name."
+                        },
+                        "country": {
+                          "type": "string",
+                          "description": "Country of the metro."
+                        },
+                        "completed150m": {
+                          "type": "integer",
+                          "description": "Completed buildings of 150 m or more counted for the metro (the scored figure)."
+                        },
+                        "completed200m": {
+                          "type": "integer",
+                          "description": "Of 200 m or more."
+                        },
+                        "completed300m": {
+                          "type": "integer",
+                          "description": "Of 300 m or more (supertall)."
+                        },
+                        "published150m": {
+                          "type": [
+                            "integer",
+                            "null"
+                          ],
+                          "description": "Completed 150 m+ buildings in the CTBUH city entries used, inside or outside the boundary. Null where no entry lies wholly inside the metro (see note)."
+                        },
+                        "locatedWithCoordinates150m": {
+                          "type": "integer",
+                          "description": "Of the scored 150 m+ count, buildings whose coordinates fall inside the boundary."
+                        },
+                        "unlocated150m": {
+                          "type": "integer",
+                          "description": "Of the scored 150 m+ count, catalogued buildings without coordinates, assigned through a city entry that lies wholly inside the metro."
+                        },
+                        "cityEntries": {
+                          "type": [
+                            "string",
+                            "null"
+                          ],
+                          "description": "CTBUH city entries used, separated by semicolons."
+                        },
+                        "note": {
+                          "type": [
+                            "string",
+                            "null"
+                          ],
+                          "description": "How the metro was counted where it differs from the city entries."
+                        }
+                      },
+                      "additionalProperties": true
+                    },
+                    "attribution": {
+                      "type": "object",
+                      "description": "Who published the data, how to cite it and the terms of use.",
+                      "properties": {
+                        "publisher": {
+                          "type": "string"
+                        },
+                        "dataset": {
+                          "type": "string"
+                        },
+                        "version": {
+                          "type": "string"
+                        },
+                        "asOf": {
+                          "type": "string"
+                        },
+                        "citation": {
+                          "type": "string"
+                        },
+                        "terms": {
+                          "type": "string"
+                        },
+                        "termsUrl": {
+                          "type": "string"
+                        },
+                        "sources": {
+                          "type": "string"
+                        },
+                        "methodology": {
+                          "type": "string"
+                        }
+                      }
+                    },
+                    "links": {
+                      "type": "object"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid parameter. The body names it and lists what is accepted.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "error": {
+                      "type": "string"
+                    },
+                    "docs": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "error"
+                  ]
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Not found.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "error": {
+                      "type": "string"
+                    },
+                    "docs": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "error"
+                  ]
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/sources": {
+      "get": {
+        "operationId": "list_sources",
+        "summary": "Every cited observation behind the index",
+        "description": "One row per source observation: the measure, its value, the publisher and URL, period, geography, locator, the collection procedure and the date it was checked. Use it to attribute any figure to its original publisher.",
+        "parameters": [
+          {
+            "name": "q",
+            "in": "query",
+            "required": false,
+            "description": "Free-text search, case- and accent-insensitive. Every word must appear in metro, country, fieldLabel, measure, value, publisher, locator.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "metroId",
+            "in": "query",
+            "required": false,
+            "description": "Exact match on metroId. Separate several values with commas to match any of them.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "metro",
+            "in": "query",
+            "required": false,
+            "description": "Exact match on metro. Separate several values with commas to match any of them.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "country",
+            "in": "query",
+            "required": false,
+            "description": "Exact match on country. Separate several values with commas to match any of them.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "field",
+            "in": "query",
+            "required": false,
+            "description": "Exact match on field. Separate several values with commas to match any of them.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "fieldLabel",
+            "in": "query",
+            "required": false,
+            "description": "Exact match on fieldLabel. Separate several values with commas to match any of them.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "publisher",
+            "in": "query",
+            "required": false,
+            "description": "Exact match on publisher. Separate several values with commas to match any of them.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "sourceType",
+            "in": "query",
+            "required": false,
+            "description": "Exact match on sourceType. Separate several values with commas to match any of them.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "checkedOn",
+            "in": "query",
+            "required": false,
+            "description": "Exact match on checkedOn. Separate several values with commas to match any of them.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "sort",
+            "in": "query",
+            "required": false,
+            "description": "Sort field, with a leading - for descending order. One of: id, metroId, metro, country, field, fieldLabel, publisher, sourceType, checkedOn. Default: id. Empty values sort last.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "required": false,
+            "description": "Items per page, 1–500. Default 50.",
+            "schema": {
+              "type": "integer"
+            }
+          },
+          {
+            "name": "offset",
+            "in": "query",
+            "required": false,
+            "description": "Number of matching items to skip. Default 0.",
+            "schema": {
+              "type": "integer"
+            }
+          },
+          {
+            "name": "format",
+            "in": "query",
+            "required": false,
+            "description": "json (default) or csv.",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "json",
+                "csv"
+              ]
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Matching items, with the exact total before paging. X-Total-Count repeats the total; Link gives next and prev pages.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "data": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "id": {
+                            "type": "string",
+                            "description": "Stable id: metro, field and position."
+                          },
+                          "metroId": {
+                            "type": "string",
+                            "description": "Metro id, as in /api/v1/metros."
+                          },
+                          "metro": {
+                            "type": "string",
+                            "description": "Metro name."
+                          },
+                          "country": {
+                            "type": "string",
+                            "description": "Country of the metro."
+                          },
+                          "field": {
+                            "type": "string",
+                            "description": "Register field the observation supports."
+                          },
+                          "fieldLabel": {
+                            "type": "string",
+                            "description": "Readable field name."
+                          },
+                          "measure": {
+                            "type": "string",
+                            "description": "What was measured."
+                          },
+                          "value": {
+                            "type": "string",
+                            "description": "Value as published, or a number."
+                          },
+                          "unit": {
+                            "type": [
+                              "string",
+                              "null"
+                            ],
+                            "description": "Unit, where one applies."
+                          },
+                          "publisher": {
+                            "type": "string",
+                            "description": "Original publisher."
+                          },
+                          "url": {
+                            "type": "string",
+                            "description": "Source URL."
+                          },
+                          "sourceType": {
+                            "type": [
+                              "string",
+                              "null"
+                            ],
+                            "description": "Source type, one of the keys of sourceTypes in /api/v1/methodology."
+                          },
+                          "period": {
+                            "type": [
+                              "string",
+                              "null"
+                            ],
+                            "description": "Period the figure covers."
+                          },
+                          "geography": {
+                            "type": [
+                              "string",
+                              "null"
+                            ],
+                            "description": "Geography the figure covers."
+                          },
+                          "locator": {
+                            "type": [
+                              "string",
+                              "null"
+                            ],
+                            "description": "Where in the source the figure appears."
+                          },
+                          "procedure": {
+                            "type": [
+                              "string",
+                              "null"
+                            ],
+                            "description": "Collection steps."
+                          },
+                          "checkedOn": {
+                            "type": [
+                              "string",
+                              "null"
+                            ],
+                            "description": "Date checked, YYYY-MM-DD."
+                          }
+                        },
+                        "additionalProperties": true
+                      }
+                    },
+                    "meta": {
+                      "type": "object",
+                      "properties": {
+                        "total": {
+                          "type": "integer",
+                          "description": "Exact number of matching items."
+                        },
+                        "count": {
+                          "type": "integer"
+                        },
+                        "limit": {
+                          "type": "integer"
+                        },
+                        "offset": {
+                          "type": "integer"
+                        },
+                        "sort": {
+                          "type": "string"
+                        },
+                        "filters": {
+                          "type": "object"
+                        },
+                        "next": {
+                          "type": [
+                            "string",
+                            "null"
+                          ]
+                        },
+                        "previous": {
+                          "type": [
+                            "string",
+                            "null"
+                          ]
+                        }
+                      }
+                    },
+                    "attribution": {
+                      "type": "object",
+                      "description": "Who published the data, how to cite it and the terms of use.",
+                      "properties": {
+                        "publisher": {
+                          "type": "string"
+                        },
+                        "dataset": {
+                          "type": "string"
+                        },
+                        "version": {
+                          "type": "string"
+                        },
+                        "asOf": {
+                          "type": "string"
+                        },
+                        "citation": {
+                          "type": "string"
+                        },
+                        "terms": {
+                          "type": "string"
+                        },
+                        "termsUrl": {
+                          "type": "string"
+                        },
+                        "sources": {
+                          "type": "string"
+                        },
+                        "methodology": {
+                          "type": "string"
+                        }
+                      }
+                    },
+                    "links": {
+                      "type": "object"
+                    }
+                  }
+                }
+              },
+              "text/csv": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid parameter. The body names it and lists what is accepted.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "error": {
+                      "type": "string"
+                    },
+                    "docs": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "error"
+                  ]
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Not found.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "error": {
+                      "type": "string"
+                    },
+                    "docs": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "error"
+                  ]
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/sources/{id}": {
+      "get": {
+        "operationId": "get_sources",
+        "summary": "One sources item by id",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "description": "The item’s id.",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "The item.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "data": {
+                      "type": "object",
+                      "properties": {
+                        "id": {
+                          "type": "string",
+                          "description": "Stable id: metro, field and position."
+                        },
+                        "metroId": {
+                          "type": "string",
+                          "description": "Metro id, as in /api/v1/metros."
+                        },
+                        "metro": {
+                          "type": "string",
+                          "description": "Metro name."
+                        },
+                        "country": {
+                          "type": "string",
+                          "description": "Country of the metro."
+                        },
+                        "field": {
+                          "type": "string",
+                          "description": "Register field the observation supports."
+                        },
+                        "fieldLabel": {
+                          "type": "string",
+                          "description": "Readable field name."
+                        },
+                        "measure": {
+                          "type": "string",
+                          "description": "What was measured."
+                        },
+                        "value": {
+                          "type": "string",
+                          "description": "Value as published, or a number."
+                        },
+                        "unit": {
+                          "type": [
+                            "string",
+                            "null"
+                          ],
+                          "description": "Unit, where one applies."
+                        },
+                        "publisher": {
+                          "type": "string",
+                          "description": "Original publisher."
+                        },
+                        "url": {
+                          "type": "string",
+                          "description": "Source URL."
+                        },
+                        "sourceType": {
+                          "type": [
+                            "string",
+                            "null"
+                          ],
+                          "description": "Source type, one of the keys of sourceTypes in /api/v1/methodology."
+                        },
+                        "period": {
+                          "type": [
+                            "string",
+                            "null"
+                          ],
+                          "description": "Period the figure covers."
+                        },
+                        "geography": {
+                          "type": [
+                            "string",
+                            "null"
+                          ],
+                          "description": "Geography the figure covers."
+                        },
+                        "locator": {
+                          "type": [
+                            "string",
+                            "null"
+                          ],
+                          "description": "Where in the source the figure appears."
+                        },
+                        "procedure": {
+                          "type": [
+                            "string",
+                            "null"
+                          ],
+                          "description": "Collection steps."
+                        },
+                        "checkedOn": {
+                          "type": [
+                            "string",
+                            "null"
+                          ],
+                          "description": "Date checked, YYYY-MM-DD."
+                        }
+                      },
+                      "additionalProperties": true
+                    },
+                    "attribution": {
+                      "type": "object",
+                      "description": "Who published the data, how to cite it and the terms of use.",
+                      "properties": {
+                        "publisher": {
+                          "type": "string"
+                        },
+                        "dataset": {
+                          "type": "string"
+                        },
+                        "version": {
+                          "type": "string"
+                        },
+                        "asOf": {
+                          "type": "string"
+                        },
+                        "citation": {
+                          "type": "string"
+                        },
+                        "terms": {
+                          "type": "string"
+                        },
+                        "termsUrl": {
+                          "type": "string"
+                        },
+                        "sources": {
+                          "type": "string"
+                        },
+                        "methodology": {
+                          "type": "string"
+                        }
+                      }
+                    },
+                    "links": {
+                      "type": "object"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid parameter. The body names it and lists what is accepted.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "error": {
+                      "type": "string"
+                    },
+                    "docs": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "error"
+                  ]
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Not found.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "error": {
+                      "type": "string"
+                    },
+                    "docs": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "error"
+                  ]
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1": {
+      "get": {
+        "operationId": "index",
+        "summary": "Index of endpoints, with the current attribution.",
+        "description": "Index of endpoints, with the current attribution.",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid parameter. The body names it and lists what is accepted.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "error": {
+                      "type": "string"
+                    },
+                    "docs": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "error"
+                  ]
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Not found.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "error": {
+                      "type": "string"
+                    },
+                    "docs": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "error"
+                  ]
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/stats": {
+      "get": {
+        "operationId": "stats",
+        "summary": "Counts: metros, scored metros, observations, publishers, source types, brands, hotels and buildings.",
+        "description": "Counts: metros, scored metros, observations, publishers, source types, brands, hotels and buildings.",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid parameter. The body names it and lists what is accepted.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "error": {
+                      "type": "string"
+                    },
+                    "docs": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "error"
+                  ]
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Not found.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "error": {
+                      "type": "string"
+                    },
+                    "docs": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "error"
+                  ]
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/methodology": {
+      "get": {
+        "operationId": "methodology",
+        "summary": "Model version, cohort and eligibility rules, categories and components with weights and scoring rules, source types.",
+        "description": "Model version, cohort and eligibility rules, categories and components with weights and scoring rules, source types.",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid parameter. The body names it and lists what is accepted.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "error": {
+                      "type": "string"
+                    },
+                    "docs": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "error"
+                  ]
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Not found.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "error": {
+                      "type": "string"
+                    },
+                    "docs": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "error"
+                  ]
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/cities": {
+      "get": {
+        "operationId": "cities",
+        "summary": "Alias of /api/v1/metros, with the same parameters.",
+        "description": "Alias of /api/v1/metros, with the same parameters.",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid parameter. The body names it and lists what is accepted.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "error": {
+                      "type": "string"
+                    },
+                    "docs": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "error"
+                  ]
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Not found.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "error": {
+                      "type": "string"
+                    },
+                    "docs": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "error"
+                  ]
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
