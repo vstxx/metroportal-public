@@ -1,6 +1,6 @@
 {
   "title": "Image credits",
-  "note": "Every image here is from Wikimedia Commons under a free licence, checked against Commons on verifiedOn. Credit the author and licence as listed when you reuse one.",
+  "note": "Every image here is from Wikimedia Commons under a free licence, checked against Commons when this version was published (images.verifiedOn in manifest.json). Credit the author and licence as listed when you reuse one.",
   "records": 388,
   "excluded": {
     "entry not in the live catalogue": 36,
@@ -19,7 +19,6 @@
       "licence": "CC0",
       "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
       "source": "https://commons.wikimedia.org/wiki/File:Merdeka_Tower_20241022_-_full_3.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -31,7 +30,6 @@
       "licence": "CC0",
       "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
       "source": "https://commons.wikimedia.org/wiki/File:20191114_Shanghai_Tower-6.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -43,7 +41,6 @@
       "licence": "CC0",
       "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
       "source": "https://commons.wikimedia.org/wiki/File:Shanghai_tower_2021_summer.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -55,7 +52,6 @@
       "licence": "CC BY 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Shanghai_Tower_BW.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -67,7 +63,6 @@
       "licence": "CC BY-SA 3.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
       "source": "https://commons.wikimedia.org/wiki/File:Abraj-al-Bait-Towers.JPG",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -79,7 +74,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Abraj_Al_Bait_Tower_2017.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -91,7 +85,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:PING_AN_FINANCE_CENTER,_SHENZHEN_(15).jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -103,7 +96,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Pingan_International_Finance_Center2020.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -115,7 +107,6 @@
       "licence": "CC0",
       "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
       "source": "https://commons.wikimedia.org/wiki/File:Seoul_Skyline_Night_2018.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -127,7 +118,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Lotte_World_day_view_2.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -139,7 +129,6 @@
       "licence": "CC BY 2.0",
       "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
       "source": "https://commons.wikimedia.org/wiki/File:Lotte_World_Tower_(22074455581).jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -151,7 +140,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:One_World_Trade_Center_at_blue_hour,_New_York_City.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -163,7 +151,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:One_World_Trade_Center_from_New_York_Harbor,_New_York_City.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -175,7 +162,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:One_WTC_NY1.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -187,7 +173,6 @@
       "licence": "CC BY 2.0",
       "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
       "source": "https://commons.wikimedia.org/wiki/File:Guangzhou_Twin_Towers_CTF(cropped).jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -199,7 +184,6 @@
       "licence": "CC BY-SA 3.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
       "source": "https://commons.wikimedia.org/wiki/File:Canton_CTF_Finance_Center_(UNDER_CONSTRUCTION).jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -211,7 +195,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Tianjin_CTF_Finance_Centre,_24_of_24_(4to3).jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -223,7 +206,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:%E5%A4%A9%E6%B4%A5%E5%91%A8%E5%A4%A7%E7%A6%8F%E9%87%91%E8%9E%8D%E4%B8%AD%E5%BF%83%E5%8C%971.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -235,7 +217,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:China_Zun_in_2020_(cropped).jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -247,7 +228,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:China_Zun_tillsammans_med_Samsung_China_Headquarters_B._(januari_2019).jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -259,7 +239,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Taipei_101_in_2019.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -271,7 +250,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Taipei_101_(from_ground_level).jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -283,7 +261,6 @@
       "licence": "CC BY-SA 3.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
       "source": "https://commons.wikimedia.org/wiki/File:Shanghai_World_Financial_Center_Far.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -295,7 +272,6 @@
       "licence": "CC BY-SA 3.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
       "source": "https://commons.wikimedia.org/wiki/File:Shanghai_World_Financial_Center_at_night_04.JPG",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -307,7 +283,6 @@
       "licence": "CC0",
       "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
       "source": "https://commons.wikimedia.org/wiki/File:%E4%B8%8A%E6%B5%B7%E5%9B%BD%E9%99%85%E9%87%91%E8%9E%8D%E4%B8%AD%E5%BF%83.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -319,7 +294,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:International_Commerce_Centre_in_201008(9to16).jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -331,7 +305,6 @@
       "licence": "CC BY 3.0",
       "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
       "source": "https://commons.wikimedia.org/wiki/File:International_Commerce_Centre_201408.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -343,7 +316,6 @@
       "licence": "CC BY-SA 3.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
       "source": "https://commons.wikimedia.org/wiki/File:International_Commerce_Centre_201010.JPG",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -355,7 +327,6 @@
       "licence": "CC BY 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Central_Park_Tower_September_2024_005.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -367,7 +338,6 @@
       "licence": "CC BY 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Central_Park_Tower_2025_005.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -379,7 +349,6 @@
       "licence": "CC BY-SA 3.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
       "source": "https://commons.wikimedia.org/wiki/File:Central_Park_Tower_April_2021.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -391,7 +360,6 @@
       "licence": "CC BY 2.0",
       "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
       "source": "https://commons.wikimedia.org/wiki/File:Gazprom_tower_(Lakhta_Center)_St_Petersburg._Russia.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -403,7 +371,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Saint_Petersburg_Lakhta_center.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -415,7 +382,6 @@
       "licence": "Public domain",
       "licenceUrl": null,
       "source": "https://commons.wikimedia.org/wiki/File:T%C3%B2a_nh%C3%A0_Landmark_81_(52353066123).jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -427,7 +393,6 @@
       "licence": "CC0",
       "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
       "source": "https://commons.wikimedia.org/wiki/File:Landmark_81_(1).jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -439,7 +404,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:The_Landmark_81_at_night.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -451,7 +415,6 @@
       "licence": "CC0",
       "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
       "source": "https://commons.wikimedia.org/wiki/File:The_Exchange_106_20241022_-_full.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -463,7 +426,6 @@
       "licence": "CC0",
       "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
       "source": "https://commons.wikimedia.org/wiki/File:The_Exchange_106_20241022_-_top.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -475,7 +437,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Petronas_Twin_Towers_(230715-1406).jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -487,7 +448,6 @@
       "licence": "CC BY 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Petronas_Towers_at_night,_Kuala_Lumpur,_20250818_1956_1610.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -499,7 +459,6 @@
       "licence": "CC0",
       "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
       "source": "https://commons.wikimedia.org/wiki/File:Menara_Berkembar_Petronas,_Kuala_Lumpur,_Malaysia_(Unsplash).jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -511,7 +470,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Petronas_Towers_bei_Nacht.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -523,7 +481,6 @@
       "licence": "CC BY 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Petronas_Towers_at_night,_Kuala_Lumpur,_20250818_1956_1610.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -535,7 +492,6 @@
       "licence": "CC BY 2.0",
       "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
       "source": "https://commons.wikimedia.org/wiki/File:Zifeng_Tower_from_City_Wall_(cropped).jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -547,7 +503,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Zifeng_Tower_seen_from_Nanjing_Drum_Tower.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -559,7 +514,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Willis_Tower,_1998,_Chicago,_IL.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -571,7 +525,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Willis_Tower_July_2019.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -583,7 +536,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Guangzhou_International_Finance_Center.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -595,7 +547,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:%E5%B9%BF%E5%B7%9E%E5%8F%8C%E5%AD%90%E5%A1%94%E8%A5%BF%E5%A1%94%E5%B9%BF%E5%B7%9E%E5%9B%BD%E9%99%85%E9%87%91%E8%9E%8D%E4%B8%AD%E5%BF%83.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -607,7 +558,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:05_23_2022_Supertall_Building_111_West_57th_Street_from_Roof_NYC.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -619,7 +569,6 @@
       "licence": "CC BY 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:111_West_57th_Street_002.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -631,7 +580,6 @@
       "licence": "CC BY 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:One_Vanderbilt_010.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -643,7 +591,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:One_Vanderbilt_from_Empire_State_Building.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -655,7 +602,6 @@
       "licence": "CC0",
       "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
       "source": "https://commons.wikimedia.org/wiki/File:Shanghai_Jin_Mao_Tower_5166298.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -667,7 +613,6 @@
       "licence": "CC BY-SA 3.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
       "source": "https://commons.wikimedia.org/wiki/File:Tower_pudong_shanghai_jinmao_tower(cropped).jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -679,7 +624,6 @@
       "licence": "CC BY 2.0",
       "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
       "source": "https://commons.wikimedia.org/wiki/File:2012_Kuwait_8016481265.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -691,7 +635,6 @@
       "licence": "CC BY 2.0",
       "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
       "source": "https://commons.wikimedia.org/wiki/File:Remote_view_of_night_in_Kuwait_City.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -703,7 +646,6 @@
       "licence": "CC BY-SA 3.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
       "source": "https://commons.wikimedia.org/wiki/File:IFC_Hong_Kong_at_night.JPG",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -715,7 +657,6 @@
       "licence": "CC BY 2.0",
       "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
       "source": "https://commons.wikimedia.org/wiki/File:Glass_and_Steel_(HONG_KONG-ARCHITECTURE)_VII_(1276237905).jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -727,7 +668,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:LCT_From_Dongbaek_Island_2020.01.04.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -739,7 +679,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Haeundae_Beach_20200522_005.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -751,7 +690,6 @@
       "licence": "Public domain",
       "licenceUrl": null,
       "source": "https://commons.wikimedia.org/wiki/File:Gz_CITIC_Plaza_20090327.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -763,7 +701,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:CITIC_Plaza_20240211-02.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -775,7 +712,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Hudson_Yards_from_Hudson_Commons_(95131p).jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -787,7 +723,6 @@
       "licence": "CC BY 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:30_Hudson_Yards_November_2024.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -799,7 +734,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:PIF_Tower_Riyadh_2024.jpeg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -811,7 +745,6 @@
       "licence": "CC0",
       "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
       "source": "https://commons.wikimedia.org/wiki/File:KAFD_48.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -823,7 +756,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Kompleks_Thamrin_Nine.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -835,7 +767,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:DJI_0415_-_Jakarta.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -847,7 +778,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Abu_Dhabi_skyline_-_corniche_3.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -859,7 +789,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:The_Empire_State_Building_(5).jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -871,7 +800,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:View_of_Empire_State_Building_from_Rockefeller_Center_New_York_City_dllu.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -883,7 +811,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Federation_Tower_in_July_2016.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -895,7 +822,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:%D0%91%D0%B0%D1%88%D0%BD%D1%8F_%D1%84%D0%B5%D0%B4%D0%B5%D1%80%D0%B0%D1%86%D0%B8%D1%8F_2018.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -907,7 +833,6 @@
       "licence": "CC BY-SA 2.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
       "source": "https://commons.wikimedia.org/wiki/File:Bank_of_China_Tower_in_Hong_Kong.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -919,7 +844,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:HK_Bank_of_China_Tower_2008_(2).jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -931,7 +855,6 @@
       "licence": "Public domain",
       "licenceUrl": null,
       "source": "https://commons.wikimedia.org/wiki/File:The_St._Regis_Chicago.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -943,7 +866,6 @@
       "licence": "CC0",
       "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
       "source": "https://commons.wikimedia.org/wiki/File:St._Regis_Chicago_from_the_Northeast.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -955,7 +877,6 @@
       "licence": "CC BY 3.0",
       "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
       "source": "https://commons.wikimedia.org/wiki/File:Emirates_Towers_-_panoramio.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -967,7 +888,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Emirates_Towers_Shk_Zayed_Road.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -979,7 +899,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Finans_Merkezi.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -991,7 +910,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:IFM_skyline.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -1003,7 +921,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Tuntex_Sky_Tower_20150131.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -1015,7 +932,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Kaohsiung_Tuntex_Sky_Tower_18.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -1027,7 +943,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Aon_Center_in_Chicago_May_2016.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -1039,7 +954,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Aon_Center_Chicago_2015.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -1051,7 +965,6 @@
       "licence": "CC0",
       "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
       "source": "https://commons.wikimedia.org/wiki/File:Azabudai_Hills_Mori_JP_Tower_on_opening_day,_seen_from_Roppongi_Hills.png",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -1063,7 +976,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:2024_Azabudai_Hills_Mori_JP_Tower_(2).jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -1075,7 +987,6 @@
       "licence": "CC0",
       "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
       "source": "https://commons.wikimedia.org/wiki/File:2025_Warszawa_Varso_Tower,_1.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -1087,7 +998,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Varso_05.2022.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -1099,7 +1009,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:The_Shard_at_sunset_2017_(cropped).jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -1111,7 +1020,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:The_Shard_from_Tooley_Street,_Southwark_1.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -1123,7 +1031,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Chrysler_Building_NYC-20090519-RM-094845.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -1135,7 +1042,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Chrysler_Building_At_Night.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -1147,7 +1053,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Roppongi_Hills_Mori_Tower_at_night_20131225a.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -1159,7 +1064,6 @@
       "licence": "CC BY-SA 3.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
       "source": "https://commons.wikimedia.org/wiki/File:Roppongi-Mori-Tower-01.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -1171,7 +1075,6 @@
       "licence": "CC0",
       "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
       "source": "https://commons.wikimedia.org/wiki/File:May_2025,_Toranomon_Hills_(23449).jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -1183,7 +1086,6 @@
       "licence": "CC0",
       "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
       "source": "https://commons.wikimedia.org/wiki/File:Toranomon_Hills_Station_Tower.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -1195,7 +1097,6 @@
       "licence": "CC BY-SA 3.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
       "source": "https://commons.wikimedia.org/wiki/File:Ark_Hills_Tokyo_from_Tokyo_Tower.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -1207,7 +1108,6 @@
       "licence": "CC BY-SA 3.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
       "source": "https://commons.wikimedia.org/wiki/File:Ark-Hills-Front-Tower-01.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -1219,7 +1119,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Atago_Green_Hills_Mori_Tower.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -1231,7 +1130,6 @@
       "licence": "CC BY-SA 3.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
       "source": "https://commons.wikimedia.org/wiki/File:Atago_Green_Hills_from_street.JPG",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -1243,7 +1141,6 @@
       "licence": "CC BY-SA 3.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
       "source": "https://commons.wikimedia.org/wiki/File:Omotesando_Hills_inside.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -1255,7 +1152,6 @@
       "licence": "CC BY-SA 3.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
       "source": "https://commons.wikimedia.org/wiki/File:Omotesando_Hills_2012.JPG",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -1267,7 +1163,6 @@
       "licence": "CC BY-SA 3.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
       "source": "https://commons.wikimedia.org/wiki/File:Motoazabu_Hills_Forest_Tower.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -1279,7 +1174,6 @@
       "licence": "CC BY-SA 3.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
       "source": "https://commons.wikimedia.org/wiki/File:Motoazabu_Hills.JPG",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -1291,7 +1185,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Laforet_Harajuku_2024_(2).jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -1303,7 +1196,6 @@
       "licence": "CC BY-SA 3.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
       "source": "https://commons.wikimedia.org/wiki/File:Laforet-Harajuku-Tokyo-02.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -1315,7 +1207,6 @@
       "licence": "CC BY 3.0",
       "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
       "source": "https://commons.wikimedia.org/wiki/File:Two_Pacific_Place_Hong_Kong.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -1327,7 +1218,6 @@
       "licence": "CC BY 3.0",
       "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
       "source": "https://commons.wikimedia.org/wiki/File:HK_Pacific_Place_201207.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -1339,7 +1229,6 @@
       "licence": "CC BY 3.0",
       "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
       "source": "https://commons.wikimedia.org/wiki/File:Cityplaza_One_2009.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -1351,7 +1240,6 @@
       "licence": "CC BY 3.0",
       "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
       "source": "https://commons.wikimedia.org/wiki/File:Cityplaza_Phase_1_Atrium_201401.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -1363,7 +1251,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Taikoo_Li_Sanlitun_South_(20200808170437).jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -1375,7 +1262,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Central_square_of_Taikoo_Li_Sanlitun_South_(20200808171717).jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -1387,7 +1273,6 @@
       "licence": "CC BY-SA 2.5",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.5",
       "source": "https://commons.wikimedia.org/wiki/File:Shimen_Road.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -1399,7 +1284,6 @@
       "licence": "CC BY-SA 2.5",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.5",
       "source": "https://commons.wikimedia.org/wiki/File:Starbucks_Reserve_Roastery_Shanghai_1F_Symphony_Pipes.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -1411,7 +1295,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Taikoo_Li_Qiantan.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -1423,7 +1306,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Qiantan_Taikoo_Li_1.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -1435,7 +1317,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:TAIKOO_HUI,_GUANGZHOU_(24).jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -1447,7 +1328,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:TAIKOO_HUI,_GUANGZHOU_(31).jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -1459,7 +1339,6 @@
       "licence": "CC BY-SA 2.5",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.5",
       "source": "https://commons.wikimedia.org/wiki/File:Sino-Ocean_Taikoo_Li_Chengdu.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -1471,7 +1350,6 @@
       "licence": "CC0",
       "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
       "source": "https://commons.wikimedia.org/wiki/File:Sino-Ocean_Taikoo_Li_Chengdu_6.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -1483,7 +1361,6 @@
       "licence": "CC BY 2.0",
       "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
       "source": "https://commons.wikimedia.org/wiki/File:Brickell_City_Centre_escalators_November_2023.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -1495,7 +1372,6 @@
       "licence": "CC BY 2.0",
       "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
       "source": "https://commons.wikimedia.org/wiki/File:The_Henry,_Brickell_City_Centre,_Miami,_Sept_2023.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -1507,7 +1383,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:London_-_New_Change_-_One_New_Change_2010_by_Jean_Nouvel_-_View_East_%26_Up_on_the_Elevators.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -1519,7 +1394,6 @@
       "licence": "CC BY-SA 3.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
       "source": "https://commons.wikimedia.org/wiki/File:One_New_Change,_City_of_London.JPG",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -1531,7 +1405,6 @@
       "licence": "CC BY-SA 2.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
       "source": "https://commons.wikimedia.org/wiki/File:London_,_Westminster_-_Cardinal_Place_-_geograph.org.uk_-_1739907.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -1543,7 +1416,6 @@
       "licence": "CC BY-SA 2.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
       "source": "https://commons.wikimedia.org/wiki/File:Cardinal_Place,_Victoria_Street,_London_-_geograph.org.uk_-_1479761.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -1555,7 +1427,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:New_Street_Square,_London_903.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -1567,7 +1438,6 @@
       "licence": "CC BY 2.0",
       "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
       "source": "https://commons.wikimedia.org/wiki/File:New_Street_Square,_London,_EC4_(3333753922).jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -1579,7 +1449,6 @@
       "licence": "CC BY 3.0",
       "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
       "source": "https://commons.wikimedia.org/wiki/File:Bluewater_exterior.JPG",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -1591,7 +1460,6 @@
       "licence": "CC BY-SA 2.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
       "source": "https://commons.wikimedia.org/wiki/File:%27Thames_Walk%27,_Bluewater_Shopping_Centre,_Dartford,_Kent_-_geograph.org.uk_-_33406.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -1603,7 +1471,6 @@
       "licence": "CC BY-SA 2.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
       "source": "https://commons.wikimedia.org/wiki/File:Leiden_Square_in_winter_-_geograph.org.uk_-_6711665.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -1615,7 +1482,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Westgate_shopping_centre,_Oxford,_October_2022.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -1627,7 +1493,6 @@
       "licence": "CC BY-SA 2.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
       "source": "https://commons.wikimedia.org/wiki/File:Crown_Building_New_York.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -1639,7 +1504,6 @@
       "licence": "CC0",
       "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
       "source": "https://commons.wikimedia.org/wiki/File:Top_of_the_Crown_Building_in_front_of_712_Fifth_Avenue,_New_York,_2007.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -1651,7 +1515,6 @@
       "licence": "CC BY-SA 3.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
       "source": "https://commons.wikimedia.org/wiki/File:Otemachi_1-6.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -1663,7 +1526,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Anantara_Siam_Bangkok_Hotel_bell.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -1675,7 +1537,6 @@
       "licence": "CC0",
       "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
       "source": "https://commons.wikimedia.org/wiki/File:Andaz_Delhi.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -1687,7 +1548,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Andaz_and_Mondrian_towers,_Conjunto_Aristos,_October_2026.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -1699,7 +1559,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Andaz_and_Mondrian_towers_at_sunset,_Conjunto_Aristos,_October_2026.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -1711,7 +1570,6 @@
       "licence": "CC BY 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Andaz_One_Bangkok_(2024-10-26)_-_img_03.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -1723,7 +1581,6 @@
       "licence": "CC BY 2.0",
       "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
       "source": "https://commons.wikimedia.org/wiki/File:Andaz_Tavern,_Toranomon_Hills_-_Jun_22,_2014.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -1735,7 +1592,6 @@
       "licence": "CC BY-SA 3.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
       "source": "https://commons.wikimedia.org/wiki/File:Hotel_entrance_of_Andars_Toranomon,_Tokyo_-_panoramio.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -1747,7 +1603,6 @@
       "licence": "CC BY-SA 3.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
       "source": "https://commons.wikimedia.org/wiki/File:Andaz_WestHollywood2.JPG",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -1759,7 +1614,6 @@
       "licence": "CC BY-SA 2.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
       "source": "https://commons.wikimedia.org/wiki/File:Facade_of_Andaz_West_Hollywood_-_Former_Riot_Hyatt_-_Hollywood_-_California_-_USA_(46289028985).jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -1771,7 +1625,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Thai_Wah_%26_Banyan_Tree_Bangkok_2021_%E0%B9%84%E0%B8%97%E0%B8%A2%E0%B8%A7%E0%B8%B2_%E0%B8%9A%E0%B8%B1%E0%B8%99%E0%B8%A2%E0%B8%B1%E0%B8%99%E0%B8%97%E0%B8%A3%E0%B8%B5_%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -1783,7 +1636,6 @@
       "licence": "CC BY 2.0",
       "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
       "source": "https://commons.wikimedia.org/wiki/File:Beverly_Wilshire_Hotel_(15676919512).jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -1795,7 +1647,6 @@
       "licence": "CC BY-SA 3.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
       "source": "https://commons.wikimedia.org/wiki/File:Beverly_Wilshire_-_panoramio.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -1807,7 +1658,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:20200120_Bulgari_Hotel_Beijing.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -1819,7 +1669,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:China_World_Hotel_(20170823113821).jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -1831,7 +1680,6 @@
       "licence": "CC BY 3.0",
       "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
       "source": "https://commons.wikimedia.org/wiki/File:Shangri-la_China_world_Summit_Wing_m-8_-_panoramio.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -1843,7 +1691,6 @@
       "licence": "CC BY 2.0",
       "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
       "source": "https://commons.wikimedia.org/wiki/File:Conrad_Bangkok_swimming_pool_in_2006.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -1855,7 +1702,6 @@
       "licence": "CC BY 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:All_Seasons_Place_%26_Conrad_Bangkok_(2021).jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -1867,7 +1713,6 @@
       "licence": "CC BY 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Conrad_Guangzhou_Lobby_2019.JPG",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -1879,7 +1724,6 @@
       "licence": "CC0",
       "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
       "source": "https://commons.wikimedia.org/wiki/File:View_of_Conrad_Los_Angeles_(July_2023).JPG",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -1891,7 +1735,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Conrad_Los_Angeles_Hotel._2022-03-02_11-42-37.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -1903,7 +1746,6 @@
       "licence": "CC0",
       "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
       "source": "https://commons.wikimedia.org/wiki/File:View_of_Conrad_Manila_(Night).jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -1915,7 +1757,6 @@
       "licence": "CC BY 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Conrad_New_York_Downtown_001.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -1927,7 +1768,6 @@
       "licence": "Public domain",
       "licenceUrl": null,
       "source": "https://commons.wikimedia.org/wiki/File:Conrad_Tokyo.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -1939,7 +1779,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Conrad_Tokyo_2018.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -1951,7 +1790,6 @@
       "licence": "CC0",
       "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
       "source": "https://commons.wikimedia.org/wiki/File:Edsa_Shangri-La,_Manila_and_SM_Megamall_Mega_B_viewed_from_Mega_Tower_34F.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -1963,7 +1801,6 @@
       "licence": "CC BY 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Envue_Hotel.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -1975,7 +1812,6 @@
       "licence": "CC BY 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Fairmont_Makati_main_entrance_ground.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -1987,7 +1823,6 @@
       "licence": "CC BY 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Fairmont_Makati_wine_bar_ground_displays.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -1999,7 +1834,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Fairmont_Miramar_Hotel.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -2011,7 +1845,6 @@
       "licence": "CC0",
       "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
       "source": "https://commons.wikimedia.org/wiki/File:Fairmont_Nile_City_Exterior.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -2023,7 +1856,6 @@
       "licence": "Public domain",
       "licenceUrl": null,
       "source": "https://commons.wikimedia.org/wiki/File:NileCityTowers.JPG",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -2035,7 +1867,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Shanghai_Fairmont_Peace_Hotel-20150516-RM-125411.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -2047,7 +1878,6 @@
       "licence": "CC0",
       "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
       "source": "https://commons.wikimedia.org/wiki/File:Fairmont_Tokyo_lobby.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -2059,7 +1889,6 @@
       "licence": "CC0",
       "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
       "source": "https://commons.wikimedia.org/wiki/File:Four_Seasons_Hotel_Bangkok_at_Chao_Phraya_River_at_twilight_1.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -2071,7 +1900,6 @@
       "licence": "CC0",
       "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
       "source": "https://commons.wikimedia.org/wiki/File:Four_Seasons_Hotel_Bangkok_at_Chao_Phraya_River_at_twilight_2.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -2083,7 +1911,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Cairo_-_Garden_City_-_Four_Seasons_Hotel_from_the_Nile.JPG",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -2095,7 +1922,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Four_Seasons_hotel,_Giza_00_(3).jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -2107,7 +1933,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Guangzhou_IFC_Four_Seasons_Hotel_Lobby_2016.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -2119,7 +1944,6 @@
       "licence": "CC BY 2.0",
       "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
       "source": "https://commons.wikimedia.org/wiki/File:Four_Seasons_Los_Angeles.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -2131,7 +1955,6 @@
       "licence": "CC BY 2.0",
       "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
       "source": "https://commons.wikimedia.org/wiki/File:Four_Seasons_Los_Angeles_at_Beverly_Hills-4241271697.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -2143,7 +1966,6 @@
       "licence": "CC BY 2.0",
       "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
       "source": "https://commons.wikimedia.org/wiki/File:Four_Seasons_Hotel_Mexico_City_(47395932122).jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -2155,7 +1977,6 @@
       "licence": "CC BY 2.0",
       "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
       "source": "https://commons.wikimedia.org/wiki/File:Four_Seasons_Hotel_Mexico_City_(47395931722).jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -2167,7 +1988,6 @@
       "licence": "CC0",
       "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
       "source": "https://commons.wikimedia.org/wiki/File:Four_Seasons_Hotel_Mumbai.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -2179,7 +1999,6 @@
       "licence": "Public domain",
       "licenceUrl": null,
       "source": "https://commons.wikimedia.org/wiki/File:The_Four_Seasons,_Mumbai.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -2191,7 +2010,6 @@
       "licence": "CC BY 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Four-Seasons-Hotel-New-York.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -2203,7 +2021,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Four_Seasons_Hotel_New_York_2023_jeh.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -2215,7 +2032,6 @@
       "licence": "CC BY 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:30_Park_Place.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -2227,7 +2043,6 @@
       "licence": "Public domain",
       "licenceUrl": null,
       "source": "https://commons.wikimedia.org/wiki/File:%E3%83%91%E3%82%B7%E3%83%95%E3%82%A3%E3%83%83%E3%82%AF%E3%82%BB%E3%83%B3%E3%83%81%E3%83%A5%E3%83%AA%E3%83%BC%E3%83%97%E3%83%AC%E3%82%A4%E3%82%B9%E4%B8%B8%E3%81%AE%E5%86%85%EF%BC%88%E5%85%AB%E9%87%8D%E6%B4%B22%E4%B8%81%E7%9B%AE%E5%81%B4%E3%81%8B%E3%82%89%E6%92%AE%E5%BD%B1%EF%BC%892010.JPG",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -2239,7 +2054,6 @@
       "licence": "CC BY 2.0",
       "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
       "source": "https://commons.wikimedia.org/wiki/File:Four_Seasons,_Westlake_Village_CA_(13985841731).jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -2251,7 +2065,6 @@
       "licence": "CC BY-SA 3.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
       "source": "https://commons.wikimedia.org/wiki/File:Four_Seasons_Westlake_Village_2013_Christmas.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -2263,7 +2076,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Meguro_Gajoen_20201206-5.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -2275,7 +2087,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Meguro_Gajoen_20201206-4.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -2287,7 +2098,6 @@
       "licence": "CC BY 2.0",
       "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
       "source": "https://commons.wikimedia.org/wiki/File:Grand_Hyatt_Beijing_1.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -2299,7 +2109,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Grand_Hyatt_Beijing.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -2311,7 +2120,6 @@
       "licence": "CC BY 2.5",
       "licenceUrl": "https://creativecommons.org/licenses/by/2.5",
       "source": "https://commons.wikimedia.org/wiki/File:Grand_Hyatt_Erawan_Bangkok.JPG",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -2323,7 +2131,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Grand_Hyatt_Erawan,_Bangkok.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -2335,7 +2142,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Grand_Hyatt_Guangzhou_and_Guangzhou_GT_Land_Plaza.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -2347,7 +2153,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Interior_Grand_Hyatt_Jakarta_(2024).jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -2359,7 +2164,6 @@
       "licence": "CC BY-SA 3.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
       "source": "https://commons.wikimedia.org/wiki/File:Grand_Hyatt_Plaza_Indonesia_-_panoramio.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -2371,7 +2175,6 @@
       "licence": "CC BY-SA 3.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
       "source": "https://commons.wikimedia.org/wiki/File:Grand_Hyatt_Mumbai.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -2383,7 +2186,6 @@
       "licence": "CC BY 2.0",
       "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
       "source": "https://commons.wikimedia.org/wiki/File:Grand_Hyatt_Sao_Paulo_Brazil_1729_(2)_(4961453906).jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -2395,7 +2197,6 @@
       "licence": "CC BY 2.0",
       "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
       "source": "https://commons.wikimedia.org/wiki/File:Grand_Hyatt_Sao_Paulo_Brazil_1729_(5)_(4960840637).jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -2407,7 +2208,6 @@
       "licence": "CC BY 2.0",
       "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
       "source": "https://commons.wikimedia.org/wiki/File:Grand_Hyatt_Seoul.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -2419,7 +2219,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Grand_Hyatt_Seoul_exterior.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -2431,7 +2230,6 @@
       "licence": "Public domain",
       "licenceUrl": null,
       "source": "https://commons.wikimedia.org/wiki/File:Shanghai_Grand_Hyatt_Atrium.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -2443,7 +2241,6 @@
       "licence": "CC BY 2.0",
       "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
       "source": "https://commons.wikimedia.org/wiki/File:Grand_Hyatt_Shanghai_I.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -2455,7 +2252,6 @@
       "licence": "CC BY-SA 3.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
       "source": "https://commons.wikimedia.org/wiki/File:Grand_Hyatt_Tokyo.JPG",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -2467,7 +2263,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Grand_Hyatt_Tokyo_entrance_20150429-001.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -2479,7 +2274,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:%E6%98%9F%E3%81%AE%E3%82%84%E6%9D%B1%E4%BA%AC.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -2491,7 +2285,6 @@
       "licence": "CC BY 2.0",
       "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
       "source": "https://commons.wikimedia.org/wiki/File:Hotel_Bel_Air_restaurant.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -2503,7 +2296,6 @@
       "licence": "CC BY 2.0",
       "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
       "source": "https://commons.wikimedia.org/wiki/File:Hotel_Bel_Air,_Entrance.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -2515,7 +2307,6 @@
       "licence": "CC BY-SA 3.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
       "source": "https://commons.wikimedia.org/wiki/File:Hotel_Mulia_dan_Menpora_-_panoramio.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -2527,7 +2318,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Giannini_Place_Building_2017.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -2539,7 +2329,6 @@
       "licence": "CC BY-SA 3.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
       "source": "https://commons.wikimedia.org/wiki/File:Hyatt_on_the_Bund_hotel,_Shanghai.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -2551,7 +2340,6 @@
       "licence": "CC BY-SA 3.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
       "source": "https://commons.wikimedia.org/wiki/File:Hyattonthebund20071220161043.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -2563,7 +2351,6 @@
       "licence": "CC BY 2.5",
       "licenceUrl": "https://creativecommons.org/licenses/by/2.5",
       "source": "https://commons.wikimedia.org/wiki/File:InterContinental_Bangkok.JPG",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -2575,7 +2362,6 @@
       "licence": "CC0",
       "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
       "source": "https://commons.wikimedia.org/wiki/File:InterContinental_Bangkok,_an_Ihg_Hotel.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -2587,7 +2373,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Intercontinental_Beijing_Beichen_(20191121160835).jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -2599,7 +2384,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Entrance_of_InterContinental_Beijing_Sanlitun_(20241127153847).jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -2611,7 +2395,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:InterContinental_Dhaka,_2018.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -2623,7 +2406,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Wilshire_Grand_Center,_Los_Angeles_(July_2022)_from_Aven.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -2635,7 +2417,6 @@
       "licence": "CC BY 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Wilshire_Grand_-_February_2024_-_Sarah_Stierch.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -2647,7 +2428,6 @@
       "licence": "CC BY 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Hotel_Intercontinental_at_Marine_Drive_in_Mumbai.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -2659,7 +2439,6 @@
       "licence": "CC0",
       "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
       "source": "https://commons.wikimedia.org/wiki/File:Inter-Continental_The_Barclay_E43_NYC_jeh.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -2671,7 +2450,6 @@
       "licence": "CC BY 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:InterContinental_New_York_Barclay_Hotel_(55283613836).jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -2683,7 +2461,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:InterContinental_New_York_Times_Square.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -2695,7 +2472,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:InterContinental_New_York_Times_Square_2023_jeh.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -2707,7 +2483,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Hotel_InterContinental_Presidente_Mexico_City_2025_06.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -2719,7 +2494,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Shanghai_Interconti_entrance-20150517-RM-105711.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -2731,7 +2505,6 @@
       "licence": "CC BY-SA 3.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
       "source": "https://commons.wikimedia.org/wiki/File:Ruijin_Hotel.JPG",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -2743,7 +2516,6 @@
       "licence": "CC BY-SA 3.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
       "source": "https://commons.wikimedia.org/wiki/File:Shinagawa_East-one-tower.JPG",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -2755,7 +2527,6 @@
       "licence": "CC BY-SA 3.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
       "source": "https://commons.wikimedia.org/wiki/File:Intercontinental-tokyobay.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -2767,7 +2538,6 @@
       "licence": "CC0",
       "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
       "source": "https://commons.wikimedia.org/wiki/File:InterContinental_Tokyo_Bay_-_Tokyo,_Japan_-_DSC06267.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -2779,7 +2549,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Yokohama_Landmark_Tower_InterContinental_Yokohama_Grand_and_Cosmo_Clock_21_seen_from_the_boat.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -2791,7 +2560,6 @@
       "licence": "CC0",
       "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
       "source": "https://commons.wikimedia.org/wiki/File:Yokohama_Hammerhead_20191104.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -2803,7 +2571,6 @@
       "licence": "CC BY-SA 3.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
       "source": "https://commons.wikimedia.org/wiki/File:ANA-InterContinental-Hotel-Tokyo-01.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -2815,7 +2582,6 @@
       "licence": "CC BY-SA 2.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
       "source": "https://commons.wikimedia.org/wiki/File:Bedroom_in_ITC_Grand_Central,_Mumbai,_India_(11964615955).jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -2827,7 +2593,6 @@
       "licence": "CC BY 2.0",
       "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
       "source": "https://commons.wikimedia.org/wiki/File:ITC_Grand_Maratha_Hotel,_Mumbai,_Maharashtra.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -2839,7 +2604,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Grandeur_of_ITC_Maratha.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -2851,7 +2615,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:ITC_Royal_Bengalz.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -2863,7 +2626,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:ITC_Royal_Bengal,_Kolkata.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -2875,7 +2637,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:ITC_Sonar_-_A_5_star_hotel_with_another_ITC_property_in_the_backdrop_ITC_Royal_Bengal.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -2887,7 +2648,6 @@
       "licence": "CC BY-SA 3.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
       "source": "https://commons.wikimedia.org/wiki/File:ITC_Sonar_Kolkata_(1).jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -2899,7 +2659,6 @@
       "licence": "CC BY 3.0",
       "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
       "source": "https://commons.wikimedia.org/wiki/File:JW_Marriott_Dongdaemun_Square_Seoul.JPG",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -2911,7 +2670,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:JW_Marriott_Essex_House_in_New_York_City_2015.JPG",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -2923,7 +2681,6 @@
       "licence": "CC BY 2.0",
       "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
       "source": "https://commons.wikimedia.org/wiki/File:JW_Marriott_Essex_House_(51394852002).jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -2935,7 +2692,6 @@
       "licence": "CC0",
       "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
       "source": "https://commons.wikimedia.org/wiki/File:JW_Marriott_Hotel_Bangkok.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -2947,7 +2703,6 @@
       "licence": "CC BY-SA 3.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
       "source": "https://commons.wikimedia.org/wiki/File:Lobby_of_JW_Marriott,_Bangkok_-_panoramio.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -2959,7 +2714,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:JW_Marriott_Hotel_Beijing_(20241029151507).jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -2971,7 +2725,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:JW_Marriott_Hotel_Beijing_Central_(20240728121016).jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -2983,7 +2736,6 @@
       "licence": "CC BY-SA 2.5",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.5",
       "source": "https://commons.wikimedia.org/wiki/File:Tomorrow_Square.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -2995,7 +2747,6 @@
       "licence": "CC0",
       "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
       "source": "https://commons.wikimedia.org/wiki/File:Tomorrow_Square,_view_from_Jiangyin_road.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -3007,7 +2758,6 @@
       "licence": "CC0",
       "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
       "source": "https://commons.wikimedia.org/wiki/File:Lounge_in_JW_Marriott_Takanawa_Tokyo_02.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -3019,7 +2769,6 @@
       "licence": "CC0",
       "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
       "source": "https://commons.wikimedia.org/wiki/File:Lounge_in_JW_Marriott_Takanawa_Tokyo_03.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -3031,7 +2780,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:JW_Marriott_Los_Angeles_L.A._Live.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -3043,7 +2791,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:JW_Marriott_Los_Angeles_L.A._Live_(cropped).jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -3055,7 +2802,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:170414_Mandarin_Oriental_Hotel,_Tianhe_Rd,_Guangzhou.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -3067,7 +2813,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Hotel_Mandarin_Oriental_2024_(01).jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -3079,7 +2824,6 @@
       "licence": "CC BY-SA 3.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
       "source": "https://commons.wikimedia.org/wiki/File:Mandarin_Oriental_-_panoramio.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -3091,7 +2835,6 @@
       "licence": "CC BY-SA 3.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
       "source": "https://commons.wikimedia.org/wiki/File:Mandarin_Oriental_New_York_Asiate_restaurant.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -3103,7 +2846,6 @@
       "licence": "CC BY-SA 3.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
       "source": "https://commons.wikimedia.org/wiki/File:Mandarin_Oriental_New_York_fitness_pool.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -3115,7 +2857,6 @@
       "licence": "CC BY-SA 3.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
       "source": "https://commons.wikimedia.org/wiki/File:Mandarin_Oriental_Exterior_Tokyo.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -3127,7 +2868,6 @@
       "licence": "CC BY-SA 3.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
       "source": "https://commons.wikimedia.org/wiki/File:Mandarin_Oriental_East_Lobby_Tokyo.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -3139,7 +2879,6 @@
       "licence": "CC BY 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Pal%C3%A1cio_Tangar%C3%A1_Hotel.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -3151,7 +2890,6 @@
       "licence": "CC BY 2.0",
       "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
       "source": "https://commons.wikimedia.org/wiki/File:E_esse_%C3%A9_o_restaurante_assinado_pelo_chef_Jean-Georges_Vongerichten_do_Pal%C3%A1cio_Tangar%C3%A1_(34141186981).jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -3163,7 +2901,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Pan_Pacific_Sonargaon,_Dhaka_13.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -3175,7 +2912,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Pan_Pacific_Sonargaon,_Dhaka_03.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -3187,7 +2923,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Entrance_of_Park_Hyatt_Beijing_(20241026100623).jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -3199,7 +2934,6 @@
       "licence": "CC BY 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:One57_November_2024.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -3211,7 +2945,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:One57_New_York_in_2015.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -3223,7 +2956,6 @@
       "licence": "CC0",
       "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
       "source": "https://commons.wikimedia.org/wiki/File:Shinjuku_Park_Tower_10.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -3235,7 +2967,6 @@
       "licence": "CC0",
       "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
       "source": "https://commons.wikimedia.org/wiki/File:Shinjuku_Park_Tower_9.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -3247,7 +2978,6 @@
       "licence": "CC BY-SA 3.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
       "source": "https://commons.wikimedia.org/wiki/File:Shangri-La_Pudong.JPG",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -3259,7 +2989,6 @@
       "licence": "CC BY-SA 3.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
       "source": "https://commons.wikimedia.org/wiki/File:Regent_Hotel_Beijing.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -3271,7 +3000,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Rosewood_Bangkok_2021.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -3283,7 +3011,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Rosewood_Hotel_Bangkok.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -3295,7 +3022,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Jing_Guang_Centre_(20200724111340).jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -3307,7 +3033,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Jing_Guang_Center.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -3319,7 +3044,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Cairo_-_Garden_City_-_Semiramis_InterContinental_Cairo.JPG",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -3331,7 +3055,6 @@
       "licence": "CC BY-SA 3.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
       "source": "https://commons.wikimedia.org/wiki/File:Suite_at_Semiramis_InterContinental_Hotel_Cairo.JPG",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -3343,7 +3066,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Shangri-la_Hotel_Bangkok_2019.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -3355,7 +3077,6 @@
       "licence": "CC BY-SA 3.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
       "source": "https://commons.wikimedia.org/wiki/File:Lobby_of_Shangri_La_Hotel,_Bangkok_-_panoramio.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -3367,7 +3088,6 @@
       "licence": "CC BY-SA 3.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
       "source": "https://commons.wikimedia.org/wiki/File:Guangzhou_Shagri-La_Hotel.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -3379,7 +3099,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Qiantan_Center_and_Shangri-La_Hotel.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -3391,7 +3110,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Qiantan_Center_and_Shangri-La_Hotel%EF%BC%92.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -3403,7 +3121,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Shangri-La_Shougang_Park,_Beijing_(20230322143321).jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -3415,7 +3132,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Main_entrance_of_Shangri-La_Shougang_Park,_Beijing_(20260311110600).jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -3427,7 +3143,6 @@
       "licence": "CC BY-SA 3.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
       "source": "https://commons.wikimedia.org/wiki/File:Shangri-la05.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -3439,7 +3154,6 @@
       "licence": "CC BY 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Siam_Kempinski_Hotel_Bangkok_at_night_(2021).jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -3451,7 +3165,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Siam_Kempinski_Bangkok.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -3463,7 +3176,6 @@
       "licence": "CC0",
       "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
       "source": "https://commons.wikimedia.org/wiki/File:Sindhorn_Kempinski_Bangkok.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -3475,7 +3187,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Sofitel_Beijing_Central_(20231124161513).jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -3487,7 +3198,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Sofitel_hotel_in_Cairo_along_Nile_River.JPG",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -3499,7 +3209,6 @@
       "licence": "CC BY 2.0",
       "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
       "source": "https://commons.wikimedia.org/wiki/File:El_Gezirah_Hotel,_Cairo_(2398217835).jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -3511,7 +3220,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Sofitel_Los_Angeles_at_Beverly_Hills.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -3523,7 +3231,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Hotel_Sofitel_Mexico_Reforma.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -3535,7 +3242,6 @@
       "licence": "CC BY 2.0",
       "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
       "source": "https://commons.wikimedia.org/wiki/File:Sofitel_New_York1.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -3547,7 +3253,6 @@
       "licence": "CC BY 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Sofitel_New_York_Hotel_(54816444795).jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -3559,7 +3264,6 @@
       "licence": "CC BY 3.0",
       "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
       "source": "https://commons.wikimedia.org/wiki/File:Corridor_-_Taj_Bengal_-_Kolkata_2013-05-23_7985.JPG",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -3571,7 +3275,6 @@
       "licence": "CC BY 2.0",
       "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
       "source": "https://commons.wikimedia.org/wiki/File:Taj_Lands_End_bandra.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -3583,7 +3286,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Exterior_view_of_Taj_Mahal_Hotel,_New_Delhi.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -3595,7 +3297,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Jali_walls_of_Taj_Mahal_Hotel_Tower.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -3607,7 +3308,6 @@
       "licence": "CC0",
       "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
       "source": "https://commons.wikimedia.org/wiki/File:The_Athenee_Hotel,_a_Luxury_Collection_Hotel,_Bangkok.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -3619,7 +3319,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Temple_Court_Building.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -3631,7 +3330,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Temple_Court_Building_April_2022.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -3643,7 +3341,6 @@
       "licence": "Public domain",
       "licenceUrl": null,
       "source": "https://commons.wikimedia.org/wiki/File:BeverlyHillsHotel03.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -3655,7 +3352,6 @@
       "licence": "CC BY 2.0",
       "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
       "source": "https://commons.wikimedia.org/wiki/File:The_Beverly_Hills_Hotel_(3715404626).jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -3667,7 +3363,6 @@
       "licence": "CC0",
       "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
       "source": "https://commons.wikimedia.org/wiki/File:Carlyle_Hotel_Madison_76_jeh.JPG",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -3679,7 +3374,6 @@
       "licence": "CC BY-SA 3.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
       "source": "https://commons.wikimedia.org/wiki/File:Langham_los_angeles.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -3691,7 +3385,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:The_Langham,_New_York,_Fifth_Avenue_HDR_2022_jeh.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -3703,7 +3396,6 @@
       "licence": "CC BY 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:The_Langham_001.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -3715,7 +3407,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Leela_Ambience_Convention_Hotel,_New_Delhi.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -3727,7 +3418,6 @@
       "licence": "CC BY 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:The_Lexington_Hotel_in_New_York_City.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -3739,7 +3429,6 @@
       "licence": "CC0",
       "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
       "source": "https://commons.wikimedia.org/wiki/File:Metropolitan_Life_Insurance_Tower,_2024.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -3751,7 +3440,6 @@
       "licence": "CC BY 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Metropolitan_Life_Insurance_Company_Tower.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -3763,7 +3451,6 @@
       "licence": "CC BY 2.0",
       "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
       "source": "https://commons.wikimedia.org/wiki/File:View_of_Nile_%26_Ritz_Carlton_(Ex_Nile_Hilton)_(10713994736).jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -3775,7 +3462,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:The_Oberoi_Gurgaon.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -3787,7 +3473,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:The_Oberoi_Hotel_in_Mumbai_2015.JPG",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -3799,7 +3484,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:The_Oberoi,_New_Delhi.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -3811,7 +3495,6 @@
       "licence": "CC BY 2.5",
       "licenceUrl": "https://creativecommons.org/licenses/by/2.5",
       "source": "https://commons.wikimedia.org/wiki/File:The_Peninsula_Bangkok.JPG",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -3823,7 +3506,6 @@
       "licence": "CC0",
       "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
       "source": "https://commons.wikimedia.org/wiki/File:The_Peninsula_Bangkok_Pool.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -3835,7 +3517,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:The_Peninsula_Beijing_in_2017.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -3847,7 +3528,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:The_Peninsula_Beijing_-_Exterior.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -3859,7 +3539,6 @@
       "licence": "CC BY-SA 3.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
       "source": "https://commons.wikimedia.org/wiki/File:The_Peninsula_Beverly_Hills_2015.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -3871,7 +3550,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:The_Peninsula_Manila,_Makati_City,_Feb_2024.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -3883,7 +3561,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:PNY_Exterior_with_Rolls_Royce.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -3895,7 +3572,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:The_Peninsula_Hotel_New_York_002.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -3907,7 +3583,6 @@
       "licence": "CC BY-SA 3.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
       "source": "https://commons.wikimedia.org/wiki/File:The_Peninsula_Shanghai.JPG",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -3919,7 +3594,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:The_Peninsula_Shanghai_at_night.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -3931,7 +3605,6 @@
       "licence": "Public domain",
       "licenceUrl": null,
       "source": "https://commons.wikimedia.org/wiki/File:The_Peninsula_Tokyo.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -3943,7 +3616,6 @@
       "licence": "CC0",
       "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
       "source": "https://commons.wikimedia.org/wiki/File:The_Peninsula_Tokyo_building_in_Chiyoda,_Tokyo.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -3955,7 +3627,6 @@
       "licence": "CC BY-SA 2.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
       "source": "https://commons.wikimedia.org/wiki/File:Pierre_Hotel_from_Looking_towards_Fifth_Avenue_from_Central_Park_during_Autumn,_NYC.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -3967,7 +3638,6 @@
       "licence": "CC BY-SA 3.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
       "source": "https://commons.wikimedia.org/wiki/File:PIERRE_Hotel_TheRotunda.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -3979,7 +3649,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Plaza_Hotel_(New_York_City)-20090519-RM-122823.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -3991,7 +3660,6 @@
       "licence": "CC BY 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Plaza_Hotel_New_York_010.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -4003,7 +3671,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:201907_Entrance_of_The_Portman_Ritz-Carlton_Shanghai.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -4015,7 +3682,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:201907_Front_Lobby_of_Portman_Ritz-Carlton_Shanghai.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -4027,7 +3693,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:The_Prince_Gallery_Tokyo_Kioicho_Lobby_2018.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -4039,7 +3704,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:The_Prince_Gallery_Tokyo_Kioicho_Atrium_2018.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -4051,7 +3715,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:The_Prince_Sakura_Tower_Tokyo_2024.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -4063,7 +3726,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Entrance_of_The_Prince_Sakura_Tower_Tokyo_2024.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -4075,7 +3737,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:The_Ritz-Carlton_Beijing,_Financial_Street_(20230118163307).jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -4087,7 +3748,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Ritz_Carlton_Pacific_Place_(Nov_2024).jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -4099,7 +3759,6 @@
       "licence": "CC BY-SA 3.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
       "source": "https://commons.wikimedia.org/wiki/File:The_Ritz_Carlton_at_Pacific_Place_-_panoramio.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -4111,7 +3770,6 @@
       "licence": "CC BY 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:The_Ritz-Carlton_New_York,_Central_Park_-_2026_(55283844589).jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -4123,7 +3781,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Ritz-Carlton_New_York,_Central_Park,_Manhattan,_New_York,_US.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -4135,7 +3792,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Ritz_Carlton_Nomad_Hotel.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -4147,7 +3803,6 @@
       "licence": "CC BY 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:The_Ritz_Carlton,_Bangkok_-_One_Bangkok_(2024-10-26)_-_img_02.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -4159,7 +3814,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:The_Ritz-Carlton_Beijing_(20170410185032).jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -4171,7 +3825,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Gate_of_The_Ritz-Carlton_Beijing_(20170710134723).jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -4183,7 +3836,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Ritz_Carlton_Laguna_Niguel_by_Don_Ramey_Logan.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -4195,7 +3847,6 @@
       "licence": "CC BY 2.0",
       "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
       "source": "https://commons.wikimedia.org/wiki/File:Ritz-Carlton_Laguna_Niguel_(4381430278).jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -4207,7 +3858,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:The_Ritz-Carlton,_Los_Angeles_L.A._Live.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -4219,7 +3869,6 @@
       "licence": "CC0",
       "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
       "source": "https://commons.wikimedia.org/wiki/File:The_Ritz-Carlton_-_JW_Marriott_Los_Angeles_July_2022.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -4231,7 +3880,6 @@
       "licence": "CC BY 3.0",
       "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
       "source": "https://commons.wikimedia.org/wiki/File:The_Ritz-Carlton_Marina_del_Rey_-_panoramio.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -4243,7 +3891,6 @@
       "licence": "CC BY 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:The_Shilla_Seoul_(2009).jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -4255,7 +3902,6 @@
       "licence": "CC BY 3.0",
       "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
       "source": "https://commons.wikimedia.org/wiki/File:The_Shilla_Seoul_-_panoramio.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -4267,7 +3913,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:St_Regis_Bangkok_Ratchadamri.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -4279,7 +3924,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:St._Regis_Mexico_City.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -4291,7 +3935,6 @@
       "licence": "CC BY-SA 3.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
       "source": "https://commons.wikimedia.org/wiki/File:St._Regis_Mexico_City_-_panoramio.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -4303,7 +3946,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:The_St._Regis_Hotel_New_York.JPG",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -4315,7 +3957,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:St_Regis_New_York_Dec_2025_02.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -4327,7 +3968,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Bangkok_-_King_Power_Mahanakhon_%E0%B8%84%E0%B8%B4%E0%B8%87_%E0%B9%80%E0%B8%9E%E0%B8%B2%E0%B9%80%E0%B8%A7%E0%B8%AD%E0%B8%A3%E0%B9%8C_%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A3_2021_May.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -4339,7 +3979,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Bangkok_(King_Power_Mahanakhon)_skyscraper.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -4351,7 +3990,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Cooper_Square_Hotel_25_Cooper_Square.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -4363,7 +4001,6 @@
       "licence": "CC BY 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:The_Taj_Mahal_Palace_Hotel_Mumbai.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -4375,7 +4012,6 @@
       "licence": "CC BY-SA 3.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
       "source": "https://commons.wikimedia.org/wiki/File:Taj_Mahal_Palace_Hotel.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -4387,7 +4023,6 @@
       "licence": "CC BY 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:20_Times_Square_-_The_Times_Square_EDITION_(55283756778).jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -4399,7 +4034,6 @@
       "licence": "CC BY 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Thompson_Central_Park_New_York_(55282697807).jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -4411,7 +4045,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Thompson_former_Parker_New_York_2021_HDR_jeh.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -4423,7 +4056,6 @@
       "licence": "CC BY-SA 3.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
       "source": "https://commons.wikimedia.org/wiki/File:Viceroy_Hotel,_Santa_Monica,_California.JPG",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -4435,7 +4067,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:W_Hotel_Bangkok_(2).jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -4447,7 +4078,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:W_Hotel_Hoboken_002.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -4459,7 +4089,6 @@
       "licence": "CC BY 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:W_Hotel_Hoboken_005.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -4471,7 +4100,6 @@
       "licence": "CC BY 2.0",
       "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
       "source": "https://commons.wikimedia.org/wiki/File:W_New_York_Union_Square_(54574206464).jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -4483,7 +4111,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Magnolias_Ratchadamri_-_Waldorf_Astoria_Bangkok.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -4495,7 +4122,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Waldorf_Astoria_Beijing_(20220908154535).jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -4507,7 +4133,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Waldorf-Astoria_Beijing_(20170728135333).jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -4519,7 +4144,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:WABH_Exterior_1.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -4531,7 +4155,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:WABH_Pool_0001.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -4543,7 +4166,6 @@
       "licence": "CC BY 2.0",
       "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
       "source": "https://commons.wikimedia.org/wiki/File:St._Regis_Monarch_Beach_Resort_(14636832381).jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -4555,7 +4177,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Waldorf_Astoria_New_York_Nov_2025_03.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -4567,7 +4188,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Waldorf_Astoria_New_York_Nov_2025_23.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -4579,7 +4199,6 @@
       "licence": "CC BY 2.0",
       "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
       "source": "https://commons.wikimedia.org/wiki/File:Waldorf_Astoria_-_The_Bund_-_Shanghai,_China_(9067025468).jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -4591,7 +4210,6 @@
       "licence": "CC BY 2.0",
       "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
       "source": "https://commons.wikimedia.org/wiki/File:Waldorf_Astoria_-_The_Bund_-_Shanghai,_China_(9065070371).jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -4603,7 +4221,6 @@
       "licence": "CC BY 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Tokyo_Tower,_Minato_City.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -4615,7 +4232,6 @@
       "licence": "CC BY 2.0",
       "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
       "source": "https://commons.wikimedia.org/wiki/File:Downtown_Sao_Paulo_at_Dusk_(7382162192).jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -4627,7 +4243,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "source": "https://commons.wikimedia.org/wiki/File:KarachiSkyline-View_from_Hill_Park-Panorama.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -4639,7 +4254,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "source": "https://commons.wikimedia.org/wiki/File:Moscow-City_2025.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -4651,7 +4265,6 @@
       "licence": "CC BY-SA 3.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
       "source": "https://commons.wikimedia.org/wiki/File:Lahore_Fort_view_from_Baradari.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {
@@ -4663,7 +4276,6 @@
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "source": "https://commons.wikimedia.org/wiki/File:Canton_Tower_20241027.jpg",
-      "verifiedOn": "2026-12-15",
       "changes": "Resized and re-encoded by Metroportal."
     }
   ]
