@@ -3,8 +3,8 @@
 The machine-readable data behind [Metroportal](https://mp.vstxx.com): the Metropolitan Prestige Index and [Metroportal Community](https://mpc.vstxx.com). Every file is generated from the same source the sites use and checked against the live sites before it is published.
 
 - **Index:** model 1.7.0, data as of 2026-12-15. Matches the live research site.
-- **Community:** live data as of 2026-12-15T16:03:41.000Z, catalogue edition 2026-12-12.
-- **Mirror version:** `1.7.0+2026-12-15.community-20261215T160341Z`. File sizes and SHA-256 digests are in [manifest.json](manifest.json).
+- **Community:** live data as of 2026-12-15T16:05:23.000Z, catalogue edition 2026-12-12.
+- **Mirror version:** `1.7.0+2026-12-15.community-20261215T160523Z`. File sizes and SHA-256 digests are in [manifest.json](manifest.json).
 
 ## Contents
 
