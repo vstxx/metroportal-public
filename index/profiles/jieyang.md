@@ -1,24 +1,57 @@
 # Jieyang: Metropolitan Prestige Index
 
-> Jieyang, China, is a research candidate with no published score or rank.
+> Jieyang, China, ranks #48 of 51 on the Metropolitan Prestige Index with 8.9 of 100 points (model 1.8.0, data as of 2026-12-16).
 
 The metro is JRC/OECD functional urban area 10153 (Jieyang, 2015 boundary): the urban centre and its commuting zone. [Open the interactive profile](/#city/jieyang) · [All evidence as JSON](/data/metros/jieyang.json) · [Rankings](/rankings/)
 
 | Figure | Value |
 | --- | ---: |
-| Prestige Index rank | Unranked |
-| Prestige Index score | Unavailable |
+| Prestige Index rank | #48 of 51 |
+| Prestige Index score | 8.9 / 100 |
 | World rank by metro population | #26 of 9,031 |
 | 2025 metro population (projection) | 14,381,776 |
 | 2015 metro population (estimate) | 13,005,633 |
 | Metro area | 5,922 km² |
-| Research completeness | 107 of 119 required fields |
+| Research completeness | 109 of 119 required fields |
 
 
 
-## Research status
+## Score breakdown
 
-Missing scoring inputs include GaWC global city classification, Highest-ranked university.
+Category scores run from 0 to 100. Points are the category score multiplied by its weight; they add up to the overall score.
+
+| Category or component | Weight | Score | Points |
+| --- | --- | ---: | ---: |
+| **Hospitality & luxury lifestyle** | 27% of index | 0.0 | 0.00 |
+| Ultra-luxury hotel brands | 35% of category | 0.0 | |
+| Premium hotel brands | 15% of category | 0.0 | |
+| Tracked luxury hotels | 30% of category | 0.0 | |
+| Tracked ultra-luxury hotels | 20% of category | 0.0 | |
+| **Economy & global business** | 18% of index | 7.4 | 1.33 |
+| GaWC global city classification | 40% of category | 0.0 | |
+| Metropolitan economic output | 25% of category | 29.6 | |
+| Global 500 headquarters | 25% of category | 0.0 | |
+| Financial centre rank (GFCI) | 10% of category | 0.0 | |
+| **Connectivity & infrastructure** | 14% of index | 38.0 | 5.32 |
+| International air destinations | 45% of category | 1.5 | |
+| Airport passenger volume | 25% of category | 29.4 | |
+| Operating high-speed rail | 30% of category | 100.0 | |
+| **Skyline & architecture** | 13% of index | 0.0 | 0.00 |
+| Completed buildings 150 m+ | 50% of category | 0.0 | |
+| Completed buildings 200 m+ | 30% of category | 0.0 | |
+| Completed supertall buildings (300 m+) | 20% of category | 0.0 | |
+| **Governance & global influence** | 10% of index | 0.0 | 0.00 |
+| Foreign diplomatic networks | 100% of category | 0.0 | |
+| **Heritage & global events** | 8% of index | 0.0 | 0.00 |
+| Cultural World Heritage properties | 50% of category | 0.0 | |
+| Olympic host | 25% of category | 0.0 | |
+| FIFA World Cup host | 25% of category | 0.0 | |
+| **Knowledge & innovation** | 7% of index | 0.0 | 0.00 |
+| Highest-ranked university | 55% of category | 0.0 | |
+| Research and innovation cluster | 30% of category | 0.0 | |
+| Startup ecosystem | 15% of category | 0.0 | |
+| **Air quality** | 3% of index | 75.1 | 2.25 |
+| Annual PM₂.₅ concentration | 100% of category | 75.1 | |
 
 ## Evidence register
 
@@ -36,7 +69,7 @@ Every recorded input with its sources. The JSON file adds each source’s full c
 - **Luxury Real Estate Market:** insufficient evidence (A comparable measure and a published rule for assigning the tier.)
 - **Metro GDP (PPP):** Int$ 254.3B PPP. Source: Metro GDP (PPP): 254,323,919,414.254 2021 international dollars. [Kummu, Kosonen & Masoumzadeh Sayyar · Aalto University](https://zenodo.org/records/18429133); period 2024 annual data, weighted by 2025 population; Jieyang functional area (FUA 10153, 2015); locator: rast_adm2_gdp_perCapita_1990_2024.tif, gdp_pc_2024 band; research dataset
 - **Metro GDP per capita (PPP):** Int$ 17,700 PPP. Source: Metro GDP per capita (PPP): 17,683.766 2021 international dollars per resident. [Kummu, Kosonen & Masoumzadeh Sayyar · Aalto University](https://zenodo.org/records/18429133); period 2024 annual data, weighted by 2025 population; Jieyang functional area (FUA 10153, 2015); locator: rast_adm2_gdp_perCapita_1990_2024.tif, gdp_pc_2024 band; research dataset
-- **GaWC global city classification:** insufficient evidence (A verified node match in the same edition. An unlisted node has an unknown classification.)
+- **GaWC global city classification:** Unlisted. Source: GaWC global city classification: Unlisted class. [Globalization and World Cities Research Network](https://gawc.lboro.ac.uk/gawc-worlds/the-world-according-to-gawc/world-cities-2026/); period 2026 edition; Jieyang; locator: All 12 classification columns · Jieyang, Shantou, Swatow, Chaozhou; checked 2026-12-16; research dataset
 
 ### Connectivity
 
@@ -156,7 +189,7 @@ Every recorded input with its sources. The JSON file adds each source’s full c
 - **Elite University Presence:** absent. Source: QS 2027 · world top 50: No matched institution in the published world top 50. [QS World University Rankings](https://www.topuniversities.com/world-university-rankings?items_per_page=100); period QS World University Rankings 2027; Jieyang functional area (FUA 10153, 2015); locator: QS 2027 · world top 50 · Jieyang; checked 2026-12-16; independent ranking
 - **Major Research Cluster:** absent. Source: WIPO Global Innovation Index · top 100 clusters: No cluster named for this metro in the 2026 top 100. [World Intellectual Property Organization](https://www.wipo.int/web-publications/global-innovation-index-2026/en/gii-2026-ranking-of-world-s-top-100-innovation-clusters.html); period 2026 Global Innovation Index; Publisher’s named entry for Jieyang; locator: Map 1 · No cluster named for this metro in the 2026 top 100.; checked 2026-12-16; official record
 - **Innovation Districts:** present. Source: Innovation campus, incubator or technology district: Shantou High-Tech Industrial Development Zone. [Shantou Municipal Government](https://www.shantou.gov.cn/swatow/yqgk/content/post_2258583.html); period As reviewed 2026-12-16; Jieyang functional area (FUA 10153, 2015); locator: Jieyang · Shantou High-Tech Industrial Development Zone; checked 2026-12-16; official record
-- **University Tier:** insufficient evidence (A comparable measure and a published rule for assigning the tier.)
+- **University Tier:** Unlisted. Source: QS World University Rankings 2027 · institutional coverage: No local institution listed in this edition. [QS World University Rankings](https://www.topuniversities.com/world-university-rankings); period 2027 edition; Jieyang functional area (FUA 10153, 2015); locator: China (Mainland) · Jieyang, Shantou, Swatow and Chaozhou · all 1,504 published institutions; checked 2026-12-16; independent ranking
 - **Tech Talent Depth:** insufficient evidence (A comparable measure and a published rule for assigning the tier.)
 - **Startup Ecosystem Tier:** limited. Source: 2026 Global Startup Ecosystem Index · Shantou world rank: 1,414 world rank. [StartupBlink](https://www.startupblink.com/startup-ecosystem/shantou-cn); period 2026 Global Startup Ecosystem Index; Publisher’s named ecosystem for Shantou; locator: Shantou ecosystem profile · 2026 global ranking · Shantou (23.35300, 116.68200), 11.11 km inside the boundary; checked 2026-12-16; independent ranking
 
@@ -229,6 +262,6 @@ No tracked properties recorded.
 
 ## How to cite
 
-Metroportal. “Jieyang.” Metropolitan Prestige Index, model 1.7.0, data as of 2026-12-16. https://mp.vstxx.com/metros/jieyang/
+Metroportal. “Jieyang.” Metropolitan Prestige Index, model 1.8.0, data as of 2026-12-16. https://mp.vstxx.com/metros/jieyang/
 
 The sites’ text, design, code and the compiled index are © Metroportal. You may quote and cite them with a link to the source page. Data, photos, fonts and maps from third parties remain under their own licences. See [Credits and disclaimers](#notices).

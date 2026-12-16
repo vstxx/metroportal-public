@@ -1,24 +1,57 @@
 # Johannesburg: Metropolitan Prestige Index
 
-> Johannesburg, South Africa, is a research candidate with no published score or rank.
+> Johannesburg, South Africa, ranks #35 of 51 on the Metropolitan Prestige Index with 26.5 of 100 points (model 1.8.0, data as of 2026-12-16).
 
 The metro is JRC/OECD functional urban area 3337 (Johannesburg, 2015 boundary): the urban centre and its commuting zone. [Open the interactive profile](/#city/johannesburg) · [All evidence as JSON](/data/metros/johannesburg.json) · [Rankings](/rankings/)
 
 | Figure | Value |
 | --- | ---: |
-| Prestige Index rank | Unranked |
-| Prestige Index score | Unavailable |
+| Prestige Index rank | #35 of 51 |
+| Prestige Index score | 26.5 / 100 |
 | World rank by metro population | #39 of 9,031 |
 | 2025 metro population (projection) | 10,556,250 |
 | 2015 metro population (estimate) | 8,358,726 |
 | Metro area | 3,795 km² |
-| Research completeness | 118 of 119 required fields |
+| Research completeness | 119 of 119 required fields |
 
 
 
-## Research status
+## Score breakdown
 
-Missing scoring inputs include Airport passenger volume.
+Category scores run from 0 to 100. Points are the category score multiplied by its weight; they add up to the overall score.
+
+| Category or component | Weight | Score | Points |
+| --- | --- | ---: | ---: |
+| **Hospitality & luxury lifestyle** | 27% of index | 20.1 | 5.43 |
+| Ultra-luxury hotel brands | 35% of category | 3.4 | |
+| Premium hotel brands | 15% of category | 10.7 | |
+| Tracked luxury hotels | 30% of category | 40.9 | |
+| Tracked ultra-luxury hotels | 20% of category | 25.0 | |
+| **Economy & global business** | 18% of index | 35.0 | 6.30 |
+| GaWC global city classification | 40% of category | 66.7 | |
+| Metropolitan economic output | 25% of category | 29.9 | |
+| Global 500 headquarters | 25% of category | 0.0 | |
+| Financial centre rank (GFCI) | 10% of category | 8.8 | |
+| **Connectivity & infrastructure** | 14% of index | 24.6 | 3.45 |
+| International air destinations | 45% of category | 30.0 | |
+| Airport passenger volume | 25% of category | 44.5 | |
+| Operating high-speed rail | 30% of category | 0.0 | |
+| **Skyline & architecture** | 13% of index | 23.4 | 3.04 |
+| Completed buildings 150 m+ | 50% of category | 32.4 | |
+| Completed buildings 200 m+ | 30% of category | 23.8 | |
+| Completed supertall buildings (300 m+) | 20% of category | 0.0 | |
+| **Governance & global influence** | 10% of index | 13.6 | 1.36 |
+| Foreign diplomatic networks | 100% of category | 13.6 | |
+| **Heritage & global events** | 8% of index | 44.3 | 3.55 |
+| Cultural World Heritage properties | 50% of category | 38.7 | |
+| Olympic host | 25% of category | 0.0 | |
+| FIFA World Cup host | 25% of category | 100.0 | |
+| **Knowledge & innovation** | 7% of index | 21.6 | 1.51 |
+| Highest-ranked university | 55% of category | 26.7 | |
+| Research and innovation cluster | 30% of category | 0.0 | |
+| Startup ecosystem | 15% of category | 45.7 | |
+| **Air quality** | 3% of index | 61.7 | 1.85 |
+| Annual PM₂.₅ concentration | 100% of category | 61.7 | |
 
 ## Evidence register
 
@@ -46,7 +79,7 @@ Every recorded input with its sources. The JSON file adds each source’s full c
 - **Metro System:** absent. Source: Operating urban metro railway: No operating metro listed for Johannesburg (Gautrain regional rail and suburban Metrorail). [UrbanRail.Net](https://www.urbanrail.net/af/joburg/johannesburg.htm); period As reviewed 2026-12-16; Johannesburg functional area (FUA 3337, 2015); locator: Johannesburg · No operating metro listed for Johannesburg (Gautrain regional rail and suburban Metrorail).; checked 2026-12-16; third-party database
 - **High Speed Rail:** absent. Source: Operating high-speed passenger rail: The UIC world inventory records no operating high-speed line in South Africa. [International Union of Railways](https://uic.org/media-files/spip/documents/2025_extract_uic_hs_atlas_hsl_pdf.pdf); period As reviewed 2026-12-16; Johannesburg functional area (FUA 3337, 2015); locator: UIC High-Speed Atlas 2025 extract updated May 2026, in operation column. South Africa · no operating kilometres.; checked 2026-12-16; third-party database
 - **Major Port:** absent. Source: Commercial maritime cargo port: Johannesburg is inland. Dry ports are excluded. [United Nations Economic Commission for Europe](https://unece.org/trade/cefact/unlocode-code-list-country-and-territory); period As reviewed 2026-12-16; Johannesburg functional area (FUA 3337, 2015); locator: ZA · Johannesburg is inland. Dry ports are excluded.; checked 2026-12-16; official record
-- **Airport Passenger Tier:** insufficient evidence (A full year of passenger movements for every in-boundary scheduled airport.)
+- **Airport Passenger Tier:** medium. Source: Annual airport passengers · common reporting year: JNB 18,068,565 and HLA approximately 996,000. Combined approximately 19.065 million. [Airports Company South Africa](https://www.airports.co.za/ORTIA/Statistics/OR%20TAMBO%20PASSENGER.pdf); period 1 July 2023 to 30 June 2024; Johannesburg functional area (FUA 3337, 2015); locator: JNB · Total arrivals and departures · FY23/24 July–March and FY24/25 April–June. Lanseria · Momentum Investments 2024 stewardship report, page 24, SDG 9; checked 2026-12-16; official record
 - **Long Haul Connectivity:** insufficient evidence (Comparable scheduled nonstop routes with a shared long-haul distance cutoff and reporting period.)
 - **Metro Scale:** insufficient evidence (Comparable in-service metro rail network lengths within the functional area.)
 - **Regional Gateway Role:** insufficient evidence (A comparable measure and a published rule for assigning the tier.)
@@ -232,6 +265,6 @@ Every recorded input with its sources. The JSON file adds each source’s full c
 
 ## How to cite
 
-Metroportal. “Johannesburg.” Metropolitan Prestige Index, model 1.7.0, data as of 2026-12-16. https://mp.vstxx.com/metros/johannesburg/
+Metroportal. “Johannesburg.” Metropolitan Prestige Index, model 1.8.0, data as of 2026-12-16. https://mp.vstxx.com/metros/johannesburg/
 
 The sites’ text, design, code and the compiled index are © Metroportal. You may quote and cite them with a link to the source page. Data, photos, fonts and maps from third parties remain under their own licences. See [Credits and disclaimers](#notices).

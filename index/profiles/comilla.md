@@ -1,24 +1,57 @@
 # Comilla: Metropolitan Prestige Index
 
-> Comilla, Bangladesh, is a research candidate with no published score or rank.
+> Comilla, Bangladesh, ranks #51 of 51 on the Metropolitan Prestige Index with 0.8 of 100 points (model 1.8.0, data as of 2026-12-16).
 
 The metro is JRC/OECD functional urban area 4316 (Comilla, 2015 boundary): the urban centre and its commuting zone. [Open the interactive profile](/#city/comilla) · [All evidence as JSON](/data/metros/comilla.json) · [Rankings](/rankings/)
 
 | Figure | Value |
 | --- | ---: |
-| Prestige Index rank | Unranked |
-| Prestige Index score | Unavailable |
+| Prestige Index rank | #51 of 51 |
+| Prestige Index score | 0.8 / 100 |
 | World rank by metro population | #47 of 9,031 |
 | 2025 metro population (projection) | 9,445,655 |
 | 2015 metro population (estimate) | 8,604,501 |
 | Metro area | 4,493 km² |
-| Research completeness | 106 of 119 required fields |
+| Research completeness | 109 of 119 required fields |
 
 
 
-## Research status
+## Score breakdown
 
-Missing scoring inputs include GaWC global city classification, Highest-ranked university, Startup ecosystem.
+Category scores run from 0 to 100. Points are the category score multiplied by its weight; they add up to the overall score.
+
+| Category or component | Weight | Score | Points |
+| --- | --- | ---: | ---: |
+| **Hospitality & luxury lifestyle** | 27% of index | 0.0 | 0.00 |
+| Ultra-luxury hotel brands | 35% of category | 0.0 | |
+| Premium hotel brands | 15% of category | 0.0 | |
+| Tracked luxury hotels | 30% of category | 0.0 | |
+| Tracked ultra-luxury hotels | 20% of category | 0.0 | |
+| **Economy & global business** | 18% of index | 3.0 | 0.55 |
+| GaWC global city classification | 40% of category | 0.0 | |
+| Metropolitan economic output | 25% of category | 12.2 | |
+| Global 500 headquarters | 25% of category | 0.0 | |
+| Financial centre rank (GFCI) | 10% of category | 0.0 | |
+| **Connectivity & infrastructure** | 14% of index | 0.0 | 0.00 |
+| International air destinations | 45% of category | 0.0 | |
+| Airport passenger volume | 25% of category | 0.0 | |
+| Operating high-speed rail | 30% of category | 0.0 | |
+| **Skyline & architecture** | 13% of index | 0.0 | 0.00 |
+| Completed buildings 150 m+ | 50% of category | 0.0 | |
+| Completed buildings 200 m+ | 30% of category | 0.0 | |
+| Completed supertall buildings (300 m+) | 20% of category | 0.0 | |
+| **Governance & global influence** | 10% of index | 0.0 | 0.00 |
+| Foreign diplomatic networks | 100% of category | 0.0 | |
+| **Heritage & global events** | 8% of index | 0.0 | 0.00 |
+| Cultural World Heritage properties | 50% of category | 0.0 | |
+| Olympic host | 25% of category | 0.0 | |
+| FIFA World Cup host | 25% of category | 0.0 | |
+| **Knowledge & innovation** | 7% of index | 0.0 | 0.00 |
+| Highest-ranked university | 55% of category | 0.0 | |
+| Research and innovation cluster | 30% of category | 0.0 | |
+| Startup ecosystem | 15% of category | 0.0 | |
+| **Air quality** | 3% of index | 7.4 | 0.22 |
+| Annual PM₂.₅ concentration | 100% of category | 7.4 | |
 
 ## Evidence register
 
@@ -31,12 +64,12 @@ Every recorded input with its sources. The JSON file adds each source’s full c
 - **Stock Exchange:** absent. Source: Operating securities exchange or licensed market division: The two equity markets are in Dhaka and Chittagong. [ISO 10383 Registration Authority](https://www.iso20022.org/sites/default/files/ISO10383_MIC/ISO10383_MIC.csv); period As reviewed 2026-12-16; Comilla functional area (FUA 4316, 2015); locator: Country BD · CITY, STATUS and MARKET NAME-INSTITUTION DESCRIPTION; checked 2026-12-16; official record
 - **Global HQ Presence:** low. Source: 2026 Fortune Global 500 headquarters matched to the metro: 0 headquarters. [Fortune Global 500](https://fortune.com/ranking/global500/); period 2026 Global 500; Bangladesh roster; reviewed headquarters cities for Comilla; locator: 2026 Global 500, Country / Territory = Bangladesh, Headquarters City; independent ranking
 - **Financial Center Tier:** none. Source: GFCI 40 · complete ranking check: No Comilla centre among the 117 ranked centres or the 22 associate centres. [Z/Yen and China Development Institute](https://www.longfinance.net/documents/4481/GFCI_40_Report_2026.09.16_v1.2.pdf); period GFCI 40 (September 2026); Comilla (no published financial centre); locator: Table 1, GFCI 40 Ranks And Ratings (117 centres), and Table 2, GFCI 40 Associate Centres (22 centres); independent ranking
-- **Startup Ecosystem Tier:** insufficient evidence (A comparable global ecosystem position for the metro in the 2026 StartupBlink index.)
+- **Startup Ecosystem Tier:** Outside the top 1,000. Source: StartupBlink 2026 · top 1,000 coverage: Outside the global top 1,000. No exact rank assigned. [StartupBlink](https://www.startupblink.com/startup-ecosystem/bangladesh); period 2026 Global Startup Ecosystem Index; Comilla functional area (FUA 4316, 2015); locator: Bangladesh · two cities in the global top 1,000 · Dhaka and Chattogram; checked 2026-12-16; independent ranking
 - **Professional Services Depth:** insufficient evidence (A comparable measure and a published rule for assigning the tier.)
 - **Luxury Real Estate Market:** insufficient evidence (A comparable measure and a published rule for assigning the tier.)
 - **Metro GDP (PPP):** Int$ 68.2B PPP. Source: Metro GDP (PPP): 68,249,623,898.723 2021 international dollars. [Kummu, Kosonen & Masoumzadeh Sayyar · Aalto University](https://zenodo.org/records/18429133); period 2024 annual data, weighted by 2025 population; Comilla functional area (FUA 4316, 2015); locator: rast_adm2_gdp_perCapita_1990_2024.tif, gdp_pc_2024 band; research dataset
 - **Metro GDP per capita (PPP):** Int$ 7,200 PPP. Source: Metro GDP per capita (PPP): 7,225.504 2021 international dollars per resident. [Kummu, Kosonen & Masoumzadeh Sayyar · Aalto University](https://zenodo.org/records/18429133); period 2024 annual data, weighted by 2025 population; Comilla functional area (FUA 4316, 2015); locator: rast_adm2_gdp_perCapita_1990_2024.tif, gdp_pc_2024 band; research dataset
-- **GaWC global city classification:** insufficient evidence (A verified node match in the same edition. An unlisted node has an unknown classification.)
+- **GaWC global city classification:** Unlisted. Source: GaWC global city classification: Unlisted class. [Globalization and World Cities Research Network](https://gawc.lboro.ac.uk/gawc-worlds/the-world-according-to-gawc/world-cities-2026/); period 2026 edition; Comilla; locator: All 12 classification columns · Comilla, Cumilla; checked 2026-12-16; research dataset
 
 ### Connectivity
 
@@ -156,9 +189,9 @@ Every recorded input with its sources. The JSON file adds each source’s full c
 - **Elite University Presence:** absent. Source: QS 2027 · world top 50: No matched institution in the published world top 50. [QS World University Rankings](https://www.topuniversities.com/world-university-rankings?items_per_page=100); period QS World University Rankings 2027; Comilla functional area (FUA 4316, 2015); locator: QS 2027 · world top 50 · Comilla; checked 2026-12-16; independent ranking
 - **Major Research Cluster:** absent. Source: WIPO Global Innovation Index · top 100 clusters: No cluster named for this metro in the 2026 top 100. [World Intellectual Property Organization](https://www.wipo.int/web-publications/global-innovation-index-2026/en/gii-2026-ranking-of-world-s-top-100-innovation-clusters.html); period 2026 Global Innovation Index; Publisher’s named entry for Comilla; locator: Map 1 · No cluster named for this metro in the 2026 top 100.; checked 2026-12-16; official record
 - **Innovation Districts:** insufficient evidence (Evidence for the defined asset, or a register that establishes its absence.)
-- **University Tier:** insufficient evidence (A comparable measure and a published rule for assigning the tier.)
+- **University Tier:** Unlisted. Source: QS World University Rankings 2027 · institutional coverage: No local institution listed in this edition. [QS World University Rankings](https://www.topuniversities.com/world-university-rankings); period 2027 edition; Comilla functional area (FUA 4316, 2015); locator: Bangladesh · Comilla and Cumilla · all 1,504 published institutions; checked 2026-12-16; independent ranking
 - **Tech Talent Depth:** insufficient evidence (A comparable measure and a published rule for assigning the tier.)
-- **Startup Ecosystem Tier:** insufficient evidence (A comparable global ecosystem position for the metro in the 2026 StartupBlink index.)
+- **Startup Ecosystem Tier:** Outside the top 1,000. Source: StartupBlink 2026 · top 1,000 coverage: Outside the global top 1,000. No exact rank assigned. [StartupBlink](https://www.startupblink.com/startup-ecosystem/bangladesh); period 2026 Global Startup Ecosystem Index; Comilla functional area (FUA 4316, 2015); locator: Bangladesh · two cities in the global top 1,000 · Dhaka and Chattogram; checked 2026-12-16; independent ranking
 
 ### Governance & Institutions
 
@@ -229,6 +262,6 @@ No tracked properties recorded.
 
 ## How to cite
 
-Metroportal. “Comilla.” Metropolitan Prestige Index, model 1.7.0, data as of 2026-12-16. https://mp.vstxx.com/metros/comilla/
+Metroportal. “Comilla.” Metropolitan Prestige Index, model 1.8.0, data as of 2026-12-16. https://mp.vstxx.com/metros/comilla/
 
 The sites’ text, design, code and the compiled index are © Metroportal. You may quote and cite them with a link to the source page. Data, photos, fonts and maps from third parties remain under their own licences. See [Credits and disclaimers](#notices).

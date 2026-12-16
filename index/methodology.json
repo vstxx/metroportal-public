@@ -2,12 +2,12 @@
   "title": "Methodology and scoring formulas",
   "publisher": "Metroportal",
   "dataset": "Metropolitan Prestige Index",
-  "modelVersion": "1.7.0",
+  "modelVersion": "1.8.0",
   "dataUpdated": "2026-12-16",
   "licence": "CC-BY-4.0",
   "source": "https://mp.vstxx.com",
   "data": {
-    "modelVersion": "1.7.0",
+    "modelVersion": "1.8.0",
     "dataUpdated": "2026-12-16",
     "cohort": "The 50 most populous of 9031 JRC/OECD functional urban areas by 2025 population (2015 boundaries), plus special additions chosen editorially.",
     "eligibility": "A metro is scored only when every scored component has evidence. Missing values are never treated as zero.",
@@ -58,7 +58,7 @@
             "id": "economy.gawcClassification",
             "label": "GaWC global city classification",
             "weight": 0.4,
-            "rule": "Published class from Sufficiency (1/12) through Alpha++ (12/12).",
+            "rule": "Published class from Sufficiency (1/12) through Alpha++ (12/12). A verified non-listing scores zero.",
             "fields": 1
           },
           {

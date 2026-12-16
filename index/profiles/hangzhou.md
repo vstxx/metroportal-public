@@ -1,13 +1,13 @@
 # Hangzhou: Metropolitan Prestige Index
 
-> Hangzhou, China, is a research candidate with no published score or rank.
+> Hangzhou, China, ranks #16 of 51 on the Metropolitan Prestige Index with 50.3 of 100 points (model 1.8.0, data as of 2026-12-16).
 
 The metro is JRC/OECD functional urban area 10078 (Hangzhou, 2015 boundary): the urban centre and its commuting zone. [Open the interactive profile](/#city/hangzhou) · [All evidence as JSON](/data/metros/hangzhou.json) · [Rankings](/rankings/)
 
 | Figure | Value |
 | --- | ---: |
-| Prestige Index rank | Unranked |
-| Prestige Index score | Unavailable |
+| Prestige Index rank | #16 of 51 |
+| Prestige Index score | 50.3 / 100 |
 | World rank by metro population | #45 of 9,031 |
 | 2025 metro population (projection) | 9,674,729 |
 | 2015 metro population (estimate) | 8,969,959 |
@@ -16,9 +16,42 @@ The metro is JRC/OECD functional urban area 10078 (Hangzhou, 2015 boundary): the
 
 
 
-## Research status
+## Score breakdown
 
-Awaiting inclusion in the release cohort.
+Category scores run from 0 to 100. Points are the category score multiplied by its weight; they add up to the overall score.
+
+| Category or component | Weight | Score | Points |
+| --- | --- | ---: | ---: |
+| **Hospitality & luxury lifestyle** | 27% of index | 40.2 | 10.86 |
+| Ultra-luxury hotel brands | 35% of category | 6.9 | |
+| Premium hotel brands | 15% of category | 35.7 | |
+| Tracked luxury hotels | 30% of category | 74.9 | |
+| Tracked ultra-luxury hotels | 20% of category | 50.0 | |
+| **Economy & global business** | 18% of index | 59.4 | 10.69 |
+| GaWC global city classification | 40% of category | 66.7 | |
+| Metropolitan economic output | 25% of category | 52.6 | |
+| Global 500 headquarters | 25% of category | 67.1 | |
+| Financial centre rank (GFCI) | 10% of category | 28.1 | |
+| **Connectivity & infrastructure** | 14% of index | 54.8 | 7.68 |
+| International air destinations | 45% of category | 13.5 | |
+| Airport passenger volume | 25% of category | 75.0 | |
+| Operating high-speed rail | 30% of category | 100.0 | |
+| **Skyline & architecture** | 13% of index | 76.3 | 9.92 |
+| Completed buildings 150 m+ | 50% of category | 85.1 | |
+| Completed buildings 200 m+ | 30% of category | 82.0 | |
+| Completed supertall buildings (300 m+) | 20% of category | 45.8 | |
+| **Governance & global influence** | 10% of index | 0.0 | 0.00 |
+| Foreign diplomatic networks | 100% of category | 0.0 | |
+| **Heritage & global events** | 8% of index | 63.7 | 5.09 |
+| Cultural World Heritage properties | 50% of category | 77.4 | |
+| Olympic host | 25% of category | 0.0 | |
+| FIFA World Cup host | 25% of category | 100.0 | |
+| **Knowledge & innovation** | 7% of index | 60.5 | 4.24 |
+| Highest-ranked university | 55% of category | 66.4 | |
+| Research and innovation cluster | 30% of category | 44.3 | |
+| Startup ecosystem | 15% of category | 71.6 | |
+| **Air quality** | 3% of index | 59.1 | 1.77 |
+| Annual PM₂.₅ concentration | 100% of category | 59.1 | |
 
 ## Evidence register
 
@@ -246,6 +279,6 @@ Every recorded input with its sources. The JSON file adds each source’s full c
 
 ## How to cite
 
-Metroportal. “Hangzhou.” Metropolitan Prestige Index, model 1.7.0, data as of 2026-12-16. https://mp.vstxx.com/metros/hangzhou/
+Metroportal. “Hangzhou.” Metropolitan Prestige Index, model 1.8.0, data as of 2026-12-16. https://mp.vstxx.com/metros/hangzhou/
 
 The sites’ text, design, code and the compiled index are © Metroportal. You may quote and cite them with a link to the source page. Data, photos, fonts and maps from third parties remain under their own licences. See [Credits and disclaimers](#notices).

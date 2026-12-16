@@ -1,13 +1,13 @@
 # Hyderabad: Metropolitan Prestige Index
 
-> Hyderabad, India, is a research candidate with no published score or rank.
+> Hyderabad, India, ranks #38 of 51 on the Metropolitan Prestige Index with 21.2 of 100 points (model 1.8.0, data as of 2026-12-16).
 
 The metro is JRC/OECD functional urban area 9045 (Hyderabad, 2015 boundary): the urban centre and its commuting zone. [Open the interactive profile](/#city/hyderabad) · [All evidence as JSON](/data/metros/hyderabad.json) · [Rankings](/rankings/)
 
 | Figure | Value |
 | --- | ---: |
-| Prestige Index rank | Unranked |
-| Prestige Index score | Unavailable |
+| Prestige Index rank | #38 of 51 |
+| Prestige Index score | 21.2 / 100 |
 | World rank by metro population | #41 of 9,031 |
 | 2025 metro population (projection) | 9,903,816 |
 | 2015 metro population (estimate) | 8,989,478 |
@@ -16,9 +16,42 @@ The metro is JRC/OECD functional urban area 9045 (Hyderabad, 2015 boundary): the
 
 
 
-## Research status
+## Score breakdown
 
-Awaiting inclusion in the release cohort.
+Category scores run from 0 to 100. Points are the category score multiplied by its weight; they add up to the overall score.
+
+| Category or component | Weight | Score | Points |
+| --- | --- | ---: | ---: |
+| **Hospitality & luxury lifestyle** | 27% of index | 23.7 | 6.39 |
+| Ultra-luxury hotel brands | 35% of category | 3.4 | |
+| Premium hotel brands | 15% of category | 10.7 | |
+| Tracked luxury hotels | 30% of category | 52.9 | |
+| Tracked ultra-luxury hotels | 20% of category | 25.0 | |
+| **Economy & global business** | 18% of index | 34.4 | 6.18 |
+| GaWC global city classification | 40% of category | 58.3 | |
+| Metropolitan economic output | 25% of category | 44.1 | |
+| Global 500 headquarters | 25% of category | 0.0 | |
+| Financial centre rank (GFCI) | 10% of category | 0.0 | |
+| **Connectivity & infrastructure** | 14% of index | 20.7 | 2.89 |
+| International air destinations | 45% of category | 13.5 | |
+| Airport passenger volume | 25% of category | 58.3 | |
+| Operating high-speed rail | 30% of category | 0.0 | |
+| **Skyline & architecture** | 13% of index | 21.7 | 2.82 |
+| Completed buildings 150 m+ | 50% of category | 43.4 | |
+| Completed buildings 200 m+ | 30% of category | 0.0 | |
+| Completed supertall buildings (300 m+) | 20% of category | 0.0 | |
+| **Governance & global influence** | 10% of index | 4.5 | 0.45 |
+| Foreign diplomatic networks | 100% of category | 4.5 | |
+| **Heritage & global events** | 8% of index | 0.0 | 0.00 |
+| Cultural World Heritage properties | 50% of category | 0.0 | |
+| Olympic host | 25% of category | 0.0 | |
+| FIFA World Cup host | 25% of category | 0.0 | |
+| **Knowledge & innovation** | 7% of index | 10.8 | 0.76 |
+| Highest-ranked university | 55% of category | 2.9 | |
+| Research and innovation cluster | 30% of category | 0.0 | |
+| Startup ecosystem | 15% of category | 61.5 | |
+| **Air quality** | 3% of index | 57.2 | 1.72 |
+| Annual PM₂.₅ concentration | 100% of category | 57.2 | |
 
 ## Evidence register
 
@@ -235,6 +268,6 @@ Every recorded input with its sources. The JSON file adds each source’s full c
 
 ## How to cite
 
-Metroportal. “Hyderabad.” Metropolitan Prestige Index, model 1.7.0, data as of 2026-12-16. https://mp.vstxx.com/metros/hyderabad/
+Metroportal. “Hyderabad.” Metropolitan Prestige Index, model 1.8.0, data as of 2026-12-16. https://mp.vstxx.com/metros/hyderabad/
 
 The sites’ text, design, code and the compiled index are © Metroportal. You may quote and cite them with a link to the source page. Data, photos, fonts and maps from third parties remain under their own licences. See [Credits and disclaimers](#notices).

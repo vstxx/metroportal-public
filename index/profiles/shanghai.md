@@ -1,12 +1,12 @@
 # Shanghai: Metropolitan Prestige Index
 
-> Shanghai, China, ranks #4 of 21 on the Metropolitan Prestige Index with 73.3 of 100 points (model 1.7.0, data as of 2026-12-16).
+> Shanghai, China, ranks #6 of 51 on the Metropolitan Prestige Index with 73.3 of 100 points (model 1.8.0, data as of 2026-12-16).
 
 The metro is JRC/OECD functional urban area 10097 (Shanghai, 2015 boundary): the urban centre and its commuting zone. [Open the interactive profile](/#city/shanghai) · [All evidence as JSON](/data/metros/shanghai.json) · [Rankings](/rankings/)
 
 | Figure | Value |
 | --- | ---: |
-| Prestige Index rank | #4 of 21 |
+| Prestige Index rank | #6 of 51 |
 | Prestige Index score | 73.3 / 100 |
 | World rank by metro population | #4 of 9,031 |
 | 2025 metro population (projection) | 32,469,512 |
@@ -307,6 +307,6 @@ Every recorded input with its sources. The JSON file adds each source’s full c
 
 ## How to cite
 
-Metroportal. “Shanghai.” Metropolitan Prestige Index, model 1.7.0, data as of 2026-12-16. https://mp.vstxx.com/metros/shanghai/
+Metroportal. “Shanghai.” Metropolitan Prestige Index, model 1.8.0, data as of 2026-12-16. https://mp.vstxx.com/metros/shanghai/
 
 The sites’ text, design, code and the compiled index are © Metroportal. You may quote and cite them with a link to the source page. Data, photos, fonts and maps from third parties remain under their own licences. See [Credits and disclaimers](#notices).

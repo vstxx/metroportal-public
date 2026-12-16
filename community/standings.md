@@ -1,6 +1,6 @@
 # Metroportal Community standings
 
-Live vote counts from https://mpc.vstxx.com, as of 2026-12-16T19:42:53.000Z. Votes are anonymous totals of accepted ballots. Support is the share of accepted ballots in that ranking that include the entry. Community votes do not affect the Metropolitan Prestige Index.
+Live vote counts from https://mpc.vstxx.com, as of 2026-12-16T20:10:59.000Z. Votes are anonymous totals of accepted ballots. Support is the share of accepted ballots in that ranking that include the entry. Community votes do not affect the Metropolitan Prestige Index.
 
 Cite as: Metroportal Community, “<ranking title>”, https://mpc.vstxx.com/ (retrieved <date>). Methodology: https://mpc.vstxx.com/llms.txt
 
@@ -58,7 +58,7 @@ Cite as: Metroportal Community, “<ranking title>”, https://mpc.vstxx.com/ (r
 
 ## Best real estate investments
 
-0 accepted ballots, counted 2026-12-16T19:42:53.000Z.
+0 accepted ballots, counted 2026-12-16T20:10:59.000Z.
 
 No votes yet.
 
@@ -100,7 +100,7 @@ No votes yet.
 
 ## Skyscraper of the Month 2026-12
 
-1 accepted ballots, counted 2026-12-16T19:42:53.000Z.
+1 accepted ballots, counted 2026-12-16T20:10:59.000Z.
 
 | Rank | Entry | City | Country | Votes | Support |
 | ---: | --- | --- | --- | ---: | ---: |

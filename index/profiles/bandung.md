@@ -1,24 +1,57 @@
 # Bandung: Metropolitan Prestige Index
 
-> Bandung, Indonesia, is a research candidate with no published score or rank.
+> Bandung, Indonesia, ranks #47 of 51 on the Metropolitan Prestige Index with 10.1 of 100 points (model 1.8.0, data as of 2026-12-16).
 
 The metro is JRC/OECD functional urban area 5107 (Bandung, 2015 boundary): the urban centre and its commuting zone. [Open the interactive profile](/#city/bandung) · [All evidence as JSON](/data/metros/bandung.json) · [Rankings](/rankings/)
 
 | Figure | Value |
 | --- | ---: |
-| Prestige Index rank | Unranked |
-| Prestige Index score | Unavailable |
+| Prestige Index rank | #47 of 51 |
+| Prestige Index score | 10.1 / 100 |
 | World rank by metro population | #40 of 9,031 |
 | 2025 metro population (projection) | 10,218,115 |
 | 2015 metro population (estimate) | 9,426,661 |
 | Metro area | 2,312 km² |
-| Research completeness | 118 of 119 required fields |
+| Research completeness | 119 of 119 required fields |
 
 
 
-## Research status
+## Score breakdown
 
-Missing scoring inputs include GaWC global city classification.
+Category scores run from 0 to 100. Points are the category score multiplied by its weight; they add up to the overall score.
+
+| Category or component | Weight | Score | Points |
+| --- | --- | ---: | ---: |
+| **Hospitality & luxury lifestyle** | 27% of index | 5.8 | 1.57 |
+| Ultra-luxury hotel brands | 35% of category | 0.0 | |
+| Premium hotel brands | 15% of category | 3.6 | |
+| Tracked luxury hotels | 30% of category | 17.6 | |
+| Tracked ultra-luxury hotels | 20% of category | 0.0 | |
+| **Economy & global business** | 18% of index | 4.5 | 0.80 |
+| GaWC global city classification | 40% of category | 0.0 | |
+| Metropolitan economic output | 25% of category | 17.9 | |
+| Global 500 headquarters | 25% of category | 0.0 | |
+| Financial centre rank (GFCI) | 10% of category | 0.0 | |
+| **Connectivity & infrastructure** | 14% of index | 30.0 | 4.20 |
+| International air destinations | 45% of category | 0.0 | |
+| Airport passenger volume | 25% of category | 0.0 | |
+| Operating high-speed rail | 30% of category | 100.0 | |
+| **Skyline & architecture** | 13% of index | 0.0 | 0.00 |
+| Completed buildings 150 m+ | 50% of category | 0.0 | |
+| Completed buildings 200 m+ | 30% of category | 0.0 | |
+| Completed supertall buildings (300 m+) | 20% of category | 0.0 | |
+| **Governance & global influence** | 10% of index | 0.0 | 0.00 |
+| Foreign diplomatic networks | 100% of category | 0.0 | |
+| **Heritage & global events** | 8% of index | 0.0 | 0.00 |
+| Cultural World Heritage properties | 50% of category | 0.0 | |
+| Olympic host | 25% of category | 0.0 | |
+| FIFA World Cup host | 25% of category | 0.0 | |
+| **Knowledge & innovation** | 7% of index | 19.2 | 1.34 |
+| Highest-ranked university | 55% of category | 27.1 | |
+| Research and innovation cluster | 30% of category | 0.0 | |
+| Startup ecosystem | 15% of category | 28.6 | |
+| **Air quality** | 3% of index | 71.4 | 2.14 |
+| Annual PM₂.₅ concentration | 100% of category | 71.4 | |
 
 ## Evidence register
 
@@ -36,7 +69,7 @@ Every recorded input with its sources. The JSON file adds each source’s full c
 - **Luxury Real Estate Market:** insufficient evidence (A comparable measure and a published rule for assigning the tier.)
 - **Metro GDP (PPP):** Int$ 112.4B PPP. Source: Metro GDP (PPP): 112,371,508,632.413 2021 international dollars. [Kummu, Kosonen & Masoumzadeh Sayyar · Aalto University](https://zenodo.org/records/18429133); period 2024 annual data, weighted by 2025 population; Bandung functional area (FUA 5107, 2015); locator: rast_adm2_gdp_perCapita_1990_2024.tif, gdp_pc_2024 band; research dataset
 - **Metro GDP per capita (PPP):** Int$ 11,000 PPP. Source: Metro GDP per capita (PPP): 10,997.284 2021 international dollars per resident. [Kummu, Kosonen & Masoumzadeh Sayyar · Aalto University](https://zenodo.org/records/18429133); period 2024 annual data, weighted by 2025 population; Bandung functional area (FUA 5107, 2015); locator: rast_adm2_gdp_perCapita_1990_2024.tif, gdp_pc_2024 band; research dataset
-- **GaWC global city classification:** insufficient evidence (A verified node match in the same edition. An unlisted node has an unknown classification.)
+- **GaWC global city classification:** Unlisted. Source: GaWC global city classification: Unlisted class. [Globalization and World Cities Research Network](https://gawc.lboro.ac.uk/gawc-worlds/the-world-according-to-gawc/world-cities-2026/); period 2026 edition; Bandung; locator: All 12 classification columns · Bandung, Bandoeng, Cimahi; checked 2026-12-16; research dataset
 
 ### Connectivity
 
@@ -229,6 +262,6 @@ Every recorded input with its sources. The JSON file adds each source’s full c
 
 ## How to cite
 
-Metroportal. “Bandung.” Metropolitan Prestige Index, model 1.7.0, data as of 2026-12-16. https://mp.vstxx.com/metros/bandung/
+Metroportal. “Bandung.” Metropolitan Prestige Index, model 1.8.0, data as of 2026-12-16. https://mp.vstxx.com/metros/bandung/
 
 The sites’ text, design, code and the compiled index are © Metroportal. You may quote and cite them with a link to the source page. Data, photos, fonts and maps from third parties remain under their own licences. See [Credits and disclaimers](#notices).

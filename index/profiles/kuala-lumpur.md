@@ -1,13 +1,13 @@
 # Kuala Lumpur: Metropolitan Prestige Index
 
-> Kuala Lumpur, Malaysia, is a research candidate with no published score or rank.
+> Kuala Lumpur, Malaysia, ranks #15 of 51 on the Metropolitan Prestige Index with 50.4 of 100 points (model 1.8.0, data as of 2026-12-16).
 
 The metro is JRC/OECD functional urban area 1322 (Kuala Lumpur, 2015 boundary): the urban centre and its commuting zone. [Open the interactive profile](/#city/kuala-lumpur) · [All evidence as JSON](/data/metros/kuala-lumpur.json) · [Rankings](/rankings/)
 
 | Figure | Value |
 | --- | ---: |
-| Prestige Index rank | Unranked |
-| Prestige Index score | Unavailable |
+| Prestige Index rank | #15 of 51 |
+| Prestige Index score | 50.4 / 100 |
 | World rank by metro population | #43 of 9,031 |
 | 2025 metro population (projection) | 9,878,217 |
 | 2015 metro population (estimate) | 7,905,492 |
@@ -16,9 +16,42 @@ The metro is JRC/OECD functional urban area 1322 (Kuala Lumpur, 2015 boundary): 
 
 
 
-## Research status
+## Score breakdown
 
-Awaiting inclusion in the release cohort.
+Category scores run from 0 to 100. Points are the category score multiplied by its weight; they add up to the overall score.
+
+| Category or component | Weight | Score | Points |
+| --- | --- | ---: | ---: |
+| **Hospitality & luxury lifestyle** | 27% of index | 45.9 | 12.40 |
+| Ultra-luxury hotel brands | 35% of category | 17.2 | |
+| Premium hotel brands | 15% of category | 35.7 | |
+| Tracked luxury hotels | 30% of category | 72.1 | |
+| Tracked ultra-luxury hotels | 20% of category | 64.6 | |
+| **Economy & global business** | 18% of index | 59.3 | 10.67 |
+| GaWC global city classification | 40% of category | 83.3 | |
+| Metropolitan economic output | 25% of category | 65.7 | |
+| Global 500 headquarters | 25% of category | 20.2 | |
+| Financial centre rank (GFCI) | 10% of category | 44.9 | |
+| **Connectivity & infrastructure** | 14% of index | 3.1 | 0.44 |
+| International air destinations | 45% of category | 3.0 | |
+| Airport passenger volume | 25% of category | 7.1 | |
+| Operating high-speed rail | 30% of category | 0.0 | |
+| **Skyline & architecture** | 13% of index | 95.5 | 12.41 |
+| Completed buildings 150 m+ | 50% of category | 99.5 | |
+| Completed buildings 200 m+ | 30% of category | 94.7 | |
+| Completed supertall buildings (300 m+) | 20% of category | 86.7 | |
+| **Governance & global influence** | 10% of index | 75.8 | 7.58 |
+| Foreign diplomatic networks | 100% of category | 75.8 | |
+| **Heritage & global events** | 8% of index | 19.3 | 1.55 |
+| Cultural World Heritage properties | 50% of category | 38.7 | |
+| Olympic host | 25% of category | 0.0 | |
+| FIFA World Cup host | 25% of category | 0.0 | |
+| **Knowledge & innovation** | 7% of index | 43.7 | 3.06 |
+| Highest-ranked university | 55% of category | 62.6 | |
+| Research and innovation cluster | 30% of category | 2.3 | |
+| Startup ecosystem | 15% of category | 57.4 | |
+| **Air quality** | 3% of index | 75.7 | 2.27 |
+| Annual PM₂.₅ concentration | 100% of category | 75.7 | |
 
 ## Evidence register
 
@@ -244,6 +277,6 @@ Every recorded input with its sources. The JSON file adds each source’s full c
 
 ## How to cite
 
-Metroportal. “Kuala Lumpur.” Metropolitan Prestige Index, model 1.7.0, data as of 2026-12-16. https://mp.vstxx.com/metros/kuala-lumpur/
+Metroportal. “Kuala Lumpur.” Metropolitan Prestige Index, model 1.8.0, data as of 2026-12-16. https://mp.vstxx.com/metros/kuala-lumpur/
 
 The sites’ text, design, code and the compiled index are © Metroportal. You may quote and cite them with a link to the source page. Data, photos, fonts and maps from third parties remain under their own licences. See [Credits and disclaimers](#notices).

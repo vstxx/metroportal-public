@@ -1,24 +1,57 @@
 # Luanda: Metropolitan Prestige Index
 
-> Luanda, Angola, is a research candidate with no published score or rank.
+> Luanda, Angola, ranks #46 of 51 on the Metropolitan Prestige Index with 10.2 of 100 points (model 1.8.0, data as of 2026-12-16).
 
 The metro is JRC/OECD functional urban area 506 (Luanda, 2015 boundary): the urban centre and its commuting zone. [Open the interactive profile](/#city/luanda) · [All evidence as JSON](/data/metros/luanda.json) · [Rankings](/rankings/)
 
 | Figure | Value |
 | --- | ---: |
-| Prestige Index rank | Unranked |
-| Prestige Index score | Unavailable |
+| Prestige Index rank | #46 of 51 |
+| Prestige Index score | 10.2 / 100 |
 | World rank by metro population | #31 of 9,031 |
 | 2025 metro population (projection) | 11,888,453 |
 | 2015 metro population (estimate) | 7,453,150 |
 | Metro area | 1,941 km² |
-| Research completeness | 118 of 119 required fields |
+| Research completeness | 119 of 119 required fields |
 
 
 
-## Research status
+## Score breakdown
 
-Missing scoring inputs include Highest-ranked university.
+Category scores run from 0 to 100. Points are the category score multiplied by its weight; they add up to the overall score.
+
+| Category or component | Weight | Score | Points |
+| --- | --- | ---: | ---: |
+| **Hospitality & luxury lifestyle** | 27% of index | 5.8 | 1.57 |
+| Ultra-luxury hotel brands | 35% of category | 0.0 | |
+| Premium hotel brands | 15% of category | 3.6 | |
+| Tracked luxury hotels | 30% of category | 17.6 | |
+| Tracked ultra-luxury hotels | 20% of category | 0.0 | |
+| **Economy & global business** | 18% of index | 8.9 | 1.60 |
+| GaWC global city classification | 40% of category | 8.3 | |
+| Metropolitan economic output | 25% of category | 22.2 | |
+| Global 500 headquarters | 25% of category | 0.0 | |
+| Financial centre rank (GFCI) | 10% of category | 0.0 | |
+| **Connectivity & infrastructure** | 14% of index | 5.9 | 0.83 |
+| International air destinations | 45% of category | 11.5 | |
+| Airport passenger volume | 25% of category | 3.0 | |
+| Operating high-speed rail | 30% of category | 0.0 | |
+| **Skyline & architecture** | 13% of index | 0.0 | 0.00 |
+| Completed buildings 150 m+ | 50% of category | 0.0 | |
+| Completed buildings 200 m+ | 30% of category | 0.0 | |
+| Completed supertall buildings (300 m+) | 20% of category | 0.0 | |
+| **Governance & global influence** | 10% of index | 37.9 | 3.79 |
+| Foreign diplomatic networks | 100% of category | 37.9 | |
+| **Heritage & global events** | 8% of index | 0.0 | 0.00 |
+| Cultural World Heritage properties | 50% of category | 0.0 | |
+| Olympic host | 25% of category | 0.0 | |
+| FIFA World Cup host | 25% of category | 0.0 | |
+| **Knowledge & innovation** | 7% of index | 2.4 | 0.17 |
+| Highest-ranked university | 55% of category | 0.0 | |
+| Research and innovation cluster | 30% of category | 0.0 | |
+| Startup ecosystem | 15% of category | 16.3 | |
+| **Air quality** | 3% of index | 74.8 | 2.24 |
+| Annual PM₂.₅ concentration | 100% of category | 74.8 | |
 
 ## Evidence register
 
@@ -156,7 +189,7 @@ Every recorded input with its sources. The JSON file adds each source’s full c
 - **Elite University Presence:** absent. Source: QS 2027 · world top 50: No matched institution in the published world top 50. [QS World University Rankings](https://www.topuniversities.com/world-university-rankings?items_per_page=100); period QS World University Rankings 2027; Luanda functional area (FUA 506, 2015); locator: QS 2027 · world top 50 · Luanda; checked 2026-12-16; independent ranking
 - **Major Research Cluster:** absent. Source: WIPO Global Innovation Index · top 100 clusters: No cluster named for this metro in the 2026 top 100. [World Intellectual Property Organization](https://www.wipo.int/web-publications/global-innovation-index-2026/en/gii-2026-ranking-of-world-s-top-100-innovation-clusters.html); period 2026 Global Innovation Index; Publisher’s named entry for Luanda; locator: Map 1 · No cluster named for this metro in the 2026 top 100.; checked 2026-12-16; official record
 - **Innovation Districts:** present. Source: Innovation campus, incubator or technology district: Luanda Science and Technology Park in Maianga. [International Association of Science Parks](https://www.iasp.ws/Activities/News/Luanda-Science-and-Technology-Park-strengthens-Angola-s-innovation-ecosystem); period As reviewed 2026-12-16; Luanda functional area (FUA 506, 2015); locator: Luanda · Luanda Science and Technology Park in Maianga; checked 2026-12-16; self-published
-- **University Tier:** insufficient evidence (A comparable measure and a published rule for assigning the tier.)
+- **University Tier:** Unlisted. Source: QS World University Rankings 2027 · institutional coverage: No local institution listed in this edition. [QS World University Rankings](https://www.topuniversities.com/world-university-rankings); period 2027 edition; Luanda functional area (FUA 506, 2015); locator: Angola · Luanda · all 1,504 published institutions; checked 2026-12-16; independent ranking
 - **Tech Talent Depth:** insufficient evidence (A comparable measure and a published rule for assigning the tier.)
 - **Startup Ecosystem Tier:** limited. Source: 2026 Global Startup Ecosystem Index · Luanda world rank: 473 world rank. [StartupBlink](https://www.startupblink.com/startup-ecosystem/luanda-ao); period 2026 Global Startup Ecosystem Index; Publisher’s named ecosystem for Luanda; locator: Luanda ecosystem profile · 2026 global ranking; checked 2026-12-16; independent ranking
 
@@ -229,6 +262,6 @@ Every recorded input with its sources. The JSON file adds each source’s full c
 
 ## How to cite
 
-Metroportal. “Luanda.” Metropolitan Prestige Index, model 1.7.0, data as of 2026-12-16. https://mp.vstxx.com/metros/luanda/
+Metroportal. “Luanda.” Metropolitan Prestige Index, model 1.8.0, data as of 2026-12-16. https://mp.vstxx.com/metros/luanda/
 
 The sites’ text, design, code and the compiled index are © Metroportal. You may quote and cite them with a link to the source page. Data, photos, fonts and maps from third parties remain under their own licences. See [Credits and disclaimers](#notices).

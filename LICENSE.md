@@ -39,7 +39,7 @@ Checked 2026-12-15. This file says which terms apply to each dataset in this rep
 
 ## Third-party figures
 
-The evidence registers, observations and profiles quote individual figures from 773 publishers. Each figure names its publisher, URL, period and geography. The rights in each figure stay with its publisher; the CC licences above cover Metroportal’s selection, arrangement and own values, not the quoted figures themselves. When you reuse a figure, cite its publisher.
+The evidence registers, observations and profiles quote individual figures from 777 publishers. Each figure names its publisher, URL, period and geography. The rights in each figure stay with its publisher; the CC licences above cover Metroportal’s selection, arrangement and own values, not the quoted figures themselves. When you reuse a figure, cite its publisher.
 
 Status of the main inputs, checked against each publisher’s own pages:
 

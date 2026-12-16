@@ -1,12 +1,12 @@
 # Warsaw: Metropolitan Prestige Index
 
-> Warsaw, Poland, ranks #14 of 21 on the Metropolitan Prestige Index with 44.6 of 100 points (model 1.7.0, data as of 2026-12-16). It is a special addition outside the population top 50 (world population rank #223).
+> Warsaw, Poland, ranks #23 of 51 on the Metropolitan Prestige Index with 44.6 of 100 points (model 1.8.0, data as of 2026-12-16). It is a special addition outside the population top 50 (world population rank #223).
 
 The metro is JRC/OECD functional urban area 3222 (Warsaw, 2015 boundary): the urban centre and its commuting zone. [Open the interactive profile](/#city/warsaw) · [All evidence as JSON](/data/metros/warsaw.json) · [Rankings](/rankings/)
 
 | Figure | Value |
 | --- | ---: |
-| Prestige Index rank | #14 of 21 |
+| Prestige Index rank | #23 of 51 |
 | Prestige Index score | 44.6 / 100 |
 | World rank by metro population | #223 of 9,031 |
 | 2025 metro population (projection) | 2,986,433 |
@@ -268,6 +268,6 @@ Every recorded input with its sources. The JSON file adds each source’s full c
 
 ## How to cite
 
-Metroportal. “Warsaw.” Metropolitan Prestige Index, model 1.7.0, data as of 2026-12-16. https://mp.vstxx.com/metros/warsaw/
+Metroportal. “Warsaw.” Metropolitan Prestige Index, model 1.8.0, data as of 2026-12-16. https://mp.vstxx.com/metros/warsaw/
 
 The sites’ text, design, code and the compiled index are © Metroportal. You may quote and cite them with a link to the source page. Data, photos, fonts and maps from third parties remain under their own licences. See [Credits and disclaimers](#notices).

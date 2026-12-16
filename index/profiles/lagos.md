@@ -1,13 +1,13 @@
 # Lagos: Metropolitan Prestige Index
 
-> Lagos, Nigeria, is a research candidate with no published score or rank.
+> Lagos, Nigeria, ranks #45 of 51 on the Metropolitan Prestige Index with 11.8 of 100 points (model 1.8.0, data as of 2026-12-16).
 
 The metro is JRC/OECD functional urban area 865 (Lagos, 2015 boundary): the urban centre and its commuting zone. [Open the interactive profile](/#city/lagos) · [All evidence as JSON](/data/metros/lagos.json) · [Rankings](/rankings/)
 
 | Figure | Value |
 | --- | ---: |
-| Prestige Index rank | Unranked |
-| Prestige Index score | Unavailable |
+| Prestige Index rank | #45 of 51 |
+| Prestige Index score | 11.8 / 100 |
 | World rank by metro population | #29 of 9,031 |
 | 2025 metro population (projection) | 13,830,607 |
 | 2015 metro population (estimate) | 11,986,326 |
@@ -16,9 +16,42 @@ The metro is JRC/OECD functional urban area 865 (Lagos, 2015 boundary): the urba
 
 
 
-## Research status
+## Score breakdown
 
-Awaiting inclusion in the release cohort.
+Category scores run from 0 to 100. Points are the category score multiplied by its weight; they add up to the overall score.
+
+| Category or component | Weight | Score | Points |
+| --- | --- | ---: | ---: |
+| **Hospitality & luxury lifestyle** | 27% of index | 0.0 | 0.00 |
+| Ultra-luxury hotel brands | 35% of category | 0.0 | |
+| Premium hotel brands | 15% of category | 0.0 | |
+| Tracked luxury hotels | 30% of category | 0.0 | |
+| Tracked ultra-luxury hotels | 20% of category | 0.0 | |
+| **Economy & global business** | 18% of index | 26.0 | 4.68 |
+| GaWC global city classification | 40% of category | 50.0 | |
+| Metropolitan economic output | 25% of category | 23.3 | |
+| Global 500 headquarters | 25% of category | 0.0 | |
+| Financial centre rank (GFCI) | 10% of category | 1.8 | |
+| **Connectivity & infrastructure** | 14% of index | 12.6 | 1.76 |
+| International air destinations | 45% of category | 15.5 | |
+| Airport passenger volume | 25% of category | 22.5 | |
+| Operating high-speed rail | 30% of category | 0.0 | |
+| **Skyline & architecture** | 13% of index | 6.3 | 0.82 |
+| Completed buildings 150 m+ | 50% of category | 12.5 | |
+| Completed buildings 200 m+ | 30% of category | 0.0 | |
+| Completed supertall buildings (300 m+) | 20% of category | 0.0 | |
+| **Governance & global influence** | 10% of index | 22.7 | 2.27 |
+| Foreign diplomatic networks | 100% of category | 22.7 | |
+| **Heritage & global events** | 8% of index | 0.0 | 0.00 |
+| Cultural World Heritage properties | 50% of category | 0.0 | |
+| Olympic host | 25% of category | 0.0 | |
+| FIFA World Cup host | 25% of category | 0.0 | |
+| **Knowledge & innovation** | 7% of index | 8.7 | 0.61 |
+| Highest-ranked university | 55% of category | 0.0 | |
+| Research and innovation cluster | 30% of category | 0.0 | |
+| Startup ecosystem | 15% of category | 57.7 | |
+| **Air quality** | 3% of index | 54.6 | 1.64 |
+| Annual PM₂.₅ concentration | 100% of category | 54.6 | |
 
 ## Evidence register
 
@@ -229,6 +262,6 @@ No tracked properties recorded.
 
 ## How to cite
 
-Metroportal. “Lagos.” Metropolitan Prestige Index, model 1.7.0, data as of 2026-12-16. https://mp.vstxx.com/metros/lagos/
+Metroportal. “Lagos.” Metropolitan Prestige Index, model 1.8.0, data as of 2026-12-16. https://mp.vstxx.com/metros/lagos/
 
 The sites’ text, design, code and the compiled index are © Metroportal. You may quote and cite them with a link to the source page. Data, photos, fonts and maps from third parties remain under their own licences. See [Credits and disclaimers](#notices).

@@ -1,13 +1,13 @@
 # Taipei: Metropolitan Prestige Index
 
-> Taipei, Taiwan, is a research candidate with no published score or rank.
+> Taipei, Taiwan, ranks #20 of 51 on the Metropolitan Prestige Index with 47.8 of 100 points (model 1.8.0, data as of 2026-12-16).
 
 The metro is JRC/OECD functional urban area 1141 (New Taipei [Taipei], 2015 boundary): the urban centre and its commuting zone. [Open the interactive profile](/#city/taipei) · [All evidence as JSON](/data/metros/taipei.json) · [Rankings](/rankings/)
 
 | Figure | Value |
 | --- | ---: |
-| Prestige Index rank | Unranked |
-| Prestige Index score | Unavailable |
+| Prestige Index rank | #20 of 51 |
+| Prestige Index score | 47.8 / 100 |
 | World rank by metro population | #42 of 9,031 |
 | 2025 metro population (projection) | 9,903,544 |
 | 2015 metro population (estimate) | 9,582,044 |
@@ -16,9 +16,42 @@ The metro is JRC/OECD functional urban area 1141 (New Taipei [Taipei], 2015 boun
 
 
 
-## Research status
+## Score breakdown
 
-Awaiting inclusion in the release cohort.
+Category scores run from 0 to 100. Points are the category score multiplied by its weight; they add up to the overall score.
+
+| Category or component | Weight | Score | Points |
+| --- | --- | ---: | ---: |
+| **Hospitality & luxury lifestyle** | 27% of index | 27.3 | 7.38 |
+| Ultra-luxury hotel brands | 35% of category | 6.9 | |
+| Premium hotel brands | 15% of category | 14.3 | |
+| Tracked luxury hotels | 30% of category | 49.5 | |
+| Tracked ultra-luxury hotels | 20% of category | 39.6 | |
+| **Economy & global business** | 18% of index | 66.8 | 12.03 |
+| GaWC global city classification | 40% of category | 75.0 | |
+| Metropolitan economic output | 25% of category | 78.5 | |
+| Global 500 headquarters | 25% of category | 52.2 | |
+| Financial centre rank (GFCI) | 10% of category | 41.9 | |
+| **Connectivity & infrastructure** | 14% of index | 71.5 | 10.01 |
+| International air destinations | 45% of category | 49.5 | |
+| Airport passenger volume | 25% of category | 77.0 | |
+| Operating high-speed rail | 30% of category | 100.0 | |
+| **Skyline & architecture** | 13% of index | 50.5 | 6.57 |
+| Completed buildings 150 m+ | 50% of category | 60.9 | |
+| Completed buildings 200 m+ | 30% of category | 47.6 | |
+| Completed supertall buildings (300 m+) | 20% of category | 28.9 | |
+| **Governance & global influence** | 10% of index | 56.1 | 5.61 |
+| Foreign diplomatic networks | 100% of category | 56.1 | |
+| **Heritage & global events** | 8% of index | 0.0 | 0.00 |
+| Cultural World Heritage properties | 50% of category | 0.0 | |
+| Olympic host | 25% of category | 0.0 | |
+| FIFA World Cup host | 25% of category | 0.0 | |
+| **Knowledge & innovation** | 7% of index | 51.1 | 3.58 |
+| Highest-ranked university | 55% of category | 63.4 | |
+| Research and innovation cluster | 30% of category | 18.8 | |
+| Startup ecosystem | 15% of category | 70.4 | |
+| **Air quality** | 3% of index | 86.8 | 2.61 |
+| Annual PM₂.₅ concentration | 100% of category | 86.8 | |
 
 ## Evidence register
 
@@ -234,6 +267,6 @@ Every recorded input with its sources. The JSON file adds each source’s full c
 
 ## How to cite
 
-Metroportal. “Taipei.” Metropolitan Prestige Index, model 1.7.0, data as of 2026-12-16. https://mp.vstxx.com/metros/taipei/
+Metroportal. “Taipei.” Metropolitan Prestige Index, model 1.8.0, data as of 2026-12-16. https://mp.vstxx.com/metros/taipei/
 
 The sites’ text, design, code and the compiled index are © Metroportal. You may quote and cite them with a link to the source page. Data, photos, fonts and maps from third parties remain under their own licences. See [Credits and disclaimers](#notices).

@@ -1,24 +1,57 @@
 # Chicago: Metropolitan Prestige Index
 
-> Chicago, United States, is a research candidate with no published score or rank.
+> Chicago, United States, ranks #9 of 51 on the Metropolitan Prestige Index with 59.7 of 100 points (model 1.8.0, data as of 2026-12-16).
 
 The metro is JRC/OECD functional urban area 6654 (Chicago, 2015 boundary): the urban centre and its commuting zone. [Open the interactive profile](/#city/chicago) · [All evidence as JSON](/data/metros/chicago.json) · [Rankings](/rankings/)
 
 | Figure | Value |
 | --- | ---: |
-| Prestige Index rank | Unranked |
-| Prestige Index score | Unavailable |
+| Prestige Index rank | #9 of 51 |
+| Prestige Index score | 59.7 / 100 |
 | World rank by metro population | #49 of 9,031 |
 | 2025 metro population (projection) | 9,088,961 |
 | 2015 metro population (estimate) | 8,945,280 |
 | Metro area | 13,185 km² |
-| Research completeness | 118 of 119 required fields |
+| Research completeness | 119 of 119 required fields |
 
 
 
-## Research status
+## Score breakdown
 
-Missing scoring inputs include Airport passenger volume.
+Category scores run from 0 to 100. Points are the category score multiplied by its weight; they add up to the overall score.
+
+| Category or component | Weight | Score | Points |
+| --- | --- | ---: | ---: |
+| **Hospitality & luxury lifestyle** | 27% of index | 48.4 | 13.08 |
+| Ultra-luxury hotel brands | 35% of category | 17.2 | |
+| Premium hotel brands | 15% of category | 39.3 | |
+| Tracked luxury hotels | 30% of category | 78.6 | |
+| Tracked ultra-luxury hotels | 20% of category | 64.6 | |
+| **Economy & global business** | 18% of index | 76.7 | 13.81 |
+| GaWC global city classification | 40% of category | 83.3 | |
+| Metropolitan economic output | 25% of category | 87.9 | |
+| Global 500 headquarters | 25% of category | 52.2 | |
+| Financial centre rank (GFCI) | 10% of category | 83.6 | |
+| **Connectivity & infrastructure** | 14% of index | 40.5 | 5.67 |
+| International air destinations | 45% of category | 34.5 | |
+| Airport passenger volume | 25% of category | 100.0 | |
+| Operating high-speed rail | 30% of category | 0.0 | |
+| **Skyline & architecture** | 13% of index | 85.9 | 11.17 |
+| Completed buildings 150 m+ | 50% of category | 89.2 | |
+| Completed buildings 200 m+ | 30% of category | 79.9 | |
+| Completed supertall buildings (300 m+) | 20% of category | 86.7 | |
+| **Governance & global influence** | 10% of index | 50.0 | 5.00 |
+| Foreign diplomatic networks | 100% of category | 50.0 | |
+| **Heritage & global events** | 8% of index | 44.3 | 3.55 |
+| Cultural World Heritage properties | 50% of category | 38.7 | |
+| Olympic host | 25% of category | 0.0 | |
+| FIFA World Cup host | 25% of category | 100.0 | |
+| **Knowledge & innovation** | 7% of index | 64.8 | 4.54 |
+| Highest-ranked university | 55% of category | 81.0 | |
+| Research and innovation cluster | 30% of category | 23.4 | |
+| Startup ecosystem | 15% of category | 88.5 | |
+| **Air quality** | 3% of index | 96.0 | 2.88 |
+| Annual PM₂.₅ concentration | 100% of category | 96.0 | |
 
 ## Evidence register
 
@@ -46,7 +79,7 @@ Every recorded input with its sources. The JSON file adds each source’s full c
 - **Metro System:** present. Source: Operating urban metro railway: Chicago L. [UrbanRail.Net](https://www.urbanrail.net/am/chic/chicago.htm); period As reviewed 2026-12-16; Chicago functional area (FUA 6654, 2015); locator: Chicago · Chicago L; checked 2026-12-16; third-party database
 - **High Speed Rail:** absent. Source: Operating high-speed passenger rail: US high-speed Acela service operates on the Northeast Corridor, outside Chicago. [International Union of Railways](https://uic.org/media-files/spip/documents/2025_extract_uic_hs_atlas_hsl_pdf.pdf); period As reviewed 2026-12-16; Chicago functional area (FUA 6654, 2015); locator: UIC High-Speed Atlas 2025 extract updated May 2026, in operation column. United States, 735 km. Check the Acela station list.; checked 2026-12-16; third-party database
 - **Major Port:** present. Source: Commercial maritime cargo port: Port of Indiana at Burns Harbor · USBNB. [United Nations Economic Commission for Europe](https://unece.org/trade/cefact/unlocode-code-list-country-and-territory); period As reviewed 2026-12-16; Chicago functional area (FUA 6654, 2015); locator: US · Port of Indiana at Burns Harbor · USBNB; checked 2026-12-16; official record
-- **Airport Passenger Tier:** insufficient evidence (A full year of passenger movements for every in-boundary scheduled airport.)
+- **Airport Passenger Tier:** mega. Source: Annual airport passengers · minimum: ORD and MDW alone handled 103.9 million passengers. [Chicago Department of Aviation](https://www.flychicago.com/ConcessionsResources/%5C.); period Calendar year 2025; Chicago functional area (FUA 6654, 2015); locator: By the Numbers · passengers in 2025 · O’Hare and Midway combined; checked 2026-12-16; official record
 - **Long Haul Connectivity:** insufficient evidence (Comparable scheduled nonstop routes with a shared long-haul distance cutoff and reporting period.)
 - **Metro Scale:** insufficient evidence (Comparable in-service metro rail network lengths within the functional area.)
 - **Regional Gateway Role:** insufficient evidence (A comparable measure and a published rule for assigning the tier.)
@@ -249,6 +282,6 @@ Every recorded input with its sources. The JSON file adds each source’s full c
 
 ## How to cite
 
-Metroportal. “Chicago.” Metropolitan Prestige Index, model 1.7.0, data as of 2026-12-16. https://mp.vstxx.com/metros/chicago/
+Metroportal. “Chicago.” Metropolitan Prestige Index, model 1.8.0, data as of 2026-12-16. https://mp.vstxx.com/metros/chicago/
 
 The sites’ text, design, code and the compiled index are © Metroportal. You may quote and cite them with a link to the source page. Data, photos, fonts and maps from third parties remain under their own licences. See [Credits and disclaimers](#notices).

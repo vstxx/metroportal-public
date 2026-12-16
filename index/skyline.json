@@ -2,7 +2,7 @@
   "title": "Skyline counts",
   "publisher": "Metroportal",
   "dataset": "Metropolitan Prestige Index",
-  "modelVersion": "1.7.0",
+  "modelVersion": "1.8.0",
   "dataUpdated": "2026-12-16",
   "licence": "CC-BY-4.0",
   "source": "https://mp.vstxx.com",

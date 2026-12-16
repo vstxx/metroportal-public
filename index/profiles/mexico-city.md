@@ -1,12 +1,12 @@
 # Mexico City: Metropolitan Prestige Index
 
-> Mexico City, Mexico, ranks #10 of 21 on the Metropolitan Prestige Index with 50.2 of 100 points (model 1.7.0, data as of 2026-12-16).
+> Mexico City, Mexico, ranks #17 of 51 on the Metropolitan Prestige Index with 50.2 of 100 points (model 1.8.0, data as of 2026-12-16).
 
 The metro is JRC/OECD functional urban area 5006 (Mexico City, 2015 boundary): the urban centre and its commuting zone. [Open the interactive profile](/#city/mexico-city) · [All evidence as JSON](/data/metros/mexico-city.json) · [Rankings](/rankings/)
 
 | Figure | Value |
 | --- | ---: |
-| Prestige Index rank | #10 of 21 |
+| Prestige Index rank | #17 of 51 |
 | Prestige Index score | 50.2 / 100 |
 | World rank by metro population | #16 of 9,031 |
 | 2025 metro population (projection) | 19,517,675 |
@@ -274,6 +274,6 @@ Every recorded input with its sources. The JSON file adds each source’s full c
 
 ## How to cite
 
-Metroportal. “Mexico City.” Metropolitan Prestige Index, model 1.7.0, data as of 2026-12-16. https://mp.vstxx.com/metros/mexico-city/
+Metroportal. “Mexico City.” Metropolitan Prestige Index, model 1.8.0, data as of 2026-12-16. https://mp.vstxx.com/metros/mexico-city/
 
 The sites’ text, design, code and the compiled index are © Metroportal. You may quote and cite them with a link to the source page. Data, photos, fonts and maps from third parties remain under their own licences. See [Credits and disclaimers](#notices).

@@ -1,12 +1,12 @@
 # Kolkata: Metropolitan Prestige Index
 
-> Kolkata, India, ranks #18 of 21 on the Metropolitan Prestige Index with 18.1 of 100 points (model 1.7.0, data as of 2026-12-16).
+> Kolkata, India, ranks #40 of 51 on the Metropolitan Prestige Index with 18.1 of 100 points (model 1.8.0, data as of 2026-12-16).
 
 The metro is JRC/OECD functional urban area 10452 (Kolkata, 2015 boundary): the urban centre and its commuting zone. [Open the interactive profile](/#city/kolkata) · [All evidence as JSON](/data/metros/kolkata.json) · [Rankings](/rankings/)
 
 | Figure | Value |
 | --- | ---: |
-| Prestige Index rank | #18 of 21 |
+| Prestige Index rank | #40 of 51 |
 | Prestige Index score | 18.1 / 100 |
 | World rank by metro population | #8 of 9,031 |
 | 2025 metro population (projection) | 24,660,127 |
@@ -270,6 +270,6 @@ Every recorded input with its sources. The JSON file adds each source’s full c
 
 ## How to cite
 
-Metroportal. “Kolkata.” Metropolitan Prestige Index, model 1.7.0, data as of 2026-12-16. https://mp.vstxx.com/metros/kolkata/
+Metroportal. “Kolkata.” Metropolitan Prestige Index, model 1.8.0, data as of 2026-12-16. https://mp.vstxx.com/metros/kolkata/
 
 The sites’ text, design, code and the compiled index are © Metroportal. You may quote and cite them with a link to the source page. Data, photos, fonts and maps from third parties remain under their own licences. See [Credits and disclaimers](#notices).

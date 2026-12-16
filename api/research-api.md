@@ -1,6 +1,6 @@
 # Metroportal research API
 
-> Read-only JSON and CSV access to the Metropolitan Prestige Index 1.7.0 (data as of 2026-12-16): 51 metros, rankings with category scores, 638 tracked hotels, 57 brands, skyline counts and all 7406 cited source observations. Updated with each release.
+> Read-only JSON and CSV access to the Metropolitan Prestige Index 1.8.0 (data as of 2026-12-16): 51 metros, rankings with category scores, 638 tracked hotels, 57 brands, skyline counts and all 7422 cited source observations. Updated with each release.
 
 - Base URL: https://mp.vstxx.com/api/v1/ (index of endpoints as JSON)
 - OpenAPI 3.1: [https://mp.vstxx.com/api/v1/openapi.json](https://mp.vstxx.com/api/v1/openapi.json)

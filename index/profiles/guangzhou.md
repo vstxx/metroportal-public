@@ -1,12 +1,12 @@
 # Guangzhou: Metropolitan Prestige Index
 
-> Guangzhou, China, ranks #8 of 21 on the Metropolitan Prestige Index with 55.7 of 100 points (model 1.7.0, data as of 2026-12-16).
+> Guangzhou, China, ranks #12 of 51 on the Metropolitan Prestige Index with 55.7 of 100 points (model 1.8.0, data as of 2026-12-16).
 
 The metro is JRC/OECD functional urban area 9711 (Guangzhou, 2015 boundary): the urban centre and its commuting zone. [Open the interactive profile](/#city/guangzhou) · [All evidence as JSON](/data/metros/guangzhou.json) · [Rankings](/rankings/)
 
 | Figure | Value |
 | --- | ---: |
-| Prestige Index rank | #8 of 21 |
+| Prestige Index rank | #12 of 51 |
 | Prestige Index score | 55.7 / 100 |
 | World rank by metro population | #19 of 9,031 |
 | 2025 metro population (projection) | 17,213,111 |
@@ -278,6 +278,6 @@ Every recorded input with its sources. The JSON file adds each source’s full c
 
 ## How to cite
 
-Metroportal. “Guangzhou.” Metropolitan Prestige Index, model 1.7.0, data as of 2026-12-16. https://mp.vstxx.com/metros/guangzhou/
+Metroportal. “Guangzhou.” Metropolitan Prestige Index, model 1.8.0, data as of 2026-12-16. https://mp.vstxx.com/metros/guangzhou/
 
 The sites’ text, design, code and the compiled index are © Metroportal. You may quote and cite them with a link to the source page. Data, photos, fonts and maps from third parties remain under their own licences. See [Credits and disclaimers](#notices).

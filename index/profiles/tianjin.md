@@ -1,13 +1,13 @@
 # Tianjin: Metropolitan Prestige Index
 
-> Tianjin, China, is a research candidate with no published score or rank.
+> Tianjin, China, ranks #28 of 51 on the Metropolitan Prestige Index with 37.9 of 100 points (model 1.8.0, data as of 2026-12-16).
 
 The metro is JRC/OECD functional urban area 8055 (Tianjin, 2015 boundary): the urban centre and its commuting zone. [Open the interactive profile](/#city/tianjin) · [All evidence as JSON](/data/metros/tianjin.json) · [Rankings](/rankings/)
 
 | Figure | Value |
 | --- | ---: |
-| Prestige Index rank | Unranked |
-| Prestige Index score | Unavailable |
+| Prestige Index rank | #28 of 51 |
+| Prestige Index score | 37.9 / 100 |
 | World rank by metro population | #48 of 9,031 |
 | 2025 metro population (projection) | 9,254,417 |
 | 2015 metro population (estimate) | 8,621,285 |
@@ -16,9 +16,42 @@ The metro is JRC/OECD functional urban area 8055 (Tianjin, 2015 boundary): the u
 
 
 
-## Research status
+## Score breakdown
 
-Awaiting inclusion in the release cohort.
+Category scores run from 0 to 100. Points are the category score multiplied by its weight; they add up to the overall score.
+
+| Category or component | Weight | Score | Points |
+| --- | --- | ---: | ---: |
+| **Hospitality & luxury lifestyle** | 27% of index | 31.6 | 8.54 |
+| Ultra-luxury hotel brands | 35% of category | 10.3 | |
+| Premium hotel brands | 15% of category | 14.3 | |
+| Tracked luxury hotels | 30% of category | 52.9 | |
+| Tracked ultra-luxury hotels | 20% of category | 50.0 | |
+| **Economy & global business** | 18% of index | 44.3 | 7.97 |
+| GaWC global city classification | 40% of category | 66.7 | |
+| Metropolitan economic output | 25% of category | 43.8 | |
+| Global 500 headquarters | 25% of category | 20.2 | |
+| Financial centre rank (GFCI) | 10% of category | 16.3 | |
+| **Connectivity & infrastructure** | 14% of index | 42.8 | 5.99 |
+| International air destinations | 45% of category | 3.0 | |
+| Airport passenger volume | 25% of category | 45.6 | |
+| Operating high-speed rail | 30% of category | 100.0 | |
+| **Skyline & architecture** | 13% of index | 69.1 | 8.98 |
+| Completed buildings 150 m+ | 50% of category | 70.8 | |
+| Completed buildings 200 m+ | 30% of category | 73.7 | |
+| Completed supertall buildings (300 m+) | 20% of category | 57.8 | |
+| **Governance & global influence** | 10% of index | 0.0 | 0.00 |
+| Foreign diplomatic networks | 100% of category | 0.0 | |
+| **Heritage & global events** | 8% of index | 44.3 | 3.55 |
+| Cultural World Heritage properties | 50% of category | 38.7 | |
+| Olympic host | 25% of category | 0.0 | |
+| FIFA World Cup host | 25% of category | 100.0 | |
+| **Knowledge & innovation** | 7% of index | 27.2 | 1.90 |
+| Highest-ranked university | 55% of category | 31.4 | |
+| Research and innovation cluster | 30% of category | 17.8 | |
+| Startup ecosystem | 15% of category | 30.3 | |
+| **Air quality** | 3% of index | 31.8 | 0.95 |
+| Annual PM₂.₅ concentration | 100% of category | 31.8 | |
 
 ## Evidence register
 
@@ -235,6 +268,6 @@ Every recorded input with its sources. The JSON file adds each source’s full c
 
 ## How to cite
 
-Metroportal. “Tianjin.” Metropolitan Prestige Index, model 1.7.0, data as of 2026-12-16. https://mp.vstxx.com/metros/tianjin/
+Metroportal. “Tianjin.” Metropolitan Prestige Index, model 1.8.0, data as of 2026-12-16. https://mp.vstxx.com/metros/tianjin/
 
 The sites’ text, design, code and the compiled index are © Metroportal. You may quote and cite them with a link to the source page. Data, photos, fonts and maps from third parties remain under their own licences. See [Credits and disclaimers](#notices).

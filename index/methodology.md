@@ -1,18 +1,18 @@
 # Prestige Index methodology
 
-Model version **1.7.0**. The code is `src/scoring/prestigeIndex.ts`; `npm run score:snapshot` writes every metro's inputs, component scores and ranks to `src/data/generated/scoreSnapshot.json`. Data collection rules are in [data-sources.md](data-sources.md).
+Model version **1.8.0**. The code is `src/scoring/prestigeIndex.ts`; `npm run score:snapshot` writes every metro's inputs, component scores and ranks to `src/data/generated/scoreSnapshot.json`. Data collection rules are in [data-sources.md](data-sources.md).
 
 Scores are model outputs built from published evidence. They are not official statistics.
 
 ## Cohort and eligibility
 
-The research cohort covers the 50 largest of 9,031 JRC/OECD functional urban areas by projected 2025 population, plus Warsaw. Model 1.7.0 scores the original top 20 and Warsaw. Population ranks 21–50 remain research candidates until a model release adds them. Warsaw (FUA 3222, world rank 223) is the only special addition. It meets the same eligibility rule and is scored on the same scales; the app marks it with a special-addition icon. The release cohort is fixed in the model (`RELEASE_COHORT` in `src/scoring/prestigeIndex.ts`).
+The Index ranks all 51 metros in the published inventory. It includes the 50 largest of 9,031 JRC/OECD functional urban areas by projected 2025 population and Warsaw (FUA 3222, world rank 223). Warsaw is the only special addition and uses the same eligibility rules and scoring scales.
 
 A metro is scored only when it is in the release cohort **and** has evidence for every one of the 22 scored components. Verified absence and verified zero count as evidence. Conflicting or incomplete evidence does not. Eligibility is decided before any score is calculated, and only eligible metros form the scoring cohort.
 
-Fields that do not score never affect eligibility. Each metro has a register of 142 evidence fields, 119 of them counted for research completeness. Completeness is reported as research progress only. In the release cohort, twenty metros have 119 of 119. Karachi has 118 because the five-star hotel count remains unverified. All 21 have evidence for every scored component.
+Each metro has 142 register fields. Of these, 119 measure research completeness. All 51 metros have evidence for every scored component. Forty have all 119 fields, nine have 118, and Comilla and Jieyang have 109. The remaining gaps concern descriptive fields only.
 
-A metro outside the release cohort is a research candidate. Its evidence and completeness are shown, but it never enters the scoring cohort, so its gaps cannot remove a component or change a published score. A candidate joins the index in a model release, once it has every scoring input.
+The release cohort follows the published functional metro inventory. Records added solely for research or testing outside that inventory have no rank. If a member loses required evidence, it is withheld individually.
 
 ## Categories
 
@@ -39,11 +39,11 @@ Notation: `linear(cap)` scores `x / cap`, clamped to 0–1. `log(cap, unit)` sco
 | Hospitality | Premium hotel brands | 15% | Tracked premium brands with an operating hotel. `linear(28)`, a fixed cap. |
 | Hospitality | Tracked luxury hotels | 30% | Operating properties across all 57 tracked brands, counted once. `log(50, 1)`. |
 | Hospitality | Tracked ultra-luxury hotels | 20% | Operating properties across the 29 ultra-luxury brands. `log(15, 1)`. |
-| Economy | GaWC classification | 40% | 2026 class from Sufficiency (1/12) to Alpha++ (12/12). |
+| Economy | GaWC classification | 40% | 2026 class from Sufficiency (1/12) to Alpha++ (12/12). A confirmed non-listing scores zero. |
 | Economy | Metropolitan economic output | 25% | Mean of total PPP GDP, `log(Int$2T, Int$100B)`, and GDP per capita, linear to Int$100,000. Both from the same 2024 estimate. |
 | Economy | Global 500 headquarters | 25% | Number of 2026 Fortune Global 500 headquarters in the metro. `log(30, 1)`. Zero requires a completed absence check. |
 | Economy | Financial centre rank (GFCI) | 10% | GFCI 40 rank of the matched centre. `rank(10, 118)`: rank 10 or better scores 100, and a metro with no centre among the 117 ranked scores 0. |
-| Connectivity | International air destinations | 45% | Unique foreign destination cities with nonstop scheduled service, December 2026. Linear to 200. |
+| Connectivity | International air destinations | 45% | Unique foreign destination cities with nonstop scheduled service, December 2026. Linear to 200. A verified minimum of at least 200 earns the full score. |
 | Connectivity | Airport passenger volume | 25% | Annual passengers at all in-boundary scheduled airports in the latest full year. `log(100M, 10M)`. The mega, major, medium and small tiers are labels only. |
 | Connectivity | Operating high-speed rail | 30% | Presence. |
 | Skyline | Completed buildings 150 m+ | 50% | CTBUH-catalogued completed buildings of at least 150 m inside the functional boundary. `log(250, 1)`. |
@@ -53,9 +53,9 @@ Notation: `linear(cap)` scores `x / cap`, clamped to 0–1. `log(cap, unit)` sco
 | Heritage & events | Cultural World Heritage properties | 50% | Distinct cultural World Heritage properties with a listed location in the metro. Serial components count once. `log(5, 1)`. |
 | Heritage & events | Olympic host | 25% | Host city of a Summer or Winter Games held or awarded in the IOC record for 1896–2034 scores 100. An unsuccessful or withdrawn candidature is register evidence and scores 0. |
 | Heritage & events | FIFA World Cup host | 25% | Match venue at a completed senior men's or women's World Cup. |
-| Knowledge | Highest-ranked university | 55% | Best QS 2027 world rank in the metro. `rank(10, 1000)`. A banded rank uses the middle of the band (721–730 is 725.5). |
+| Knowledge | Highest-ranked university | 55% | Best QS 2027 world rank in the metro. `rank(10, 1000)`. A banded rank uses the middle of the band (721–730 is 725.5). A metro with no listed institution scores zero. |
 | Knowledge | Research and innovation cluster | 30% | WIPO 2026 cluster rank. `rank(1, 100)`. No top-100 cluster scores 0. |
-| Knowledge | Startup ecosystem | 15% | StartupBlink 2026 city rank. `rank(10, 1000)`. |
+| Knowledge | Startup ecosystem | 15% | StartupBlink 2026 city rank. `rank(10, 1000)`. Verified absence from the top 1,000 scores zero. |
 | Air quality | Annual PM₂.₅ | 100% | Population-weighted 2024 concentration. 100 at 5 µg/m³, 0 at 80 µg/m³, linear between. |
 
 The site shows every component score for each metro on the profile's Prestige Index table and on Compare.
@@ -92,12 +92,18 @@ Source types are shown on each observation in the evidence register, in the bibl
 - **Skyline counts depend on CTBUH coverage.** The catalogue is most complete for buildings of 150 m and over, and lighter for fast-growing cities. About 4% of the in-boundary 150 m+ count (80 of 1,965) comes from catalogued buildings without coordinates, assigned through city entries that lie wholly inside a metro (`scripts/countFunctionalSkyline.py` lists them). Cairo scores zero: every completed building of 150 m+ in the CTBUH Cairo entry is in the New Administrative Capital, outside the 2015 functional boundary.
 - **Diplomatic networks cover 66 senders.** The Lowy Index tracks the G20, the OECD, Asia and the EU, not every country, so the count measures presence of those networks, not the total number of missions. Each foreign sender counts once across all types of post. A host country’s own multilateral mission is excluded. Data is from the 2024 edition (collected to November 2023).
 - **No international organisation headquarters component.** Seats of intergovernmental organisations would be a better second governance input, but no comparable register was available: Wikidata's headquarters data misses the United Nations University (Tokyo), the International Solar Alliance (Gurugram) and the Green Climate Fund (Incheon). The supranational and embassy-cluster presence fields remain in the register.
-- **Airport reporting years differ.** India uses April 2025 to March 2026, Pakistan uses 2024–25 and Moscow and Dhaka use 2024. The other metros use calendar 2025. The published lower bounds for Tokyo, New York and Los Angeles each exceed the 100 million passenger cap.
+- **Airport reporting years differ.** Each metro uses the latest full year verified across its scheduled airports. Johannesburg covers July 2023 to June 2024 and Tehran uses Iranian year 1403. Tokyo, New York, Los Angeles and Chicago have verified passenger minimums above 100 million. London and Paris have verified destination minimums above 200. Their precise totals cannot change their component scores.
 - **The boundary can exclude a major airport.** Guangzhou’s 2015 polygon includes Foshan Shadi and excludes Baiyun. Beijing Daxing and Mexico City’s Felipe Ángeles are also outside their respective polygons. This affects both passenger volumes and international destinations.
 - **Special additions are an editorial choice.** Warsaw was selected editorially rather than by population. Other metros of similar size are not assessed, so its rank compares it only with the population top 20.
 - **The breadth caps are not calibrated on a wider cohort.** They hold the 1.4.0 list sizes fixed so that scores stay stable. Benchmark metros outside the cohort would be needed to test them.
 - **The hotel brand lists are an editorial selection.** Model 1.4.0 added regional groups (Taj, The Oberoi, The Leela, Signiel, The Shilla, Mulia, Hoshinoya, Upper House, Pan Pacific and others). Trident and J Hotel are not tracked because their complete portfolios could not be checked.
 - **Weights affect the middle of the ranking.** With equal weights across the eight categories, Moscow moves from 12th to 7th and Bangkok from 7th to 10th. The top three stay in the same order.
+
+## Changes from 1.7.0
+
+- Added 30 metros to the published ranking. The original 21 scores remain unchanged. Their ranks reflect the expanded field.
+- Verified non-listings in the relevant GaWC, QS and StartupBlink editions earn zero for those individual components. A missing review still leaves the component unresolved.
+- The register marks lower bounds for the London and Paris destination counts. Both exceed the existing cap. The 22 components, weights and scales are unchanged.
 
 ## Changes from 1.6.0
 

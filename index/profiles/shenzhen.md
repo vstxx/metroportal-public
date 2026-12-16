@@ -1,13 +1,13 @@
 # Shenzhen: Metropolitan Prestige Index
 
-> Shenzhen, China, is a research candidate with no published score or rank.
+> Shenzhen, China, ranks #21 of 51 on the Metropolitan Prestige Index with 46.7 of 100 points (model 1.8.0, data as of 2026-12-16).
 
 The metro is JRC/OECD functional urban area 9725 (Guangzhou, 2015 boundary): the urban centre and its commuting zone. [Open the interactive profile](/#city/shenzhen) · [All evidence as JSON](/data/metros/shenzhen.json) · [Rankings](/rankings/)
 
 | Figure | Value |
 | --- | ---: |
-| Prestige Index rank | Unranked |
-| Prestige Index score | Unavailable |
+| Prestige Index rank | #21 of 51 |
+| Prestige Index score | 46.7 / 100 |
 | World rank by metro population | #50 of 9,031 |
 | 2025 metro population (projection) | 8,878,197 |
 | 2015 metro population (estimate) | 8,003,052 |
@@ -16,9 +16,42 @@ The metro is JRC/OECD functional urban area 9725 (Guangzhou, 2015 boundary): the
 
 
 
-## Research status
+## Score breakdown
 
-Awaiting inclusion in the release cohort.
+Category scores run from 0 to 100. Points are the category score multiplied by its weight; they add up to the overall score.
+
+| Category or component | Weight | Score | Points |
+| --- | --- | ---: | ---: |
+| **Hospitality & luxury lifestyle** | 27% of index | 38.6 | 10.43 |
+| Ultra-luxury hotel brands | 35% of category | 13.8 | |
+| Premium hotel brands | 15% of category | 21.4 | |
+| Tracked luxury hotels | 30% of category | 63.2 | |
+| Tracked ultra-luxury hotels | 20% of category | 58.0 | |
+| **Economy & global business** | 18% of index | 71.6 | 12.88 |
+| GaWC global city classification | 40% of category | 75.0 | |
+| Metropolitan economic output | 25% of category | 62.3 | |
+| Global 500 headquarters | 25% of category | 64.0 | |
+| Financial centre rank (GFCI) | 10% of category | 100.0 | |
+| **Connectivity & infrastructure** | 14% of index | 30.0 | 4.20 |
+| International air destinations | 45% of category | 0.0 | |
+| Airport passenger volume | 25% of category | 0.0 | |
+| Operating high-speed rail | 30% of category | 100.0 | |
+| **Skyline & architecture** | 13% of index | 100.0 | 13.00 |
+| Completed buildings 150 m+ | 50% of category | 100.0 | |
+| Completed buildings 200 m+ | 30% of category | 100.0 | |
+| Completed supertall buildings (300 m+) | 20% of category | 100.0 | |
+| **Governance & global influence** | 10% of index | 0.0 | 0.00 |
+| Foreign diplomatic networks | 100% of category | 0.0 | |
+| **Heritage & global events** | 8% of index | 0.0 | 0.00 |
+| Cultural World Heritage properties | 50% of category | 0.0 | |
+| Olympic host | 25% of category | 0.0 | |
+| FIFA World Cup host | 25% of category | 0.0 | |
+| **Knowledge & innovation** | 7% of index | 55.6 | 3.89 |
+| Highest-ranked university | 55% of category | 24.9 | |
+| Research and innovation cluster | 30% of category | 100.0 | |
+| Startup ecosystem | 15% of category | 79.3 | |
+| **Air quality** | 3% of index | 75.9 | 2.28 |
+| Annual PM₂.₅ concentration | 100% of category | 75.9 | |
 
 ## Evidence register
 
@@ -239,6 +272,6 @@ Every recorded input with its sources. The JSON file adds each source’s full c
 
 ## How to cite
 
-Metroportal. “Shenzhen.” Metropolitan Prestige Index, model 1.7.0, data as of 2026-12-16. https://mp.vstxx.com/metros/shenzhen/
+Metroportal. “Shenzhen.” Metropolitan Prestige Index, model 1.8.0, data as of 2026-12-16. https://mp.vstxx.com/metros/shenzhen/
 
 The sites’ text, design, code and the compiled index are © Metroportal. You may quote and cite them with a link to the source page. Data, photos, fonts and maps from third parties remain under their own licences. See [Credits and disclaimers](#notices).

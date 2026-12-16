@@ -1,13 +1,13 @@
 # Surabaya: Metropolitan Prestige Index
 
-> Surabaya, Indonesia, is a research candidate with no published score or rank.
+> Surabaya, Indonesia, ranks #43 of 51 on the Metropolitan Prestige Index with 14.6 of 100 points (model 1.8.0, data as of 2026-12-16).
 
 The metro is JRC/OECD functional urban area 6401 (Surabaya, 2015 boundary): the urban centre and its commuting zone. [Open the interactive profile](/#city/surabaya) · [All evidence as JSON](/data/metros/surabaya.json) · [Rankings](/rankings/)
 
 | Figure | Value |
 | --- | ---: |
-| Prestige Index rank | Unranked |
-| Prestige Index score | Unavailable |
+| Prestige Index rank | #43 of 51 |
+| Prestige Index score | 14.6 / 100 |
 | World rank by metro population | #38 of 9,031 |
 | 2025 metro population (projection) | 10,770,003 |
 | 2015 metro population (estimate) | 10,750,883 |
@@ -16,9 +16,42 @@ The metro is JRC/OECD functional urban area 6401 (Surabaya, 2015 boundary): the 
 
 
 
-## Research status
+## Score breakdown
 
-Awaiting inclusion in the release cohort.
+Category scores run from 0 to 100. Points are the category score multiplied by its weight; they add up to the overall score.
+
+| Category or component | Weight | Score | Points |
+| --- | --- | ---: | ---: |
+| **Hospitality & luxury lifestyle** | 27% of index | 9.5 | 2.55 |
+| Ultra-luxury hotel brands | 35% of category | 0.0 | |
+| Premium hotel brands | 15% of category | 7.1 | |
+| Tracked luxury hotels | 30% of category | 27.9 | |
+| Tracked ultra-luxury hotels | 20% of category | 0.0 | |
+| **Economy & global business** | 18% of index | 14.2 | 2.56 |
+| GaWC global city classification | 40% of category | 16.7 | |
+| Metropolitan economic output | 25% of category | 30.2 | |
+| Global 500 headquarters | 25% of category | 0.0 | |
+| Financial centre rank (GFCI) | 10% of category | 0.0 | |
+| **Connectivity & infrastructure** | 14% of index | 11.3 | 1.58 |
+| International air destinations | 45% of category | 5.0 | |
+| Airport passenger volume | 25% of category | 36.2 | |
+| Operating high-speed rail | 30% of category | 0.0 | |
+| **Skyline & architecture** | 13% of index | 27.7 | 3.60 |
+| Completed buildings 150 m+ | 50% of category | 46.4 | |
+| Completed buildings 200 m+ | 30% of category | 15.0 | |
+| Completed supertall buildings (300 m+) | 20% of category | 0.0 | |
+| **Governance & global influence** | 10% of index | 7.6 | 0.76 |
+| Foreign diplomatic networks | 100% of category | 7.6 | |
+| **Heritage & global events** | 8% of index | 0.0 | 0.00 |
+| Cultural World Heritage properties | 50% of category | 0.0 | |
+| Olympic host | 25% of category | 0.0 | |
+| FIFA World Cup host | 25% of category | 0.0 | |
+| **Knowledge & innovation** | 7% of index | 18.1 | 1.27 |
+| Highest-ranked university | 55% of category | 28.0 | |
+| Research and innovation cluster | 30% of category | 0.0 | |
+| Startup ecosystem | 15% of category | 18.1 | |
+| **Air quality** | 3% of index | 76.3 | 2.29 |
+| Annual PM₂.₅ concentration | 100% of category | 76.3 | |
 
 ## Evidence register
 
@@ -230,6 +263,6 @@ Every recorded input with its sources. The JSON file adds each source’s full c
 
 ## How to cite
 
-Metroportal. “Surabaya.” Metropolitan Prestige Index, model 1.7.0, data as of 2026-12-16. https://mp.vstxx.com/metros/surabaya/
+Metroportal. “Surabaya.” Metropolitan Prestige Index, model 1.8.0, data as of 2026-12-16. https://mp.vstxx.com/metros/surabaya/
 
 The sites’ text, design, code and the compiled index are © Metroportal. You may quote and cite them with a link to the source page. Data, photos, fonts and maps from third parties remain under their own licences. See [Credits and disclaimers](#notices).

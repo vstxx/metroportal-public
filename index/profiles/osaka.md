@@ -1,13 +1,13 @@
 # Osaka: Metropolitan Prestige Index
 
-> Osaka, Japan, is a research candidate with no published score or rank.
+> Osaka, Japan, ranks #11 of 51 on the Metropolitan Prestige Index with 56.7 of 100 points (model 1.8.0, data as of 2026-12-16).
 
 The metro is JRC/OECD functional urban area 3956 (Osaka [Kyoto], 2015 boundary): the urban centre and its commuting zone. [Open the interactive profile](/#city/osaka) · [All evidence as JSON](/data/metros/osaka.json) · [Rankings](/rankings/)
 
 | Figure | Value |
 | --- | ---: |
-| Prestige Index rank | Unranked |
-| Prestige Index score | Unavailable |
+| Prestige Index rank | #11 of 51 |
+| Prestige Index score | 56.7 / 100 |
 | World rank by metro population | #21 of 9,031 |
 | 2025 metro population (projection) | 16,364,451 |
 | 2015 metro population (estimate) | 17,437,269 |
@@ -16,9 +16,42 @@ The metro is JRC/OECD functional urban area 3956 (Osaka [Kyoto], 2015 boundary):
 
 
 
-## Research status
+## Score breakdown
 
-Awaiting inclusion in the release cohort.
+Category scores run from 0 to 100. Points are the category score multiplied by its weight; they add up to the overall score.
+
+| Category or component | Weight | Score | Points |
+| --- | --- | ---: | ---: |
+| **Hospitality & luxury lifestyle** | 27% of index | 58.7 | 15.86 |
+| Ultra-luxury hotel brands | 35% of category | 31.0 | |
+| Premium hotel brands | 15% of category | 32.1 | |
+| Tracked luxury hotels | 30% of category | 81.9 | |
+| Tracked ultra-luxury hotels | 20% of category | 92.5 | |
+| **Economy & global business** | 18% of index | 57.5 | 10.36 |
+| GaWC global city classification | 40% of category | 50.0 | |
+| Metropolitan economic output | 25% of category | 60.8 | |
+| Global 500 headquarters | 25% of category | 60.6 | |
+| Financial centre rank (GFCI) | 10% of category | 71.9 | |
+| **Connectivity & infrastructure** | 14% of index | 59.3 | 8.30 |
+| International air destinations | 45% of category | 22.0 | |
+| Airport passenger volume | 25% of category | 77.6 | |
+| Operating high-speed rail | 30% of category | 100.0 | |
+| **Skyline & architecture** | 13% of index | 54.7 | 7.11 |
+| Completed buildings 150 m+ | 50% of category | 72.5 | |
+| Completed buildings 200 m+ | 30% of category | 42.2 | |
+| Completed supertall buildings (300 m+) | 20% of category | 28.9 | |
+| **Governance & global influence** | 10% of index | 25.8 | 2.58 |
+| Foreign diplomatic networks | 100% of category | 25.8 | |
+| **Heritage & global events** | 8% of index | 75.0 | 6.00 |
+| Cultural World Heritage properties | 50% of category | 100.0 | |
+| Olympic host | 25% of category | 0.0 | |
+| FIFA World Cup host | 25% of category | 100.0 | |
+| **Knowledge & innovation** | 7% of index | 54.1 | 3.79 |
+| Highest-ranked university | 55% of category | 59.7 | |
+| Research and innovation cluster | 30% of category | 50.0 | |
+| Startup ecosystem | 15% of category | 41.6 | |
+| **Air quality** | 3% of index | 90.5 | 2.71 |
+| Annual PM₂.₅ concentration | 100% of category | 90.5 | |
 
 ## Evidence register
 
@@ -252,6 +285,6 @@ Every recorded input with its sources. The JSON file adds each source’s full c
 
 ## How to cite
 
-Metroportal. “Osaka.” Metropolitan Prestige Index, model 1.7.0, data as of 2026-12-16. https://mp.vstxx.com/metros/osaka/
+Metroportal. “Osaka.” Metropolitan Prestige Index, model 1.8.0, data as of 2026-12-16. https://mp.vstxx.com/metros/osaka/
 
 The sites’ text, design, code and the compiled index are © Metroportal. You may quote and cite them with a link to the source page. Data, photos, fonts and maps from third parties remain under their own licences. See [Credits and disclaimers](#notices).

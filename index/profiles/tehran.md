@@ -1,24 +1,57 @@
 # Tehran: Metropolitan Prestige Index
 
-> Tehran, Iran, is a research candidate with no published score or rank.
+> Tehran, Iran, ranks #41 of 51 on the Metropolitan Prestige Index with 17.7 of 100 points (model 1.8.0, data as of 2026-12-16).
 
 The metro is JRC/OECD functional urban area 4686 (Tehran, 2015 boundary): the urban centre and its commuting zone. [Open the interactive profile](/#city/tehran) · [All evidence as JSON](/data/metros/tehran.json) · [Rankings](/rankings/)
 
 | Figure | Value |
 | --- | ---: |
-| Prestige Index rank | Unranked |
-| Prestige Index score | Unavailable |
+| Prestige Index rank | #41 of 51 |
+| Prestige Index score | 17.7 / 100 |
 | World rank by metro population | #27 of 9,031 |
 | 2025 metro population (projection) | 14,203,596 |
 | 2015 metro population (estimate) | 12,456,750 |
 | Metro area | 3,332 km² |
-| Research completeness | 115 of 119 required fields |
+| Research completeness | 118 of 119 required fields |
 
 
 
-## Research status
+## Score breakdown
 
-Missing scoring inputs include GaWC global city classification, International air destinations, Airport passenger volume.
+Category scores run from 0 to 100. Points are the category score multiplied by its weight; they add up to the overall score.
+
+| Category or component | Weight | Score | Points |
+| --- | --- | ---: | ---: |
+| **Hospitality & luxury lifestyle** | 27% of index | 0.0 | 0.00 |
+| Ultra-luxury hotel brands | 35% of category | 0.0 | |
+| Premium hotel brands | 15% of category | 0.0 | |
+| Tracked luxury hotels | 30% of category | 0.0 | |
+| Tracked ultra-luxury hotels | 20% of category | 0.0 | |
+| **Economy & global business** | 18% of index | 8.9 | 1.61 |
+| GaWC global city classification | 40% of category | 0.0 | |
+| Metropolitan economic output | 25% of category | 34.8 | |
+| Global 500 headquarters | 25% of category | 0.0 | |
+| Financial centre rank (GFCI) | 10% of category | 2.1 | |
+| **Connectivity & infrastructure** | 14% of index | 15.5 | 2.18 |
+| International air destinations | 45% of category | 9.0 | |
+| Airport passenger volume | 25% of category | 46.0 | |
+| Operating high-speed rail | 30% of category | 0.0 | |
+| **Skyline & architecture** | 13% of index | 6.3 | 0.82 |
+| Completed buildings 150 m+ | 50% of category | 12.5 | |
+| Completed buildings 200 m+ | 30% of category | 0.0 | |
+| Completed supertall buildings (300 m+) | 20% of category | 0.0 | |
+| **Governance & global influence** | 10% of index | 68.2 | 6.82 |
+| Foreign diplomatic networks | 100% of category | 68.2 | |
+| **Heritage & global events** | 8% of index | 38.7 | 3.09 |
+| Cultural World Heritage properties | 50% of category | 77.4 | |
+| Olympic host | 25% of category | 0.0 | |
+| FIFA World Cup host | 25% of category | 0.0 | |
+| **Knowledge & innovation** | 7% of index | 18.2 | 1.28 |
+| Highest-ranked university | 55% of category | 21.8 | |
+| Research and innovation cluster | 30% of category | 9.4 | |
+| Startup ecosystem | 15% of category | 22.9 | |
+| **Air quality** | 3% of index | 64.5 | 1.94 |
+| Annual PM₂.₅ concentration | 100% of category | 64.5 | |
 
 ## Evidence register
 
@@ -36,7 +69,7 @@ Every recorded input with its sources. The JSON file adds each source’s full c
 - **Luxury Real Estate Market:** insufficient evidence (A comparable measure and a published rule for assigning the tier.)
 - **Metro GDP (PPP):** Int$ 319.9B PPP. Source: Metro GDP (PPP): 319,854,830,406.288 2021 international dollars. [Kummu, Kosonen & Masoumzadeh Sayyar · Aalto University](https://zenodo.org/records/18429133); period 2024 annual data, weighted by 2025 population; Tehran functional area (FUA 4686, 2015); locator: rast_adm2_gdp_perCapita_1990_2024.tif, gdp_pc_2024 band; research dataset
 - **Metro GDP per capita (PPP):** Int$ 22,500 PPP. Source: Metro GDP per capita (PPP): 22,519.286 2021 international dollars per resident. [Kummu, Kosonen & Masoumzadeh Sayyar · Aalto University](https://zenodo.org/records/18429133); period 2024 annual data, weighted by 2025 population; Tehran functional area (FUA 4686, 2015); locator: rast_adm2_gdp_perCapita_1990_2024.tif, gdp_pc_2024 band; research dataset
-- **GaWC global city classification:** insufficient evidence (A verified node match in the same edition. An unlisted node has an unknown classification.)
+- **GaWC global city classification:** Unlisted. Source: GaWC global city classification: Unlisted class. [Globalization and World Cities Research Network](https://gawc.lboro.ac.uk/gawc-worlds/the-world-according-to-gawc/world-cities-2026/); period 2026 edition; Tehran; locator: All 12 classification columns · Tehran, Teheran, Karaj; checked 2026-12-16; research dataset
 
 ### Connectivity
 
@@ -46,11 +79,11 @@ Every recorded input with its sources. The JSON file adds each source’s full c
 - **Metro System:** present. Source: Operating urban metro railway: Tehran Metro. [UrbanRail.Net](https://www.urbanrail.net/as/ir/tehr/tehran.htm); period As reviewed 2026-12-16; Tehran functional area (FUA 4686, 2015); locator: Tehran · Tehran Metro; checked 2026-12-16; third-party database
 - **High Speed Rail:** absent. Source: Operating high-speed passenger rail: The UIC world inventory records no operating high-speed line in Iran. [International Union of Railways](https://uic.org/media-files/spip/documents/2025_extract_uic_hs_atlas_hsl_pdf.pdf); period As reviewed 2026-12-16; Tehran functional area (FUA 4686, 2015); locator: UIC High-Speed Atlas 2025 extract updated May 2026, in operation column. Iran · no operating kilometres.; checked 2026-12-16; third-party database
 - **Major Port:** absent. Source: Commercial maritime cargo port: Tehran is inland, south of the Caspian Sea. [United Nations Economic Commission for Europe](https://unece.org/trade/cefact/unlocode-code-list-country-and-territory); period As reviewed 2026-12-16; Tehran functional area (FUA 4686, 2015); locator: IR · Tehran is inland, south of the Caspian Sea.; checked 2026-12-16; official record
-- **Airport Passenger Tier:** insufficient evidence (A full year of passenger movements for every in-boundary scheduled airport.)
+- **Airport Passenger Tier:** medium. Source: Annual airport passengers · Iranian civil aviation tables: THR 12,455,260, IKA 7,672,152 and PYK 3,515. Combined 20,130,927. [TravelLab · Iran Civil Aviation Organization](https://travellab.ir/caa-dashboard); period Iranian year 1403 · March 2024 to March 2025; Tehran functional area (FUA 4686, 2015); locator: Tables 2-2-1, 3-2-1, 4-2-1 and 4-2-2 · Mehrabad Tehran, Imam Khomeini and Payam; checked 2026-12-16; third-party database
 - **Long Haul Connectivity:** insufficient evidence (Comparable scheduled nonstop routes with a shared long-haul distance cutoff and reporting period.)
 - **Metro Scale:** insufficient evidence (Comparable in-service metro rail network lengths within the functional area.)
 - **Regional Gateway Role:** insufficient evidence (A comparable measure and a published rule for assigning the tier.)
-- **International air destinations:** insufficient evidence (A complete same-period route inventory for every in-boundary international airport. Single-airport and quarterly city-pair counts are reference figures.)
+- **International air destinations:** 18. Source: International air destinations: 18 destination cities. [FlightConnections and dated route schedules](https://www.flightconnections.com/flights-from-tehran-ika); period December 2026 published timetable; Tehran functional area; locator: Reviewed timetable inventory for IKA, PYK, THR. Airport pairs and individual route decisions are recorded in src/data/sources/prestigeAirDestinationsDec2026.json.; checked 2026-12-16; third-party database
 - **Port container throughput:** insufficient evidence (Port authority terminal volumes or a verified aggregate restricted to the functional boundary. National, extraterritorial and partial port totals are reference figures.)
 
 ### Hospitality & Luxury Infrastructure
@@ -229,6 +262,6 @@ No tracked properties recorded.
 
 ## How to cite
 
-Metroportal. “Tehran.” Metropolitan Prestige Index, model 1.7.0, data as of 2026-12-16. https://mp.vstxx.com/metros/tehran/
+Metroportal. “Tehran.” Metropolitan Prestige Index, model 1.8.0, data as of 2026-12-16. https://mp.vstxx.com/metros/tehran/
 
 The sites’ text, design, code and the compiled index are © Metroportal. You may quote and cite them with a link to the source page. Data, photos, fonts and maps from third parties remain under their own licences. See [Credits and disclaimers](#notices).

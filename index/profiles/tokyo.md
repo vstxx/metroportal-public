@@ -1,12 +1,12 @@
 # Tokyo: Metropolitan Prestige Index
 
-> Tokyo, Japan, ranks #2 of 21 on the Metropolitan Prestige Index with 76.8 of 100 points (model 1.7.0, data as of 2026-12-16).
+> Tokyo, Japan, ranks #3 of 51 on the Metropolitan Prestige Index with 76.8 of 100 points (model 1.8.0, data as of 2026-12-16).
 
 The metro is JRC/OECD functional urban area 5129 (Tokyo, 2015 boundary): the urban centre and its commuting zone. [Open the interactive profile](/#city/tokyo) · [All evidence as JSON](/data/metros/tokyo.json) · [Rankings](/rankings/)
 
 | Figure | Value |
 | --- | ---: |
-| Prestige Index rank | #2 of 21 |
+| Prestige Index rank | #3 of 51 |
 | Prestige Index score | 76.8 / 100 |
 | World rank by metro population | #1 of 9,031 |
 | 2025 metro population (projection) | 36,688,233 |
@@ -291,6 +291,6 @@ Every recorded input with its sources. The JSON file adds each source’s full c
 
 ## How to cite
 
-Metroportal. “Tokyo.” Metropolitan Prestige Index, model 1.7.0, data as of 2026-12-16. https://mp.vstxx.com/metros/tokyo/
+Metroportal. “Tokyo.” Metropolitan Prestige Index, model 1.8.0, data as of 2026-12-16. https://mp.vstxx.com/metros/tokyo/
 
 The sites’ text, design, code and the compiled index are © Metroportal. You may quote and cite them with a link to the source page. Data, photos, fonts and maps from third parties remain under their own licences. See [Credits and disclaimers](#notices).

@@ -1,13 +1,13 @@
 # Bogota: Metropolitan Prestige Index
 
-> Bogota, Colombia, is a research candidate with no published score or rank.
+> Bogota, Colombia, ranks #31 of 51 on the Metropolitan Prestige Index with 32.3 of 100 points (model 1.8.0, data as of 2026-12-16).
 
 The metro is JRC/OECD functional urban area 4048 (Bogota, 2015 boundary): the urban centre and its commuting zone. [Open the interactive profile](/#city/bogota) · [All evidence as JSON](/data/metros/bogota.json) · [Rankings](/rankings/)
 
 | Figure | Value |
 | --- | ---: |
-| Prestige Index rank | Unranked |
-| Prestige Index score | Unavailable |
+| Prestige Index rank | #31 of 51 |
+| Prestige Index score | 32.3 / 100 |
 | World rank by metro population | #34 of 9,031 |
 | 2025 metro population (projection) | 11,252,471 |
 | 2015 metro population (estimate) | 9,436,474 |
@@ -16,9 +16,42 @@ The metro is JRC/OECD functional urban area 4048 (Bogota, 2015 boundary): the ur
 
 
 
-## Research status
+## Score breakdown
 
-Awaiting inclusion in the release cohort.
+Category scores run from 0 to 100. Points are the category score multiplied by its weight; they add up to the overall score.
+
+| Category or component | Weight | Score | Points |
+| --- | --- | ---: | ---: |
+| **Hospitality & luxury lifestyle** | 27% of index | 27.7 | 7.47 |
+| Ultra-luxury hotel brands | 35% of category | 3.4 | |
+| Premium hotel brands | 15% of category | 17.9 | |
+| Tracked luxury hotels | 30% of category | 52.9 | |
+| Tracked ultra-luxury hotels | 20% of category | 39.6 | |
+| **Economy & global business** | 18% of index | 37.2 | 6.69 |
+| GaWC global city classification | 40% of category | 66.7 | |
+| Metropolitan economic output | 25% of category | 41.8 | |
+| Global 500 headquarters | 25% of category | 0.0 | |
+| Financial centre rank (GFCI) | 10% of category | 0.7 | |
+| **Connectivity & infrastructure** | 14% of index | 30.2 | 4.23 |
+| International air destinations | 45% of category | 27.5 | |
+| Airport passenger volume | 25% of category | 71.4 | |
+| Operating high-speed rail | 30% of category | 0.0 | |
+| **Skyline & architecture** | 13% of index | 30.4 | 3.95 |
+| Completed buildings 150 m+ | 50% of category | 46.4 | |
+| Completed buildings 200 m+ | 30% of category | 23.8 | |
+| Completed supertall buildings (300 m+) | 20% of category | 0.0 | |
+| **Governance & global influence** | 10% of index | 56.1 | 5.61 |
+| Foreign diplomatic networks | 100% of category | 56.1 | |
+| **Heritage & global events** | 8% of index | 0.0 | 0.00 |
+| Cultural World Heritage properties | 50% of category | 0.0 | |
+| Olympic host | 25% of category | 0.0 | |
+| FIFA World Cup host | 25% of category | 0.0 | |
+| **Knowledge & innovation** | 7% of index | 26.4 | 1.84 |
+| Highest-ranked university | 55% of category | 31.6 | |
+| Research and innovation cluster | 30% of category | 0.0 | |
+| Startup ecosystem | 15% of category | 59.7 | |
+| **Air quality** | 3% of index | 83.8 | 2.51 |
+| Annual PM₂.₅ concentration | 100% of category | 83.8 | |
 
 ## Evidence register
 
@@ -235,6 +268,6 @@ Every recorded input with its sources. The JSON file adds each source’s full c
 
 ## How to cite
 
-Metroportal. “Bogota.” Metropolitan Prestige Index, model 1.7.0, data as of 2026-12-16. https://mp.vstxx.com/metros/bogota/
+Metroportal. “Bogota.” Metropolitan Prestige Index, model 1.8.0, data as of 2026-12-16. https://mp.vstxx.com/metros/bogota/
 
 The sites’ text, design, code and the compiled index are © Metroportal. You may quote and cite them with a link to the source page. Data, photos, fonts and maps from third parties remain under their own licences. See [Credits and disclaimers](#notices).

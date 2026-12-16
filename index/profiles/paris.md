@@ -1,24 +1,57 @@
 # Paris: Metropolitan Prestige Index
 
-> Paris, France, is a research candidate with no published score or rank.
+> Paris, France, ranks #4 of 51 on the Metropolitan Prestige Index with 75.0 of 100 points (model 1.8.0, data as of 2026-12-16).
 
 The metro is JRC/OECD functional urban area 2702 (Paris, 2015 boundary): the urban centre and its commuting zone. [Open the interactive profile](/#city/paris) · [All evidence as JSON](/data/metros/paris.json) · [Rankings](/rankings/)
 
 | Figure | Value |
 | --- | ---: |
-| Prestige Index rank | Unranked |
-| Prestige Index score | Unavailable |
+| Prestige Index rank | #4 of 51 |
+| Prestige Index score | 75.0 / 100 |
 | World rank by metro population | #33 of 9,031 |
 | 2025 metro population (projection) | 11,546,497 |
 | 2015 metro population (estimate) | 11,358,234 |
 | Metro area | 6,778 km² |
-| Research completeness | 118 of 119 required fields |
+| Research completeness | 119 of 119 required fields |
 
 
 
-## Research status
+## Score breakdown
 
-Missing scoring inputs include International air destinations.
+Category scores run from 0 to 100. Points are the category score multiplied by its weight; they add up to the overall score.
+
+| Category or component | Weight | Score | Points |
+| --- | --- | ---: | ---: |
+| **Hospitality & luxury lifestyle** | 27% of index | 57.2 | 15.44 |
+| Ultra-luxury hotel brands | 35% of category | 34.5 | |
+| Premium hotel brands | 15% of category | 17.9 | |
+| Tracked luxury hotels | 30% of category | 79.7 | |
+| Tracked ultra-luxury hotels | 20% of category | 92.5 | |
+| **Economy & global business** | 18% of index | 89.9 | 16.19 |
+| GaWC global city classification | 40% of category | 91.7 | |
+| Metropolitan economic output | 25% of category | 92.9 | |
+| Global 500 headquarters | 25% of category | 93.7 | |
+| Financial centre rank (GFCI) | 10% of category | 66.3 | |
+| **Connectivity & infrastructure** | 14% of index | 100.0 | 14.00 |
+| International air destinations | 45% of category | 100.0 | |
+| Airport passenger volume | 25% of category | 100.0 | |
+| Operating high-speed rail | 30% of category | 100.0 | |
+| **Skyline & architecture** | 13% of index | 39.6 | 5.15 |
+| Completed buildings 150 m+ | 50% of category | 58.3 | |
+| Completed buildings 200 m+ | 30% of category | 34.9 | |
+| Completed supertall buildings (300 m+) | 20% of category | 0.0 | |
+| **Governance & global influence** | 10% of index | 93.9 | 9.39 |
+| Foreign diplomatic networks | 100% of category | 93.9 | |
+| **Heritage & global events** | 8% of index | 88.7 | 7.09 |
+| Cultural World Heritage properties | 50% of category | 77.4 | |
+| Olympic host | 25% of category | 100.0 | |
+| FIFA World Cup host | 25% of category | 100.0 | |
+| **Knowledge & innovation** | 7% of index | 69.8 | 4.88 |
+| Highest-ranked university | 55% of category | 73.4 | |
+| Research and innovation cluster | 30% of category | 47.9 | |
+| Startup ecosystem | 15% of category | 100.0 | |
+| **Air quality** | 3% of index | 93.5 | 2.80 |
+| Annual PM₂.₅ concentration | 100% of category | 93.5 | |
 
 ## Evidence register
 
@@ -50,7 +83,7 @@ Every recorded input with its sources. The JSON file adds each source’s full c
 - **Long Haul Connectivity:** insufficient evidence (Comparable scheduled nonstop routes with a shared long-haul distance cutoff and reporting period.)
 - **Metro Scale:** insufficient evidence (Comparable in-service metro rail network lengths within the functional area.)
 - **Regional Gateway Role:** insufficient evidence (A comparable measure and a published rule for assigning the tier.)
-- **International air destinations:** insufficient evidence (A complete same-period route inventory for every in-boundary international airport. Single-airport and quarterly city-pair counts are reference figures.)
+- **International air destinations:** ≥216. Source: International air destinations: ≥216 destination cities. [WhatFliesWhere and Rotas de Voo](https://whatflieswhere.com/from/cdg); period December 2026 published timetable; Paris functional area; locator: Reviewed timetable inventory for CDG, ORY. Airport pairs and individual route decisions are recorded in src/data/sources/prestigeAirDestinationsDec2026.json.; checked 2026-12-16; third-party database
 - **Port container throughput:** insufficient evidence (Port authority terminal volumes or a verified aggregate restricted to the functional boundary. National, extraterritorial and partial port totals are reference figures.)
 
 ### Hospitality & Luxury Infrastructure
@@ -250,6 +283,6 @@ Every recorded input with its sources. The JSON file adds each source’s full c
 
 ## How to cite
 
-Metroportal. “Paris.” Metropolitan Prestige Index, model 1.7.0, data as of 2026-12-16. https://mp.vstxx.com/metros/paris/
+Metroportal. “Paris.” Metropolitan Prestige Index, model 1.8.0, data as of 2026-12-16. https://mp.vstxx.com/metros/paris/
 
 The sites’ text, design, code and the compiled index are © Metroportal. You may quote and cite them with a link to the source page. Data, photos, fonts and maps from third parties remain under their own licences. See [Credits and disclaimers](#notices).
