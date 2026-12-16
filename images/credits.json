@@ -1,13 +1,13 @@
 {
   "title": "Image credits",
   "note": "Every image here is from Wikimedia Commons under a free licence, checked against Commons when this version was published (images.verifiedOn in manifest.json). Credit the author and licence as listed when you reuse one.",
-  "records": 388,
+  "records": 389,
   "excluded": {
     "entry not in the live catalogue": 36,
     "hotel photo without a licence for redistribution": 2006,
     "Community member upload (permission covers the site only)": 4,
     "used with permission (covers the site only)": 9,
-    "no free licence recorded": 14
+    "no free licence recorded": 20
   },
   "data": [
     {
@@ -4221,6 +4221,17 @@
       "licence": "CC BY 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Tokyo_Tower,_Minato_City.jpg",
+      "changes": "Resized and re-encoded by Metroportal."
+    },
+    {
+      "file": "images/cities/istanbul.webp",
+      "kind": "metro",
+      "subject": "istanbul",
+      "subjectName": "istanbul",
+      "author": "Ben Morlok",
+      "licence": "CC BY-SA 2.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Modern_Istanbul_skyline.jpg",
       "changes": "Resized and re-encoded by Metroportal."
     },
     {

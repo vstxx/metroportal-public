@@ -3,8 +3,8 @@
 The machine-readable data behind [Metroportal](https://mp.vstxx.com): the Metropolitan Prestige Index and [Metroportal Community](https://mpc.vstxx.com). Every file is generated from the same source the sites use and checked against the live sites before it is published.
 
 - **Index:** model 1.8.0, data as of 2026-12-16. Matches the live research site.
-- **Community:** live data as of 2026-12-16T20:10:56.000Z, catalogue edition 2026-12-12.
-- **Mirror version:** `1.8.0+2026-12-16.community-20261216T201056Z`. File sizes and SHA-256 digests are in [manifest.json](manifest.json).
+- **Community:** live data as of 2026-12-16T21:39:34.000Z, catalogue edition 2026-12-12.
+- **Mirror version:** `1.8.0+2026-12-16.community-20261216T213934Z`. File sizes and SHA-256 digests are in [manifest.json](manifest.json).
 
 ## Contents
 
@@ -44,7 +44,7 @@ Aggregate vote totals only. Accounts, individual ballots, IP data and uploads ar
 
 ### Images (`images/`)
 
-388 photos from Wikimedia Commons, each under the free licence listed in [images/credits.csv](images/credits.csv) and checked against Commons when the mirror was built. Photos without verified redistribution rights are left out (2,033; reasons in [LICENSE.md](LICENSE.md)).
+389 photos from Wikimedia Commons, each under the free licence listed in [images/credits.csv](images/credits.csv) and checked against Commons when the mirror was built. Photos without verified redistribution rights are left out (2,039; reasons in [LICENSE.md](LICENSE.md)).
 
 ### API documentation (`api/`)
 

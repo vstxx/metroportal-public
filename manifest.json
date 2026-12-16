@@ -1,8 +1,8 @@
 {
   "name": "Metroportal public data",
   "schemaVersion": 1,
-  "version": "1.8.0+2026-12-16.community-20261216T201056Z",
-  "generatedAt": "2026-12-16T20:10:43.838Z",
+  "version": "1.8.0+2026-12-16.community-20261216T213934Z",
+  "generatedAt": "2026-12-16T21:39:24.659Z",
   "publisher": "Metroportal",
   "repository": "https://github.com/vstxx/metroportal-public",
   "index": {
@@ -13,10 +13,10 @@
     "comparedFiles": 116
   },
   "community": {
-    "asOf": "2026-12-16T20:10:56.000Z",
+    "asOf": "2026-12-16T21:39:34.000Z",
     "catalogueEdition": "2026-12-12",
     "paused": false,
-    "latestCount": "2026-12-16T20:10:56.000Z",
+    "latestCount": "2026-12-16T21:39:34.000Z",
     "site": "https://mpc.vstxx.com"
   },
   "datasets": [
@@ -554,7 +554,7 @@
         "name": "Each image under its own licence, listed in images/credits.csv",
         "url": null
       },
-      "records": 388,
+      "records": 389,
       "source": "https://github.com/vstxx/metroportal-public",
       "files": [
         "images/credits.json",
@@ -583,14 +583,14 @@
     }
   ],
   "images": {
-    "included": 388,
+    "included": 389,
     "verifiedOn": "2026-12-16",
     "excluded": {
       "entry not in the live catalogue": 36,
       "hotel photo without a licence for redistribution": 2006,
       "Community member upload (permission covers the site only)": 4,
       "used with permission (covers the site only)": 9,
-      "no free licence recorded": 14
+      "no free licence recorded": 20
     },
     "byLicence": {
       "CC0": 44,
@@ -600,7 +600,7 @@
       "CC BY 2.0": 39,
       "CC BY 3.0": 12,
       "Public domain": 10,
-      "CC BY-SA 2.0": 9,
+      "CC BY-SA 2.0": 10,
       "CC BY-SA 2.5": 4,
       "CC BY 2.5": 3
     }
@@ -617,7 +617,7 @@
   },
   "licenceAuditDate": "2026-12-15",
   "generator": "65b139cef92750279ac641ebc5e0a55c93f0f83d46ae3d79575b029f4bb7a460",
-  "dataDigest": "8a274a82c7e6f66a37d22988082ab692da770c998becc342520c4e9db09ae528",
+  "dataDigest": "786f2e9e4025e3ec4ba5c4df57d6c8c01d3a81d91a5eea0e02fc0dc555c037fd",
   "validation": [
     {
       "check": "index: repository matches the live research site",
@@ -1089,7 +1089,7 @@
     },
     {
       "check": "images: every image has a verified free licence",
-      "result": "passed: 388 included"
+      "result": "passed: 389 included"
     },
     {
       "check": "datasets: every listed file present",
@@ -1097,7 +1097,7 @@
     },
     {
       "check": "all files: valid JSON, no personal e-mail addresses, restricted values withheld",
-      "result": "passed: 546 files"
+      "result": "passed: 547 files"
     }
   ],
   "files": [
@@ -1129,7 +1129,7 @@
     {
       "path": "community/additions.json",
       "bytes": 2749,
-      "sha256": "8a1f0eb5024fc0f06594919ec930f915f76bd928fa73370f5e2ac7e3536c8505"
+      "sha256": "1f22a36fba432e049d278b53a7074e8961e092f79c3bac6fc0a0aa5f35a9e028"
     },
     {
       "path": "community/catalogue.csv",
@@ -1139,7 +1139,7 @@
     {
       "path": "community/catalogue.json",
       "bytes": 2952915,
-      "sha256": "e9cb1d384d516467c9c1b0b55ab1c7fe602583212fcd8f32fade98af452a5443"
+      "sha256": "784eae0456acd0e6160cb3f1062ab99f20f68815b198b2631c8adb361421b9db"
     },
     {
       "path": "community/cities.csv",
@@ -1149,7 +1149,7 @@
     {
       "path": "community/cities.json",
       "bytes": 71330,
-      "sha256": "bb60833ef0aa002d618d86bf75575f203bad2a2b48656fcd0c597a2f4f369634"
+      "sha256": "849a4bcaaf50eb3fc698a4f511053d75509cebc30de7b04f0f5a27c2a8f568a0"
     },
     {
       "path": "community/hotels.csv",
@@ -1159,12 +1159,12 @@
     {
       "path": "community/hotels.json",
       "bytes": 198608,
-      "sha256": "5555e93f97853e7554c8f0678565f16d1de9f0f247e9c3d4b46d609e1b958181"
+      "sha256": "d2ab28211e311df8dcded7f5d905f4e6e5520ada365177d117a14a6f1d58a5b6"
     },
     {
       "path": "community/methodology.json",
       "bytes": 2492,
-      "sha256": "890d9e3ccbc4dce1d417e5cded891e0a33426785fe8ac47e871cc46b215c4624"
+      "sha256": "a301443a421ab116498f4b1e0c3aaba78dd92388d8e17b45801f9388e3c9a83c"
     },
     {
       "path": "community/monthly-winners.csv",
@@ -1174,17 +1174,17 @@
     {
       "path": "community/monthly-winners.json",
       "bytes": 636,
-      "sha256": "32ea20c3e72d257617eb6f2cff92659421ab6827cb25f4fe1384dfd8ef75ecee"
+      "sha256": "9c72dee33852b8470b320e8cf0c8ee66089f718d3603c557ff55c3f23531e311"
     },
     {
       "path": "community/rankings.csv",
       "bytes": 817,
-      "sha256": "5ef9373e8775e621b7e234b3e4acbbb21fcdb3a98b463bf4b82aafa5cbe05240"
+      "sha256": "03597a1b38e52b13990374a0388f22203e467635ce2d74f3e09c56bb06845a4c"
     },
     {
       "path": "community/rankings.json",
       "bytes": 2374,
-      "sha256": "876536a8eef386ef49900c75c815a7993d38ba2a8f2ab91226307497ef5c122c"
+      "sha256": "7402aa960d4de9a9ca24a3286065f9c1099fbc75aec423ad300ce3cacc788c96"
     },
     {
       "path": "community/real-estate.csv",
@@ -1194,7 +1194,7 @@
     {
       "path": "community/real-estate.json",
       "bytes": 11573,
-      "sha256": "c7f4ba151cdf65e69a59039f08c1c8ece8629f1c7a7b75149e16dc5e62079ab6"
+      "sha256": "6286161afc5911fb0560c3aa89b23e11bcca666f8534b443edb7356501d5460f"
     },
     {
       "path": "community/skyscrapers.csv",
@@ -1204,17 +1204,17 @@
     {
       "path": "community/skyscrapers.json",
       "bytes": 2745121,
-      "sha256": "6678e463e504d54e3d0d3a05757c5010567660085ed15d28ae81ea3ec3c3ee7b"
+      "sha256": "bea91e3556712976428665b5f577bfcc21e042cd3f697302570f2e189c41b065"
     },
     {
       "path": "community/standings.md",
       "bytes": 6111,
-      "sha256": "3350060939fbf84b2bf964ad07ca643424f7c8cbc4c11e25e99eee77a2c1d790"
+      "sha256": "e29f875c784af5504617f6fb76a7c5661818693ae6552808006a91f6b2313098"
     },
     {
       "path": "community/stats.json",
       "bytes": 863,
-      "sha256": "d2b4a255c85067bbe60a1c82e839a14916a2ad0229718a770744b7e8aa10baec"
+      "sha256": "5ec68be63e5a742629a872e0c4779b857f06c6aacb2d1ba10e4efa6d735960e2"
     },
     {
       "path": "community/votes/2026-12.csv",
@@ -1224,7 +1224,7 @@
     {
       "path": "community/votes/2026-12.json",
       "bytes": 1465,
-      "sha256": "d7e575dbce3d82b949d09236d1bc1d23a30ca4d06491641b862c9fdaa7ec61fc"
+      "sha256": "3dd742ef5a793e4fc1984868f09c2b2e5c8ab4f8a469aa566b565580a99fe4f4"
     },
     {
       "path": "community/votes/hotels.csv",
@@ -1234,7 +1234,7 @@
     {
       "path": "community/votes/hotels.json",
       "bytes": 14208,
-      "sha256": "42303ded944596081b6797d4642732a6bdd7436be59596bef7cfbeee4b6879c1"
+      "sha256": "cde1ce196a64a200fb58bbd5f7570fc5bfa2135ae66d80490661209753276302"
     },
     {
       "path": "community/votes/investments.csv",
@@ -1244,7 +1244,7 @@
     {
       "path": "community/votes/investments.json",
       "bytes": 1043,
-      "sha256": "1a55846c8164a351c3fc7c4d66e904df1149f530f67d4e1b726ad91dd60c023c"
+      "sha256": "2bf4f11a130d6c6df4dde861537dbc0c52018d501225d1bf01047d7e6398bbfe"
     },
     {
       "path": "community/votes/skyscrapers.csv",
@@ -1254,12 +1254,17 @@
     {
       "path": "community/votes/skyscrapers.json",
       "bytes": 19523,
-      "sha256": "a28c71623a2191eadf879a36958c23e78ecba0b0db90da7a2f2d72249d3e9b8d"
+      "sha256": "10e173e3f6f8566decec708a42ca1fb6e0516c4b44fb46d5bf46fb8113129e2b"
     },
     {
       "path": "images/cities/guangzhou.webp",
       "bytes": 245430,
       "sha256": "c79370f6a607c702fd732cc7b4e5901edbb48211c7bdba65ce104141e3654804"
+    },
+    {
+      "path": "images/cities/istanbul.webp",
+      "bytes": 240216,
+      "sha256": "e645e8b028fe8cad5a0e51c83d42fdb1db1a6f7aef7770567464778f3ab6c2a4"
     },
     {
       "path": "images/cities/karachi.webp",
@@ -3198,13 +3203,13 @@
     },
     {
       "path": "images/credits.csv",
-      "bytes": 123522,
-      "sha256": "e1308aa683ec715a115bde1b25a93c2c7d4bf1a64f948204e8ff6ab38659526f"
+      "bytes": 123754,
+      "sha256": "0ab6dcd39d4ee5b7f422e85b2d86bcc76a6f31dc48ca36532e8a83eab0477d9c"
     },
     {
       "path": "images/credits.json",
-      "bytes": 197448,
-      "sha256": "df990d9406d8b2fb13f60548ff6bdd6dd6c26e4e07ddde16fe09c35d64e11ecb"
+      "bytes": 197870,
+      "sha256": "346121d7cd02834156e69544d9a6d82c056b7126d043dca6e2688d285b7ebca4"
     },
     {
       "path": "index/brands.csv",
