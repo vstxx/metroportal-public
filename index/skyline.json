@@ -3,10 +3,10 @@
   "publisher": "Metroportal",
   "dataset": "Metropolitan Prestige Index",
   "modelVersion": "1.7.0",
-  "dataUpdated": "2026-12-15",
+  "dataUpdated": "2026-12-16",
   "licence": "CC-BY-4.0",
   "source": "https://mp.vstxx.com",
-  "records": 21,
+  "records": 51,
   "fields": {
     "metroId": "Metro id, as in /api/v1/metros.",
     "metro": "Metro name.",
@@ -1210,6 +1210,1073 @@
           }
         }
       ]
+    },
+    {
+      "metroId": "osaka",
+      "metro": "Osaka",
+      "country": "Japan",
+      "completed150m": 54,
+      "completed200m": 6,
+      "completed300m": 1,
+      "locatedWithCoordinates150m": 54,
+      "published150m": 54,
+      "unlocated150m": 0,
+      "cityEntries": "Osaka; Izumisano; Kobe",
+      "note": null,
+      "entries": [
+        {
+          "entry": "osaka",
+          "city": "Osaka",
+          "published": {
+            "150": 47,
+            "200": 5,
+            "300": 1
+          },
+          "located": {
+            "150": 47,
+            "200": 5,
+            "300": 1
+          },
+          "unlocated": {
+            "150": 0,
+            "200": 0,
+            "300": 0
+          }
+        },
+        {
+          "entry": "izumisano",
+          "city": "Izumisano",
+          "published": {
+            "150": 1,
+            "200": 1,
+            "300": 0
+          },
+          "located": {
+            "150": 1,
+            "200": 1,
+            "300": 0
+          },
+          "unlocated": {
+            "150": 0,
+            "200": 0,
+            "300": 0
+          }
+        },
+        {
+          "entry": "kobe",
+          "city": "Kobe",
+          "published": {
+            "150": 6,
+            "200": 0,
+            "300": 0
+          },
+          "located": {
+            "150": 6,
+            "200": 0,
+            "300": 0
+          },
+          "unlocated": {
+            "150": 0,
+            "200": 0,
+            "300": 0
+          }
+        }
+      ]
+    },
+    {
+      "metroId": "ho-chi-minh-city",
+      "metro": "Ho Chi Minh City",
+      "country": "Vietnam",
+      "completed150m": 25,
+      "completed200m": 4,
+      "completed300m": 1,
+      "locatedWithCoordinates150m": 24,
+      "published150m": 25,
+      "unlocated150m": 1,
+      "cityEntries": "Ho Chi Minh City",
+      "note": null,
+      "entries": [
+        {
+          "entry": "ho-chi-minh-city",
+          "city": "Ho Chi Minh City",
+          "published": {
+            "150": 25,
+            "200": 4,
+            "300": 1
+          },
+          "located": {
+            "150": 24,
+            "200": 4,
+            "300": 1
+          },
+          "unlocated": {
+            "150": 1,
+            "200": 0,
+            "300": 0
+          }
+        }
+      ]
+    },
+    {
+      "metroId": "istanbul",
+      "metro": "Istanbul",
+      "country": "Turkey",
+      "completed150m": 57,
+      "completed200m": 12,
+      "completed300m": 1,
+      "locatedWithCoordinates150m": 55,
+      "published150m": 57,
+      "unlocated150m": 2,
+      "cityEntries": "Istanbul",
+      "note": null,
+      "entries": [
+        {
+          "entry": "istanbul",
+          "city": "Istanbul",
+          "published": {
+            "150": 57,
+            "200": 12,
+            "300": 1
+          },
+          "located": {
+            "150": 55,
+            "200": 12,
+            "300": 1
+          },
+          "unlocated": {
+            "150": 2,
+            "200": 0,
+            "300": 0
+          }
+        }
+      ]
+    },
+    {
+      "metroId": "buenos-aires",
+      "metro": "Buenos Aires",
+      "country": "Argentina",
+      "completed150m": 11,
+      "completed200m": 1,
+      "completed300m": 0,
+      "locatedWithCoordinates150m": 11,
+      "published150m": 11,
+      "unlocated150m": 0,
+      "cityEntries": "Buenos Aires",
+      "note": null,
+      "entries": [
+        {
+          "entry": "buenos-aires",
+          "city": "Buenos Aires",
+          "published": {
+            "150": 11,
+            "200": 1,
+            "300": 0
+          },
+          "located": {
+            "150": 11,
+            "200": 1,
+            "300": 0
+          },
+          "unlocated": {
+            "150": 0,
+            "200": 0,
+            "300": 0
+          }
+        }
+      ]
+    },
+    {
+      "metroId": "bengaluru",
+      "metro": "Bengaluru",
+      "country": "India",
+      "completed150m": 1,
+      "completed200m": 0,
+      "completed300m": 0,
+      "locatedWithCoordinates150m": 1,
+      "published150m": 1,
+      "unlocated150m": 0,
+      "cityEntries": "Bengaluru",
+      "note": null,
+      "entries": [
+        {
+          "entry": "bangalore",
+          "city": "Bengaluru",
+          "published": {
+            "150": 1,
+            "200": 0,
+            "300": 0
+          },
+          "located": {
+            "150": 1,
+            "200": 0,
+            "300": 0
+          },
+          "unlocated": {
+            "150": 0,
+            "200": 0,
+            "300": 0
+          }
+        }
+      ]
+    },
+    {
+      "metroId": "jieyang",
+      "metro": "Jieyang",
+      "country": "China",
+      "completed150m": 0,
+      "completed200m": 0,
+      "completed300m": 0,
+      "locatedWithCoordinates150m": 0,
+      "published150m": null,
+      "unlocated150m": 0,
+      "cityEntries": null,
+      "note": null,
+      "entries": []
+    },
+    {
+      "metroId": "tehran",
+      "metro": "Tehran",
+      "country": "Iran",
+      "completed150m": 1,
+      "completed200m": 0,
+      "completed300m": 0,
+      "locatedWithCoordinates150m": 1,
+      "published150m": 1,
+      "unlocated150m": 0,
+      "cityEntries": "Tehran",
+      "note": null,
+      "entries": [
+        {
+          "entry": "tehran",
+          "city": "Tehran",
+          "published": {
+            "150": 1,
+            "200": 0,
+            "300": 0
+          },
+          "located": {
+            "150": 1,
+            "200": 0,
+            "300": 0
+          },
+          "unlocated": {
+            "150": 0,
+            "200": 0,
+            "300": 0
+          }
+        }
+      ]
+    },
+    {
+      "metroId": "london",
+      "metro": "London",
+      "country": "United Kingdom",
+      "completed150m": 44,
+      "completed200m": 13,
+      "completed300m": 1,
+      "locatedWithCoordinates150m": 44,
+      "published150m": 43,
+      "unlocated150m": 0,
+      "cityEntries": "London",
+      "note": null,
+      "entries": [
+        {
+          "entry": "london",
+          "city": "London",
+          "published": {
+            "150": 43,
+            "200": 12,
+            "300": 1
+          },
+          "located": {
+            "150": 44,
+            "200": 13,
+            "300": 1
+          },
+          "unlocated": {
+            "150": 0,
+            "200": 0,
+            "300": 0
+          }
+        }
+      ]
+    },
+    {
+      "metroId": "lagos",
+      "metro": "Lagos",
+      "country": "Nigeria",
+      "completed150m": 1,
+      "completed200m": 0,
+      "completed300m": 0,
+      "locatedWithCoordinates150m": 1,
+      "published150m": 1,
+      "unlocated150m": 0,
+      "cityEntries": "Lagos",
+      "note": null,
+      "entries": [
+        {
+          "entry": "lagos",
+          "city": "Lagos",
+          "published": {
+            "150": 1,
+            "200": 0,
+            "300": 0
+          },
+          "located": {
+            "150": 1,
+            "200": 0,
+            "300": 0
+          },
+          "unlocated": {
+            "150": 0,
+            "200": 0,
+            "300": 0
+          }
+        }
+      ]
+    },
+    {
+      "metroId": "suzhou",
+      "metro": "Suzhou",
+      "country": "China",
+      "completed150m": 71,
+      "completed200m": 34,
+      "completed300m": 5,
+      "locatedWithCoordinates150m": 71,
+      "published150m": null,
+      "unlocated150m": 0,
+      "cityEntries": null,
+      "note": "Both Suzhou and Wuxi have buildings on either side of the boundary. Only located buildings inside it count.",
+      "entries": []
+    },
+    {
+      "metroId": "luanda",
+      "metro": "Luanda",
+      "country": "Angola",
+      "completed150m": 0,
+      "completed200m": 0,
+      "completed300m": 0,
+      "locatedWithCoordinates150m": 0,
+      "published150m": null,
+      "unlocated150m": 0,
+      "cityEntries": null,
+      "note": null,
+      "entries": []
+    },
+    {
+      "metroId": "chennai",
+      "metro": "Chennai",
+      "country": "India",
+      "completed150m": 0,
+      "completed200m": 0,
+      "completed300m": 0,
+      "locatedWithCoordinates150m": 0,
+      "published150m": null,
+      "unlocated150m": 0,
+      "cityEntries": null,
+      "note": null,
+      "entries": []
+    },
+    {
+      "metroId": "paris",
+      "metro": "Paris",
+      "country": "France",
+      "completed150m": 24,
+      "completed200m": 4,
+      "completed300m": 0,
+      "locatedWithCoordinates150m": 24,
+      "published150m": 24,
+      "unlocated150m": 0,
+      "cityEntries": "Paris; Courbevoie; Puteaux; Nanterre",
+      "note": null,
+      "entries": [
+        {
+          "entry": "paris",
+          "city": "Paris",
+          "published": {
+            "150": 3,
+            "200": 1,
+            "300": 0
+          },
+          "located": {
+            "150": 3,
+            "200": 1,
+            "300": 0
+          },
+          "unlocated": {
+            "150": 0,
+            "200": 0,
+            "300": 0
+          }
+        },
+        {
+          "entry": "courbevoie",
+          "city": "Courbevoie",
+          "published": {
+            "150": 13,
+            "200": 1,
+            "300": 0
+          },
+          "located": {
+            "150": 13,
+            "200": 1,
+            "300": 0
+          },
+          "unlocated": {
+            "150": 0,
+            "200": 0,
+            "300": 0
+          }
+        },
+        {
+          "entry": "puteaux",
+          "city": "Puteaux",
+          "published": {
+            "150": 6,
+            "200": 2,
+            "300": 0
+          },
+          "located": {
+            "150": 6,
+            "200": 2,
+            "300": 0
+          },
+          "unlocated": {
+            "150": 0,
+            "200": 0,
+            "300": 0
+          }
+        },
+        {
+          "entry": "nanterre",
+          "city": "Nanterre",
+          "published": {
+            "150": 2,
+            "200": 0,
+            "300": 0
+          },
+          "located": {
+            "150": 2,
+            "200": 0,
+            "300": 0
+          },
+          "unlocated": {
+            "150": 0,
+            "200": 0,
+            "300": 0
+          }
+        }
+      ]
+    },
+    {
+      "metroId": "bogota",
+      "metro": "Bogota",
+      "country": "Colombia",
+      "completed150m": 12,
+      "completed200m": 2,
+      "completed300m": 0,
+      "locatedWithCoordinates150m": 12,
+      "published150m": 12,
+      "unlocated150m": 0,
+      "cityEntries": "Bogota",
+      "note": null,
+      "entries": [
+        {
+          "entry": "bogota",
+          "city": "Bogota",
+          "published": {
+            "150": 12,
+            "200": 2,
+            "300": 0
+          },
+          "located": {
+            "150": 12,
+            "200": 2,
+            "300": 0
+          },
+          "unlocated": {
+            "150": 0,
+            "200": 0,
+            "300": 0
+          }
+        }
+      ]
+    },
+    {
+      "metroId": "rio-de-janeiro",
+      "metro": "Rio de Janeiro",
+      "country": "Brazil",
+      "completed150m": 3,
+      "completed200m": 0,
+      "completed300m": 0,
+      "locatedWithCoordinates150m": 2,
+      "published150m": 3,
+      "unlocated150m": 1,
+      "cityEntries": "Rio de Janeiro",
+      "note": null,
+      "entries": [
+        {
+          "entry": "rio-de-janeiro",
+          "city": "Rio de Janeiro",
+          "published": {
+            "150": 3,
+            "200": 0,
+            "300": 0
+          },
+          "located": {
+            "150": 2,
+            "200": 0,
+            "300": 0
+          },
+          "unlocated": {
+            "150": 1,
+            "200": 0,
+            "300": 0
+          }
+        }
+      ]
+    },
+    {
+      "metroId": "lima",
+      "metro": "Lima",
+      "country": "Peru",
+      "completed150m": 0,
+      "completed200m": 0,
+      "completed300m": 0,
+      "locatedWithCoordinates150m": 0,
+      "published150m": null,
+      "unlocated150m": 0,
+      "cityEntries": null,
+      "note": null,
+      "entries": []
+    },
+    {
+      "metroId": "kinshasa",
+      "metro": "Kinshasa",
+      "country": "Democratic Republic of the Congo",
+      "completed150m": 0,
+      "completed200m": 0,
+      "completed300m": 0,
+      "locatedWithCoordinates150m": 0,
+      "published150m": null,
+      "unlocated150m": 0,
+      "cityEntries": null,
+      "note": null,
+      "entries": []
+    },
+    {
+      "metroId": "surabaya",
+      "metro": "Surabaya",
+      "country": "Indonesia",
+      "completed150m": 12,
+      "completed200m": 1,
+      "completed300m": 0,
+      "locatedWithCoordinates150m": 12,
+      "published150m": 12,
+      "unlocated150m": 0,
+      "cityEntries": "Surabaya",
+      "note": null,
+      "entries": [
+        {
+          "entry": "surabaya",
+          "city": "Surabaya",
+          "published": {
+            "150": 12,
+            "200": 1,
+            "300": 0
+          },
+          "located": {
+            "150": 12,
+            "200": 1,
+            "300": 0
+          },
+          "unlocated": {
+            "150": 0,
+            "200": 0,
+            "300": 0
+          }
+        }
+      ]
+    },
+    {
+      "metroId": "johannesburg",
+      "metro": "Johannesburg",
+      "country": "South Africa",
+      "completed150m": 5,
+      "completed200m": 2,
+      "completed300m": 0,
+      "locatedWithCoordinates150m": 5,
+      "published150m": 5,
+      "unlocated150m": 0,
+      "cityEntries": "Johannesburg",
+      "note": null,
+      "entries": [
+        {
+          "entry": "johannesburg",
+          "city": "Johannesburg",
+          "published": {
+            "150": 5,
+            "200": 2,
+            "300": 0
+          },
+          "located": {
+            "150": 5,
+            "200": 2,
+            "300": 0
+          },
+          "unlocated": {
+            "150": 0,
+            "200": 0,
+            "300": 0
+          }
+        }
+      ]
+    },
+    {
+      "metroId": "bandung",
+      "metro": "Bandung",
+      "country": "Indonesia",
+      "completed150m": 0,
+      "completed200m": 0,
+      "completed300m": 0,
+      "locatedWithCoordinates150m": 0,
+      "published150m": null,
+      "unlocated150m": 0,
+      "cityEntries": null,
+      "note": null,
+      "entries": []
+    },
+    {
+      "metroId": "hyderabad",
+      "metro": "Hyderabad",
+      "country": "India",
+      "completed150m": 10,
+      "completed200m": 0,
+      "completed300m": 0,
+      "locatedWithCoordinates150m": 10,
+      "published150m": 10,
+      "unlocated150m": 0,
+      "cityEntries": "Hyderabad",
+      "note": null,
+      "entries": [
+        {
+          "entry": "hyderabad",
+          "city": "Hyderabad",
+          "published": {
+            "150": 10,
+            "200": 0,
+            "300": 0
+          },
+          "located": {
+            "150": 10,
+            "200": 0,
+            "300": 0
+          },
+          "unlocated": {
+            "150": 0,
+            "200": 0,
+            "300": 0
+          }
+        }
+      ]
+    },
+    {
+      "metroId": "taipei",
+      "metro": "Taipei",
+      "country": "Taiwan",
+      "completed150m": 28,
+      "completed200m": 8,
+      "completed300m": 1,
+      "locatedWithCoordinates150m": 23,
+      "published150m": 28,
+      "unlocated150m": 5,
+      "cityEntries": "Taipei; New Taipei City",
+      "note": null,
+      "entries": [
+        {
+          "entry": "taipei",
+          "city": "Taipei",
+          "published": {
+            "150": 16,
+            "200": 7,
+            "300": 1
+          },
+          "located": {
+            "150": 16,
+            "200": 7,
+            "300": 1
+          },
+          "unlocated": {
+            "150": 0,
+            "200": 0,
+            "300": 0
+          }
+        },
+        {
+          "entry": "new-taipei-city",
+          "city": "New Taipei City",
+          "published": {
+            "150": 12,
+            "200": 1,
+            "300": 0
+          },
+          "located": {
+            "150": 7,
+            "200": 1,
+            "300": 0
+          },
+          "unlocated": {
+            "150": 5,
+            "200": 0,
+            "300": 0
+          }
+        }
+      ]
+    },
+    {
+      "metroId": "kuala-lumpur",
+      "metro": "Kuala Lumpur",
+      "country": "Malaysia",
+      "completed150m": 243,
+      "completed200m": 78,
+      "completed300m": 7,
+      "locatedWithCoordinates150m": 199,
+      "published150m": 243,
+      "unlocated150m": 44,
+      "cityEntries": "Kuala Lumpur; Putrajaya; Petaling Jaya; Shah Alam; Cyberjaya; Ampang Jaya",
+      "note": null,
+      "entries": [
+        {
+          "entry": "kuala-lumpur",
+          "city": "Kuala Lumpur",
+          "published": {
+            "150": 205,
+            "200": 77,
+            "300": 7
+          },
+          "located": {
+            "150": 174,
+            "200": 75,
+            "300": 7
+          },
+          "unlocated": {
+            "150": 31,
+            "200": 2,
+            "300": 0
+          }
+        },
+        {
+          "entry": "putrajaya",
+          "city": "Putrajaya",
+          "published": {
+            "150": 3,
+            "200": 0,
+            "300": 0
+          },
+          "located": {
+            "150": 3,
+            "200": 0,
+            "300": 0
+          },
+          "unlocated": {
+            "150": 0,
+            "200": 0,
+            "300": 0
+          }
+        },
+        {
+          "entry": "petaling-jaya",
+          "city": "Petaling Jaya",
+          "published": {
+            "150": 13,
+            "200": 1,
+            "300": 0
+          },
+          "located": {
+            "150": 9,
+            "200": 1,
+            "300": 0
+          },
+          "unlocated": {
+            "150": 4,
+            "200": 0,
+            "300": 0
+          }
+        },
+        {
+          "entry": "shah-alam",
+          "city": "Shah Alam",
+          "published": {
+            "150": 6,
+            "200": 0,
+            "300": 0
+          },
+          "located": {
+            "150": 6,
+            "200": 0,
+            "300": 0
+          },
+          "unlocated": {
+            "150": 0,
+            "200": 0,
+            "300": 0
+          }
+        },
+        {
+          "entry": "cyberjaya",
+          "city": "Cyberjaya",
+          "published": {
+            "150": 4,
+            "200": 0,
+            "300": 0
+          },
+          "located": {
+            "150": 2,
+            "200": 0,
+            "300": 0
+          },
+          "unlocated": {
+            "150": 2,
+            "200": 0,
+            "300": 0
+          }
+        },
+        {
+          "entry": "ampang-jaya",
+          "city": "Ampang Jaya",
+          "published": {
+            "150": 12,
+            "200": 0,
+            "300": 0
+          },
+          "located": {
+            "150": 5,
+            "200": 0,
+            "300": 0
+          },
+          "unlocated": {
+            "150": 7,
+            "200": 0,
+            "300": 0
+          }
+        }
+      ]
+    },
+    {
+      "metroId": "nagoya",
+      "metro": "Nagoya",
+      "country": "Japan",
+      "completed150m": 14,
+      "completed200m": 5,
+      "completed300m": 0,
+      "locatedWithCoordinates150m": 14,
+      "published150m": 14,
+      "unlocated150m": 0,
+      "cityEntries": "Nagoya; Gifu; Inazawa",
+      "note": null,
+      "entries": [
+        {
+          "entry": "nagoya",
+          "city": "Nagoya",
+          "published": {
+            "150": 12,
+            "200": 5,
+            "300": 0
+          },
+          "located": {
+            "150": 12,
+            "200": 5,
+            "300": 0
+          },
+          "unlocated": {
+            "150": 0,
+            "200": 0,
+            "300": 0
+          }
+        },
+        {
+          "entry": "gifu",
+          "city": "Gifu",
+          "published": {
+            "150": 1,
+            "200": 0,
+            "300": 0
+          },
+          "located": {
+            "150": 1,
+            "200": 0,
+            "300": 0
+          },
+          "unlocated": {
+            "150": 0,
+            "200": 0,
+            "300": 0
+          }
+        },
+        {
+          "entry": "inazawa",
+          "city": "Inazawa",
+          "published": {
+            "150": 1,
+            "200": 0,
+            "300": 0
+          },
+          "located": {
+            "150": 1,
+            "200": 0,
+            "300": 0
+          },
+          "unlocated": {
+            "150": 0,
+            "200": 0,
+            "300": 0
+          }
+        }
+      ]
+    },
+    {
+      "metroId": "hangzhou",
+      "metro": "Hangzhou",
+      "country": "China",
+      "completed150m": 109,
+      "completed200m": 43,
+      "completed300m": 2,
+      "locatedWithCoordinates150m": 100,
+      "published150m": 102,
+      "unlocated150m": 9,
+      "cityEntries": "Hangzhou",
+      "note": "Shaoxing crosses the boundary. Only located Shaoxing buildings inside it count.",
+      "entries": [
+        {
+          "entry": "hangzhou",
+          "city": "Hangzhou",
+          "published": {
+            "150": 102,
+            "200": 38,
+            "300": 2
+          },
+          "located": {
+            "150": 93,
+            "200": 40,
+            "300": 2
+          },
+          "unlocated": {
+            "150": 9,
+            "200": 0,
+            "300": 0
+          }
+        }
+      ]
+    },
+    {
+      "metroId": "chengdu",
+      "metro": "Chengdu",
+      "country": "China",
+      "completed150m": 136,
+      "completed200m": 50,
+      "completed300m": 0,
+      "locatedWithCoordinates150m": 124,
+      "published150m": 136,
+      "unlocated150m": 12,
+      "cityEntries": "Chengdu",
+      "note": null,
+      "entries": [
+        {
+          "entry": "chengdu",
+          "city": "Chengdu",
+          "published": {
+            "150": 136,
+            "200": 50,
+            "300": 0
+          },
+          "located": {
+            "150": 124,
+            "200": 47,
+            "300": 0
+          },
+          "unlocated": {
+            "150": 12,
+            "200": 3,
+            "300": 0
+          }
+        }
+      ]
+    },
+    {
+      "metroId": "comilla",
+      "metro": "Comilla",
+      "country": "Bangladesh",
+      "completed150m": 0,
+      "completed200m": 0,
+      "completed300m": 0,
+      "locatedWithCoordinates150m": 0,
+      "published150m": null,
+      "unlocated150m": 0,
+      "cityEntries": null,
+      "note": null,
+      "entries": []
+    },
+    {
+      "metroId": "tianjin",
+      "metro": "Tianjin",
+      "country": "China",
+      "completed150m": 49,
+      "completed200m": 29,
+      "completed300m": 3,
+      "locatedWithCoordinates150m": 49,
+      "published150m": null,
+      "unlocated150m": 0,
+      "cityEntries": null,
+      "note": "The Tianjin entry extends beyond the boundary. Only located buildings inside it count.",
+      "entries": []
+    },
+    {
+      "metroId": "chicago",
+      "metro": "Chicago",
+      "country": "United States",
+      "completed150m": 137,
+      "completed200m": 39,
+      "completed300m": 7,
+      "locatedWithCoordinates150m": 137,
+      "published150m": 137,
+      "unlocated150m": 0,
+      "cityEntries": "Chicago",
+      "note": null,
+      "entries": [
+        {
+          "entry": "chicago",
+          "city": "Chicago",
+          "published": {
+            "150": 137,
+            "200": 39,
+            "300": 7
+          },
+          "located": {
+            "150": 137,
+            "200": 39,
+            "300": 7
+          },
+          "unlocated": {
+            "150": 0,
+            "200": 0,
+            "300": 0
+          }
+        }
+      ]
+    },
+    {
+      "metroId": "shenzhen",
+      "metro": "Shenzhen",
+      "country": "China",
+      "completed150m": 253,
+      "completed200m": 108,
+      "completed300m": 14,
+      "locatedWithCoordinates150m": 253,
+      "published150m": null,
+      "unlocated150m": 0,
+      "cityEntries": null,
+      "note": "The Shenzhen city entry extends beyond FUA 9725. Only located buildings inside it count.",
+      "entries": []
     },
     {
       "metroId": "warsaw",

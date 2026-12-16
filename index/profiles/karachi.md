@@ -1,6 +1,6 @@
 # Karachi: Metropolitan Prestige Index
 
-> Karachi, Pakistan, ranks #20 of 21 on the Metropolitan Prestige Index with 12.3 of 100 points (model 1.7.0, data as of 2026-12-15).
+> Karachi, Pakistan, ranks #20 of 21 on the Metropolitan Prestige Index with 12.3 of 100 points (model 1.7.0, data as of 2026-12-16).
 
 The metro is JRC/OECD functional urban area 2034 (Karachi, 2015 boundary): the urban centre and its commuting zone. [Open the interactive profile](/#city/karachi) · [All evidence as JSON](/data/metros/karachi.json) · [Rankings](/rankings/)
 
@@ -202,7 +202,7 @@ Every recorded input with its sources. The JSON file adds each source’s full c
 - **Supranational Institutions:** absent. Source: Seat of a treaty-based institution with binding decision authority: No seat of a body with delegated binding authority identified in FUA 2034 in the reviewed registers. [International court and tribunal seat review](https://www.icj-cij.org/court); period As reviewed 2026-12-12; Karachi functional area (FUA 2034, 2015); locator: Seat clauses for the ICJ, ICC, ITLOS, WTO Appellate Body, CJEU, African Court and Arab Investment Court, UN Security Council and Eurasian Economic Commission; checked 2026-12-12; official record
 - **International Organizations:** present. Source: International organisation office: UNICEF Sindh field office · Karachi. [UNICEF](https://www.unicef.org/pakistan/contact-us); period As reviewed 2026-12-12; Karachi functional area (FUA 2034, 2015); locator: International organisation office — UNICEF Sindh field office · Karachi; checked 2026-12-12; official record
 - **Policy Think Tank Presence:** insufficient evidence (A comparable measure and a published rule for assigning the tier.)
-- **Foreign diplomatic networks:** 16. Source: 16 of 66 tracked networks with a resident post: 16 networks. [Lowy Institute Global Diplomacy Index](https://globaldiplomacyindex.lowyinstitute.org/); period 2024 Global Diplomacy Index (data collected to November 2023); Karachi (host cities inside the functional boundary); locator: City data, host cities Karachi: 16 posts from 16 networks (12 Consulate-General, 2 Deputy High Commission, 1 Consulate, 1 Office of the Embassy); checked 2026-12-15; research dataset
+- **Foreign diplomatic networks:** 16. Source: 16 of 66 tracked networks with a resident post: 16 networks. [Lowy Institute Global Diplomacy Index](https://globaldiplomacyindex.lowyinstitute.org/); period 2024 Global Diplomacy Index (data collected to November 2023); Karachi (host cities inside the functional boundary); locator: City data, host cities Karachi: 16 posts from 16 networks (12 Consulate-General, 2 Deputy High Commission, 1 Consulate, 1 Office of the Embassy); checked 2026-12-16; research dataset
 
 ### Events, Sports & Convention Power
 
@@ -231,10 +231,10 @@ Every recorded input with its sources. The JSON file adds each source’s full c
 - **Supertall Presence:** absent. Source: Completed building 300 m or taller: No completed building at least 300 m inside FUA 2034. The CTBUH Karachi entry lists 0 at 300 m+. The tallest located completed building inside the boundary is Chapal Skymark at 210 m. [CTBUH Skyscraper Center](https://www.skyscrapercenter.com/cities); period City inventory and building search retrieved 2026-12-12; JRC/OECD Karachi functional area (FUA 2034, 2015); locator: Cities table, 300 m+ column; building search for completed buildings of 150 m+ within the Karachi boundary box; checked 2026-12-12; third-party database
 - **Architectural Icon Presence:** present. Source: Architectural landmark: Frere Hall · Karachi. [Department of Archaeology and Museums](https://doam.gov.pk/public/sites/5858); period As reviewed 2026-12-12; Karachi functional area (FUA 2034, 2015); locator: Architectural landmark — Frere Hall · Karachi; checked 2026-12-12; official record
 - **High Rise Hotel Presence:** present. Source: Hotel in a high-rise building: Avari Towers · upper-floor Fujiyama restaurant. [Avari Hotels](https://avari.com/avari-towers-karachi/restaurants-dining-karachi/); period As reviewed 2026-12-12; Karachi functional area (FUA 2034, 2015); locator: Hotel in a high-rise building — Avari Towers · upper-floor Fujiyama restaurant; checked 2026-12-12; self-published
-- **Skyscraper Depth:** insufficient evidence (A building-by-building inventory of completed towers within the functional boundary and a common height rubric.). Source: CTBUH completed building counts for the Karachi city entry: 150 m+: 3 · 200 m+: 1 · 300 m+: 0. [CTBUH Skyscraper Center](https://www.skyscrapercenter.com/cities); period City inventory retrieved 2026-12-15; Karachi (CTBUH city entry); locator: Cities table, Karachi row, 150 m+, 200 m+ and 300 m+ columns; checked 2026-12-15; third-party database
-- **Completed buildings 150 m+:** 3. Source: Completed buildings 150 m+ inside the functional boundary: 3 buildings. [CTBUH Skyscraper Center](https://www.skyscrapercenter.com/buildings); period Catalogue retrieved 2026-12-15; Karachi functional area (FUA 2034, 2015); locator: Building search, completed buildings at least 150 m tall: 3 located inside the boundary. City entries: Karachi (3 located of 3 at 150 m+).; checked 2026-12-15; third-party database
-- **Completed buildings 200 m+:** 1. Source: Completed buildings 200 m+ inside the functional boundary: 1 buildings. [CTBUH Skyscraper Center](https://www.skyscrapercenter.com/buildings); period Catalogue retrieved 2026-12-15; Karachi functional area (FUA 2034, 2015); locator: Building search, completed buildings at least 200 m tall: 1 located inside the boundary. City entries: Karachi (3 located of 3 at 150 m+).; checked 2026-12-15; third-party database
-- **Completed buildings 300 m+:** 0. Source: Completed buildings 300 m+ inside the functional boundary: 0 buildings. [CTBUH Skyscraper Center](https://www.skyscrapercenter.com/buildings); period Catalogue retrieved 2026-12-15; Karachi functional area (FUA 2034, 2015); locator: Building search, completed buildings at least 300 m tall: 0 located inside the boundary. City entries: Karachi (3 located of 3 at 150 m+).; checked 2026-12-15; third-party database
+- **Skyscraper Depth:** insufficient evidence (A building-by-building inventory of completed towers within the functional boundary and a common height rubric.). Source: CTBUH completed building counts for the Karachi city entry: 150 m+: 3 · 200 m+: 1 · 300 m+: 0. [CTBUH Skyscraper Center](https://www.skyscrapercenter.com/cities); period City inventory retrieved 2026-12-16; Karachi (CTBUH city entry); locator: Cities table, Karachi row, 150 m+, 200 m+ and 300 m+ columns; checked 2026-12-16; third-party database
+- **Completed buildings 150 m+:** 3. Source: Completed buildings 150 m+ inside the functional boundary: 3 buildings. [CTBUH Skyscraper Center](https://www.skyscrapercenter.com/buildings); period Catalogue retrieved 2026-12-16; Karachi functional area (FUA 2034, 2015); locator: Building search, completed buildings at least 150 m tall: 3 located inside the boundary. City entries: Karachi (3 located of 3 at 150 m+).; checked 2026-12-16; third-party database
+- **Completed buildings 200 m+:** 1. Source: Completed buildings 200 m+ inside the functional boundary: 1 buildings. [CTBUH Skyscraper Center](https://www.skyscrapercenter.com/buildings); period Catalogue retrieved 2026-12-16; Karachi functional area (FUA 2034, 2015); locator: Building search, completed buildings at least 200 m tall: 1 located inside the boundary. City entries: Karachi (3 located of 3 at 150 m+).; checked 2026-12-16; third-party database
+- **Completed buildings 300 m+:** 0. Source: Completed buildings 300 m+ inside the functional boundary: 0 buildings. [CTBUH Skyscraper Center](https://www.skyscrapercenter.com/buildings); period Catalogue retrieved 2026-12-16; Karachi functional area (FUA 2034, 2015); locator: Building search, completed buildings at least 300 m tall: 0 located inside the boundary. City entries: Karachi (3 located of 3 at 150 m+).; checked 2026-12-16; third-party database
 
 ### Scale & Metropolitan Gravity
 
@@ -259,10 +259,10 @@ Every recorded input with its sources. The JSON file adds each source’s full c
 
 ## Tracked hotels
 
-No tracked hotels.
+No tracked properties recorded.
 
 ## How to cite
 
-Metroportal. “Karachi.” Metropolitan Prestige Index, model 1.7.0, data as of 2026-12-15. https://mp.vstxx.com/metros/karachi/
+Metroportal. “Karachi.” Metropolitan Prestige Index, model 1.7.0, data as of 2026-12-16. https://mp.vstxx.com/metros/karachi/
 
 The sites’ text, design, code and the compiled index are © Metroportal. You may quote and cite them with a link to the source page. Data, photos, fonts and maps from third parties remain under their own licences. See [Credits and disclaimers](#notices).

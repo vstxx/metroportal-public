@@ -1,6 +1,6 @@
 # Metroportal research API
 
-> Read-only JSON and CSV access to the Metropolitan Prestige Index 1.7.0 (data as of 2026-12-15): 21 metros, rankings with category scores, 347 tracked hotels, 57 brands, skyline counts and all 3275 cited source observations. Updated with each release.
+> Read-only JSON and CSV access to the Metropolitan Prestige Index 1.7.0 (data as of 2026-12-16): 51 metros, rankings with category scores, 589 tracked hotels, 57 brands, skyline counts and all 6293 cited source observations. Updated with each release.
 
 - Base URL: https://mp.vstxx.com/api/v1/ (index of endpoints as JSON)
 - OpenAPI 3.1: [https://mp.vstxx.com/api/v1/openapi.json](https://mp.vstxx.com/api/v1/openapi.json)
@@ -30,7 +30,7 @@ Examples:
 
 ## metros
 
-`GET /api/v1/metros` and `GET /api/v1/metros/{id}`: Metros (functional urban areas) with population, area, score and rank. Every metro in the release: the 20 most populous JRC/OECD functional urban areas plus special additions. Population is the JRC GHS-WUP-POP grid summed over the 2015 functional boundary. links.evidence is the full evidence file with every citation. Default sort: `prestigeRank`.
+`GET /api/v1/metros` and `GET /api/v1/metros/{id}`: Metros (functional urban areas) with population, area, score and rank. The research register covers the 50 most populous JRC/OECD functional urban areas plus special additions. Population is the JRC GHS-WUP-POP grid summed over the 2015 functional boundary. links.evidence is the full evidence file with every citation. Default sort: `prestigeRank`.
 
 | Field | Type | Filter | Description |
 | --- | --- | --- | --- |
@@ -40,7 +40,7 @@ Examples:
 | `countryCode` | string | exact, sort | ISO 3166-1 alpha-2 country code. |
 | `fuaId` | integer | exact | JRC/OECD functional urban area id. |
 | `boundaryName` | string |  | Name of the functional urban area in the JRC dataset. |
-| `selection` | string | exact, sort | population: among the 20 most populous areas. special: editorial addition outside that selection. |
+| `selection` | string | exact, sort | population: among the 50 most populous areas. special: editorial addition outside that selection. |
 | `worldPopulationRank` | integer | exact, _min, _max, sort | Rank by 2025 population among all functional urban areas. |
 | `population2025` | integer | exact, _min, _max, sort | Projected 2025 population inside the functional boundary. |
 | `population2015` | integer | exact, _min, _max, sort | Estimated 2015 population inside the functional boundary. |

@@ -1,22 +1,22 @@
 {
   "name": "Metroportal public data",
   "schemaVersion": 1,
-  "version": "1.7.0+2026-12-15.community-20261215T160857Z",
-  "generatedAt": "2026-12-15T16:08:52.585Z",
+  "version": "1.7.0+2026-12-16.community-20261216T092909Z",
+  "generatedAt": "2026-12-16T09:29:01.290Z",
   "publisher": "Metroportal",
   "repository": "https://github.com/vstxx/metroportal-public",
   "index": {
     "modelVersion": "1.7.0",
-    "dataUpdated": "2026-12-15",
+    "dataUpdated": "2026-12-16",
     "status": "current",
     "site": "https://mp.vstxx.com",
-    "comparedFiles": 56
+    "comparedFiles": 116
   },
   "community": {
-    "asOf": "2026-12-15T16:08:57.000Z",
+    "asOf": "2026-12-16T09:29:09.000Z",
     "catalogueEdition": "2026-12-12",
     "paused": false,
-    "latestCount": "2026-12-15T16:08:57.000Z",
+    "latestCount": "2026-12-16T09:29:09.000Z",
     "site": "https://mpc.vstxx.com"
   },
   "datasets": [
@@ -50,7 +50,7 @@
         "name": "Creative Commons Attribution 4.0 International",
         "url": "https://creativecommons.org/licenses/by/4.0/"
       },
-      "records": 21,
+      "records": 51,
       "source": "https://mp.vstxx.com/data/metros.json",
       "api": "https://mp.vstxx.com/api/v1/metros",
       "files": [
@@ -129,17 +129,77 @@
         "index/profiles/guangzhou.md",
         "index/profiles/los-angeles.json",
         "index/profiles/los-angeles.md",
+        "index/profiles/osaka.json",
+        "index/profiles/osaka.md",
+        "index/profiles/ho-chi-minh-city.json",
+        "index/profiles/ho-chi-minh-city.md",
+        "index/profiles/istanbul.json",
+        "index/profiles/istanbul.md",
+        "index/profiles/buenos-aires.json",
+        "index/profiles/buenos-aires.md",
+        "index/profiles/bengaluru.json",
+        "index/profiles/bengaluru.md",
+        "index/profiles/jieyang.json",
+        "index/profiles/jieyang.md",
+        "index/profiles/tehran.json",
+        "index/profiles/tehran.md",
+        "index/profiles/london.json",
+        "index/profiles/london.md",
+        "index/profiles/lagos.json",
+        "index/profiles/lagos.md",
+        "index/profiles/suzhou.json",
+        "index/profiles/suzhou.md",
+        "index/profiles/luanda.json",
+        "index/profiles/luanda.md",
+        "index/profiles/chennai.json",
+        "index/profiles/chennai.md",
+        "index/profiles/paris.json",
+        "index/profiles/paris.md",
+        "index/profiles/bogota.json",
+        "index/profiles/bogota.md",
+        "index/profiles/rio-de-janeiro.json",
+        "index/profiles/rio-de-janeiro.md",
+        "index/profiles/lima.json",
+        "index/profiles/lima.md",
+        "index/profiles/kinshasa.json",
+        "index/profiles/kinshasa.md",
+        "index/profiles/surabaya.json",
+        "index/profiles/surabaya.md",
+        "index/profiles/johannesburg.json",
+        "index/profiles/johannesburg.md",
+        "index/profiles/bandung.json",
+        "index/profiles/bandung.md",
+        "index/profiles/hyderabad.json",
+        "index/profiles/hyderabad.md",
+        "index/profiles/taipei.json",
+        "index/profiles/taipei.md",
+        "index/profiles/kuala-lumpur.json",
+        "index/profiles/kuala-lumpur.md",
+        "index/profiles/nagoya.json",
+        "index/profiles/nagoya.md",
+        "index/profiles/hangzhou.json",
+        "index/profiles/hangzhou.md",
+        "index/profiles/chengdu.json",
+        "index/profiles/chengdu.md",
+        "index/profiles/comilla.json",
+        "index/profiles/comilla.md",
+        "index/profiles/tianjin.json",
+        "index/profiles/tianjin.md",
+        "index/profiles/chicago.json",
+        "index/profiles/chicago.md",
+        "index/profiles/shenzhen.json",
+        "index/profiles/shenzhen.md",
         "index/profiles/warsaw.json",
         "index/profiles/warsaw.md"
       ],
-      "records": 21,
+      "records": 51,
       "source": "https://mp.vstxx.com/metros/{id}/"
     },
     {
       "id": "index-component-scores",
       "section": "index",
       "title": "Component scores",
-      "description": "Weights, observed values and points for all 22 scored components of every metro.",
+      "description": "Weights, observed values and points for all 22 scored components of every ranked metro.",
       "licence": {
         "id": "CC-BY-4.0",
         "short": "CC BY 4.0",
@@ -164,7 +224,7 @@
         "name": "Creative Commons Attribution 4.0 International",
         "url": "https://creativecommons.org/licenses/by/4.0/"
       },
-      "records": 347,
+      "records": 589,
       "source": "https://mp.vstxx.com/sources/",
       "api": "https://mp.vstxx.com/api/v1/hotels",
       "files": [
@@ -202,7 +262,7 @@
         "name": "Creative Commons Attribution 4.0 International",
         "url": "https://creativecommons.org/licenses/by/4.0/"
       },
-      "records": 21,
+      "records": 51,
       "source": "https://mp.vstxx.com/methodology/",
       "api": "https://mp.vstxx.com/api/v1/skyline",
       "files": [
@@ -221,7 +281,7 @@
         "name": "Creative Commons Attribution 4.0 International",
         "url": "https://creativecommons.org/licenses/by/4.0/"
       },
-      "records": 3275,
+      "records": 6293,
       "source": "https://mp.vstxx.com/sources/",
       "api": "https://mp.vstxx.com/api/v1/sources",
       "files": [
@@ -244,7 +304,7 @@
         "index/source-evidence.json",
         "index/input-register.csv"
       ],
-      "records": 3042,
+      "records": 7328,
       "source": "https://mp.vstxx.com/data/"
     },
     {
@@ -524,7 +584,7 @@
   ],
   "images": {
     "included": 388,
-    "verifiedOn": "2026-12-15",
+    "verifiedOn": "2026-12-16",
     "excluded": {
       "entry not in the live catalogue": 36,
       "hotel photo without a licence for redistribution": 2006,
@@ -546,22 +606,22 @@
     }
   },
   "thirdParty": {
-    "publishers": 465,
+    "publishers": 476,
     "withheld": {
       "publisher": "Numbeo",
       "fields": 3,
-      "values": 378,
-      "registerRows": 63,
+      "values": 720,
+      "registerRows": 120,
       "reason": "Terms of use forbid republishing Numbeo data in public data feeds without permission."
     }
   },
   "licenceAuditDate": "2026-12-15",
-  "generator": "65d8ec49442260052dd99923627a8a3f5582cd206be9b6199812721dc57f367d",
-  "dataDigest": "4ef6662e45678054fe5d4fdfc81c3ee8681ccd001fc5b7d757331a26825d8fbe",
+  "generator": "65b139cef92750279ac641ebc5e0a55c93f0f83d46ae3d79575b029f4bb7a460",
+  "dataDigest": "9166096ee2aaf2acf7e64c8f3cc000f75ca0392b8f2e48c95fe5415e1724d8ac",
   "validation": [
     {
       "check": "index: repository matches the live research site",
-      "result": "passed: 56 files"
+      "result": "passed: 116 files"
     },
     {
       "check": "profile tokyo: no restricted values",
@@ -724,6 +784,246 @@
       "result": "passed"
     },
     {
+      "check": "profile osaka: no restricted values",
+      "result": "passed"
+    },
+    {
+      "check": "profile osaka.md: restricted lines withheld",
+      "result": "passed"
+    },
+    {
+      "check": "profile ho-chi-minh-city: no restricted values",
+      "result": "passed"
+    },
+    {
+      "check": "profile ho-chi-minh-city.md: restricted lines withheld",
+      "result": "passed"
+    },
+    {
+      "check": "profile istanbul: no restricted values",
+      "result": "passed"
+    },
+    {
+      "check": "profile istanbul.md: restricted lines withheld",
+      "result": "passed"
+    },
+    {
+      "check": "profile buenos-aires: no restricted values",
+      "result": "passed"
+    },
+    {
+      "check": "profile buenos-aires.md: restricted lines withheld",
+      "result": "passed"
+    },
+    {
+      "check": "profile bengaluru: no restricted values",
+      "result": "passed"
+    },
+    {
+      "check": "profile bengaluru.md: restricted lines withheld",
+      "result": "passed"
+    },
+    {
+      "check": "profile jieyang: no restricted values",
+      "result": "passed"
+    },
+    {
+      "check": "profile jieyang.md: restricted lines withheld",
+      "result": "passed"
+    },
+    {
+      "check": "profile tehran: no restricted values",
+      "result": "passed"
+    },
+    {
+      "check": "profile tehran.md: restricted lines withheld",
+      "result": "passed"
+    },
+    {
+      "check": "profile london: no restricted values",
+      "result": "passed"
+    },
+    {
+      "check": "profile london.md: restricted lines withheld",
+      "result": "passed"
+    },
+    {
+      "check": "profile lagos: no restricted values",
+      "result": "passed"
+    },
+    {
+      "check": "profile lagos.md: restricted lines withheld",
+      "result": "passed"
+    },
+    {
+      "check": "profile suzhou: no restricted values",
+      "result": "passed"
+    },
+    {
+      "check": "profile suzhou.md: restricted lines withheld",
+      "result": "passed"
+    },
+    {
+      "check": "profile luanda: no restricted values",
+      "result": "passed"
+    },
+    {
+      "check": "profile luanda.md: restricted lines withheld",
+      "result": "passed"
+    },
+    {
+      "check": "profile chennai: no restricted values",
+      "result": "passed"
+    },
+    {
+      "check": "profile chennai.md: restricted lines withheld",
+      "result": "passed"
+    },
+    {
+      "check": "profile paris: no restricted values",
+      "result": "passed"
+    },
+    {
+      "check": "profile paris.md: restricted lines withheld",
+      "result": "passed"
+    },
+    {
+      "check": "profile bogota: no restricted values",
+      "result": "passed"
+    },
+    {
+      "check": "profile bogota.md: restricted lines withheld",
+      "result": "passed"
+    },
+    {
+      "check": "profile rio-de-janeiro: no restricted values",
+      "result": "passed"
+    },
+    {
+      "check": "profile rio-de-janeiro.md: restricted lines withheld",
+      "result": "passed"
+    },
+    {
+      "check": "profile lima: no restricted values",
+      "result": "passed"
+    },
+    {
+      "check": "profile lima.md: restricted lines withheld",
+      "result": "passed"
+    },
+    {
+      "check": "profile kinshasa: no restricted values",
+      "result": "passed"
+    },
+    {
+      "check": "profile kinshasa.md: restricted lines withheld",
+      "result": "passed"
+    },
+    {
+      "check": "profile surabaya: no restricted values",
+      "result": "passed"
+    },
+    {
+      "check": "profile surabaya.md: restricted lines withheld",
+      "result": "passed"
+    },
+    {
+      "check": "profile johannesburg: no restricted values",
+      "result": "passed"
+    },
+    {
+      "check": "profile johannesburg.md: restricted lines withheld",
+      "result": "passed"
+    },
+    {
+      "check": "profile bandung: no restricted values",
+      "result": "passed"
+    },
+    {
+      "check": "profile bandung.md: restricted lines withheld",
+      "result": "passed"
+    },
+    {
+      "check": "profile hyderabad: no restricted values",
+      "result": "passed"
+    },
+    {
+      "check": "profile hyderabad.md: restricted lines withheld",
+      "result": "passed"
+    },
+    {
+      "check": "profile taipei: no restricted values",
+      "result": "passed"
+    },
+    {
+      "check": "profile taipei.md: restricted lines withheld",
+      "result": "passed"
+    },
+    {
+      "check": "profile kuala-lumpur: no restricted values",
+      "result": "passed"
+    },
+    {
+      "check": "profile kuala-lumpur.md: restricted lines withheld",
+      "result": "passed"
+    },
+    {
+      "check": "profile nagoya: no restricted values",
+      "result": "passed"
+    },
+    {
+      "check": "profile nagoya.md: restricted lines withheld",
+      "result": "passed"
+    },
+    {
+      "check": "profile hangzhou: no restricted values",
+      "result": "passed"
+    },
+    {
+      "check": "profile hangzhou.md: restricted lines withheld",
+      "result": "passed"
+    },
+    {
+      "check": "profile chengdu: no restricted values",
+      "result": "passed"
+    },
+    {
+      "check": "profile chengdu.md: restricted lines withheld",
+      "result": "passed"
+    },
+    {
+      "check": "profile comilla: no restricted values",
+      "result": "passed"
+    },
+    {
+      "check": "profile comilla.md: restricted lines withheld",
+      "result": "passed"
+    },
+    {
+      "check": "profile tianjin: no restricted values",
+      "result": "passed"
+    },
+    {
+      "check": "profile tianjin.md: restricted lines withheld",
+      "result": "passed"
+    },
+    {
+      "check": "profile chicago: no restricted values",
+      "result": "passed"
+    },
+    {
+      "check": "profile chicago.md: restricted lines withheld",
+      "result": "passed"
+    },
+    {
+      "check": "profile shenzhen: no restricted values",
+      "result": "passed"
+    },
+    {
+      "check": "profile shenzhen.md: restricted lines withheld",
+      "result": "passed"
+    },
+    {
       "check": "profile warsaw: no restricted values",
       "result": "passed"
     },
@@ -741,15 +1041,15 @@
     },
     {
       "check": "input register: every row parsed",
-      "result": "passed: 3042 of 3042"
+      "result": "passed: 7328 of 7328"
     },
     {
       "check": "input register: restricted rows withheld",
-      "result": "passed: 63 rows"
+      "result": "passed: 120 rows"
     },
     {
       "check": "index: metros match stats",
-      "result": "passed: 21"
+      "result": "passed: 51"
     },
     {
       "check": "index: rankings match scored metros",
@@ -757,7 +1057,7 @@
     },
     {
       "check": "index: observations match stats",
-      "result": "passed: 3275"
+      "result": "passed: 6293"
     },
     {
       "check": "index: brands match stats",
@@ -765,7 +1065,7 @@
     },
     {
       "check": "index: hotels match stats",
-      "result": "passed: 347"
+      "result": "passed: 589"
     },
     {
       "check": "index: metro ids unique",
@@ -781,7 +1081,7 @@
     },
     {
       "check": "index: data date is not in the future",
-      "result": "passed: 2026-12-15"
+      "result": "passed: 2026-12-16"
     },
     {
       "check": "community: counts, votes, ranks, support, winners, fields and freshness",
@@ -793,11 +1093,11 @@
     },
     {
       "check": "datasets: every listed file present",
-      "result": "passed: 98 files"
+      "result": "passed: 158 files"
     },
     {
       "check": "all files: valid JSON, no personal e-mail addresses, restricted values withheld",
-      "result": "passed: 486 files"
+      "result": "passed: 546 files"
     }
   ],
   "files": [
@@ -813,13 +1113,13 @@
     },
     {
       "path": "api/research-api.md",
-      "bytes": 13318,
-      "sha256": "caadf90db35b1011e1e2753b7ceebf5837bc017c1ce1b5404069b0fc0d243c90"
+      "bytes": 13319,
+      "sha256": "909f35750c250021530707941bede73764fbd1f609c1b45712f3247a36bd4896"
     },
     {
       "path": "api/research-openapi.json",
-      "bytes": 136913,
-      "sha256": "46d88e60af0fcd9c2b59ca61e7c950b272d3e07be516ad3d5b47584c9f33e0cf"
+      "bytes": 136914,
+      "sha256": "f01be87bfe5ade6e5bf26108fbdb5cc3a1e3a935df881f971baf45e07d6ed79b"
     },
     {
       "path": "community/additions.csv",
@@ -829,7 +1129,7 @@
     {
       "path": "community/additions.json",
       "bytes": 2749,
-      "sha256": "c131dc32528a6e7a9f156833204fe19ce4366018f826d2190ca5abb8f6ff4990"
+      "sha256": "3617ebb6a2554a4e5c0408e7ddc1bc5a7014ef0533935eb160ed22441107af26"
     },
     {
       "path": "community/catalogue.csv",
@@ -839,7 +1139,7 @@
     {
       "path": "community/catalogue.json",
       "bytes": 2952915,
-      "sha256": "b4ec98bd0e2bd39b009721d20fc0ff85f7279c47adc59e4a1189264ac3ef4f31"
+      "sha256": "7b8a37f1ea3a26eee89ebf8e37b56d0e3833b270fbc20ebd741a2811f46fbb69"
     },
     {
       "path": "community/cities.csv",
@@ -849,7 +1149,7 @@
     {
       "path": "community/cities.json",
       "bytes": 71330,
-      "sha256": "b46bc2fbe813a0c5a1a687e458c654f56b5438e7b9bdac2418dd403961e470eb"
+      "sha256": "c9ecf7c71869d0ffc1df7b255e92af535660dd23245ce2e8e90f2ba418ac8927"
     },
     {
       "path": "community/hotels.csv",
@@ -859,12 +1159,12 @@
     {
       "path": "community/hotels.json",
       "bytes": 198608,
-      "sha256": "d54c30869b5a52a84d25cfec42a6d70facc473dfca3f31ccdbdc16e0f29d562c"
+      "sha256": "1356af76426aa1013f7a4b98e0bca50df41879d15aba74dfa8f28d0bb723f3ea"
     },
     {
       "path": "community/methodology.json",
       "bytes": 2492,
-      "sha256": "e9e2923fd6c81871d461ad061769975ce624f553a2d2afbf49b50d643bf5fdd3"
+      "sha256": "9f80583e12e1ea0ac0e0b3714342ed1cdb5a50a463b621fdff91eaa6262823ed"
     },
     {
       "path": "community/monthly-winners.csv",
@@ -874,17 +1174,17 @@
     {
       "path": "community/monthly-winners.json",
       "bytes": 636,
-      "sha256": "0646e4e9eca95637d7612de1c4f9a374767fd652a7a657709463f65cf4f5ec4c"
+      "sha256": "d6a6232355b1567ea41c50191d659286e23808d5d1ff8e88108d06f08afed55e"
     },
     {
       "path": "community/rankings.csv",
       "bytes": 817,
-      "sha256": "71b650b593ad2740cc90309a55390feceb6c4f6bfe1a1a18111461cb9bda2a41"
+      "sha256": "74d6012b0654746d83358c2dc855ee92872030844da6d37485cf4b010bd96432"
     },
     {
       "path": "community/rankings.json",
       "bytes": 2374,
-      "sha256": "d466dec3b0e4a58e9b7d33c36eafd50f44c1e12a78613ad611d8db5aa5eb2e98"
+      "sha256": "c734933354964ffaa83c5b9d7642e6829878b6aafdb5a83468009181bbb623d9"
     },
     {
       "path": "community/real-estate.csv",
@@ -894,7 +1194,7 @@
     {
       "path": "community/real-estate.json",
       "bytes": 11573,
-      "sha256": "43540e965839a3a6886e6a67b88174d30968684ed3306b85e0e69402bbeeb8a9"
+      "sha256": "ab962569423eccea6fa5e9e09fa03d28578602c230f546f75b20b5c480ae1ed0"
     },
     {
       "path": "community/skyscrapers.csv",
@@ -904,17 +1204,17 @@
     {
       "path": "community/skyscrapers.json",
       "bytes": 2745121,
-      "sha256": "11cb16241cb13d12fe0b8b63fe0c406ae0212681d09e823893f9d422988ba2c0"
+      "sha256": "2872509368b9f2d37c7129cfa3e43dbc42d89cb9f99eb2d7c7febcfa36dd02eb"
     },
     {
       "path": "community/standings.md",
       "bytes": 6111,
-      "sha256": "281ddbc680b56842fd7f4fa742c83d464272ad09af7ed23f9cb1fb981202ba28"
+      "sha256": "a528766b68b0cf8095714b99c5b80fa41c89558cc6d9082008d1b4cb86e6eae0"
     },
     {
       "path": "community/stats.json",
       "bytes": 863,
-      "sha256": "e24edff10a141e202cf3df34ca165987f482d72323537873e9d321758642eb48"
+      "sha256": "989c96d4ff9acf372bdefda3a315e808887308f5be183d97165c6bc27baea514"
     },
     {
       "path": "community/votes/2026-12.csv",
@@ -924,7 +1224,7 @@
     {
       "path": "community/votes/2026-12.json",
       "bytes": 1465,
-      "sha256": "377fbc5640b7a9b353eed74dbebeefc0db56f9da30d46a02bd590884b99016c3"
+      "sha256": "56108a0208abb298f4bab8329791a722271047b48efd63663650e2220f8f7e3c"
     },
     {
       "path": "community/votes/hotels.csv",
@@ -934,7 +1234,7 @@
     {
       "path": "community/votes/hotels.json",
       "bytes": 14208,
-      "sha256": "8de0cfba0802b493b3cbb92632b7f4f0fb1ba9b9adc9fbf6e599098c063e5a94"
+      "sha256": "0f1cbae35729dd9b04cfa7f0a3805b5dc70ab71f06747b01a9b5e721754e52d2"
     },
     {
       "path": "community/votes/investments.csv",
@@ -944,7 +1244,7 @@
     {
       "path": "community/votes/investments.json",
       "bytes": 1043,
-      "sha256": "154ae42f65d3a153f6b98d3f5d240c651132a0b23cbfef4e4906f99d0736df91"
+      "sha256": "e0c81d6ca5b4653016a6305045271de21dae36ad8d018ef89fcbc28e93e6e8a4"
     },
     {
       "path": "community/votes/skyscrapers.csv",
@@ -954,7 +1254,7 @@
     {
       "path": "community/votes/skyscrapers.json",
       "bytes": 19523,
-      "sha256": "f8b7e469ff1aee82863987a93a18a16a6daa05c81ff0a68114b0ff83c776001d"
+      "sha256": "9210e8b514237e9b475d80df27a86d5e8399123d33e06f21374cae3b995e661b"
     },
     {
       "path": "images/cities/guangzhou.webp",
@@ -2908,13 +3208,13 @@
     },
     {
       "path": "index/brands.csv",
-      "bytes": 10510,
-      "sha256": "e8a1199ccacf0717fae1cb760af1777008715353ce9583ce423b824e9825a3de"
+      "bytes": 13037,
+      "sha256": "89f7b031c470a6ade3f12e99d7cce5cebe2a02b3df69833d2d548778d61251f5"
     },
     {
       "path": "index/brands.json",
-      "bytes": 22743,
-      "sha256": "1fbf9d30d90e51aa3aae91a35cc1ddb9deaa3abcee9cd4ae89263529b4a3d17a"
+      "bytes": 26634,
+      "sha256": "29c3178d4c421499d41807b2a69c78258db980cbeb4937cd71bd215562157a08"
     },
     {
       "path": "index/category-scores.csv",
@@ -2924,7 +3224,7 @@
     {
       "path": "index/category-scores.json",
       "bytes": 53069,
-      "sha256": "ff7d33527e70778281c8ed0bfb0a5ff323164864c383457759ebc4dbd6e7a1c4"
+      "sha256": "577f6eb65fa54af60503ea9c70fea8ddbb59957b03e94996d14009f7990005ef"
     },
     {
       "path": "index/component-scores.csv",
@@ -2934,267 +3234,567 @@
     {
       "path": "index/component-scores.json",
       "bytes": 346919,
-      "sha256": "64803fadab5cf1ae76ef6898d08b247e3ffde4364b8daa407912246b017d1890"
+      "sha256": "78989f9b39512e7259ff01270b0dc3da59d8b44952c59a4bf766b6541928105b"
     },
     {
       "path": "index/data-sources.md",
-      "bytes": 39370,
-      "sha256": "fe6fbb5eedf2cfcf2c80743439c1f183c10a6c814c376379c9c71f2f6381f2d3"
+      "bytes": 40019,
+      "sha256": "5574c6ddbc801a0fe82c658269a6d2aa4b7b19b374b131236c2c25e18c9c2b24"
     },
     {
       "path": "index/hotels.csv",
-      "bytes": 95509,
-      "sha256": "a20f5e5b35d646545cd593fea10eec24168cd192f675af0d5935fd94ac67db34"
+      "bytes": 161739,
+      "sha256": "307d5c516221a665b6cf12e6af8633a2c4745f471bd8bde9262b85c0e656925c"
     },
     {
       "path": "index/hotels.json",
-      "bytes": 200962,
-      "sha256": "9e0c3f996feb9111e692dc54aff2738195e41ce32535baf807bb3a2a16e07af7"
+      "bytes": 341336,
+      "sha256": "b5e6cb97a6d227334a4aa574bbd8094e4a2e0fef6e7b791f8773d998d849fb0f"
     },
     {
       "path": "index/input-register.csv",
-      "bytes": 3864118,
-      "sha256": "829cffb44d6ccc5af4172d7e87eab877648d5281fa2070029e2df4111d487923"
+      "bytes": 7686716,
+      "sha256": "0ad87613c3be012558b8033368be09f109de2ab62f793fa9e28d9e269d75cf25"
     },
     {
       "path": "index/methodology.json",
       "bytes": 10645,
-      "sha256": "04754c47278a3e84553c62f9864da413a83d41b474d4c476894d141a394b3e59"
+      "sha256": "d9baea9916e8d5099270ec9e83638b4c06e19185813a9d0ae027bb1a330ad560"
     },
     {
       "path": "index/methodology.md",
-      "bytes": 16303,
-      "sha256": "520d99eeb0b4f54aa652d8d30dc068e501cc743cd574f16d1535a15a41bca978"
+      "bytes": 16423,
+      "sha256": "fcb6869197854eb1fc0e625ac5595710f32a353166fe3fd102878415414a2a0a"
     },
     {
       "path": "index/metros.csv",
-      "bytes": 13281,
-      "sha256": "df7987a91e50fa32074a7533c55454f89a6f5970eaff924c3aea730a49068201"
+      "bytes": 23498,
+      "sha256": "3c5db77c47d7a3e0cd07d32bd5e0ffa1dda5ccfb4cef33a1253dbea8ccfefa69"
     },
     {
       "path": "index/metros.json",
-      "bytes": 27280,
-      "sha256": "ddb89477454165ed09f84533e389b7ba19c9197d6fa9bdd975a946eaa73da024"
+      "bytes": 55017,
+      "sha256": "255b270829c2a7fec6ba524807a3177f2656beada83e061e1c46e2d54b37dfbc"
     },
     {
       "path": "index/observations.csv",
-      "bytes": 2953785,
-      "sha256": "02df8dc02645e2882e3592e5dd085ff572f796e16c274d477e6833deab78c86f"
+      "bytes": 5658185,
+      "sha256": "5309623826d78127ab50f6ea29f906a6fe56c07229128da34f46d0f679e3fbd4"
     },
     {
       "path": "index/observations.json",
-      "bytes": 4379372,
-      "sha256": "6f25aeb193a6264a30cc1236fa5807e8d23c06851e54652286a8e2c8657753f9"
+      "bytes": 8410762,
+      "sha256": "578bf14ce41ccb7e17048961e8c92e4db71a513edecb3797e2d0f2184c4cc471"
+    },
+    {
+      "path": "index/profiles/bandung.json",
+      "bytes": 219920,
+      "sha256": "554b99f9d35ed66a0ac680b9c2b2ad790ba960623a130a57c94e7b2628dd2dc1"
+    },
+    {
+      "path": "index/profiles/bandung.md",
+      "bytes": 50900,
+      "sha256": "70d0e6679125463ba16fede060203a044d8177daae6f140f54d0490fad2da531"
     },
     {
       "path": "index/profiles/bangkok.json",
       "bytes": 356613,
-      "sha256": "17286ea20977e67def12f4d905aaff248253e8b5098a37566618194beb7871b0"
+      "sha256": "336e15bc430ebb98883faad069b844d7bbaba4fd2385aace2bc514c7b39f203b"
     },
     {
       "path": "index/profiles/bangkok.md",
       "bytes": 82360,
-      "sha256": "aacee12ddf89dd874d9e9dcfb839cfae3d44799c39700cca7fc1c15ac92516bf"
+      "sha256": "c1151f2700d94a302835071f695ae6d7934514f89406f562d3125bd5b3a8f872"
     },
     {
       "path": "index/profiles/beijing.json",
       "bytes": 427509,
-      "sha256": "3c40cb1311505c2094860697b0c9554e8829f3df6d2513de16b94fe009bd1532"
+      "sha256": "c5c2a15840cd9e536e4d9e155bf52dceaa9e6da859164680c2da662dfafc7337"
     },
     {
       "path": "index/profiles/beijing.md",
       "bytes": 99185,
-      "sha256": "92b07c1ea570fac40721abf493f0306b535a1be699be4a1a125bfb7ecc0029b2"
+      "sha256": "a82017e090e8a0195219d2b4e570d1521ddb895611d4c976cb97285aefe0f61d"
+    },
+    {
+      "path": "index/profiles/bengaluru.json",
+      "bytes": 260010,
+      "sha256": "9a41f7ebc0317a39d4c9b0e53248be61b1233c79a76d20003454511d262d0607"
+    },
+    {
+      "path": "index/profiles/bengaluru.md",
+      "bytes": 57988,
+      "sha256": "d3c464b1796311f4d49018909991a334a35d834ee4314c3fa8996abfa596ae0e"
+    },
+    {
+      "path": "index/profiles/bogota.json",
+      "bytes": 244115,
+      "sha256": "b83d144082ee04643e5f9ff28ae08b87eba59a245c7e72ec5824a7235b8a8733"
+    },
+    {
+      "path": "index/profiles/bogota.md",
+      "bytes": 54253,
+      "sha256": "b7061283864852439ee2b7af2ca24f63cc9fc564d37611d0c6e98cb1f7d3d274"
+    },
+    {
+      "path": "index/profiles/buenos-aires.json",
+      "bytes": 240794,
+      "sha256": "5d5f9784bdc000966777522c347250eb4ba42cc3419a7678beae0bf06b6a349a"
+    },
+    {
+      "path": "index/profiles/buenos-aires.md",
+      "bytes": 54957,
+      "sha256": "a1c504f8ac1f2f12d1abefe2add0e1303310474625a91dc85f20fd2b32ad0403"
     },
     {
       "path": "index/profiles/cairo.json",
       "bytes": 373185,
-      "sha256": "3a3dfcddfd75968426f8df0d16c1b37b2171fa50a9523527d2b5ca51f152a6dc"
+      "sha256": "dcfc1d7588cea5a9f0e04db79baded7bfe0b5a523798f7e346382b5db2c6aaa6"
     },
     {
       "path": "index/profiles/cairo.md",
       "bytes": 90408,
-      "sha256": "0e0792e093b838090c96fa00e13be3dc54a631660313e5d32ab7f0837b9e8a9a"
+      "sha256": "f24b43478cb8c4e2bdfa8e6d4e8d1cd92b8a819d804f44fac9d2d15b49ec3388"
+    },
+    {
+      "path": "index/profiles/chengdu.json",
+      "bytes": 220165,
+      "sha256": "3b553a6d32005b41e87629710a6abc2bca0f18c2f1d7bc825bdaf4e7ae9fa424"
+    },
+    {
+      "path": "index/profiles/chengdu.md",
+      "bytes": 54269,
+      "sha256": "4a786d5b4c7d00374e6d9838c18c9339f7c4ddc484f70219a0a122b143ccd0f9"
+    },
+    {
+      "path": "index/profiles/chennai.json",
+      "bytes": 241672,
+      "sha256": "df211292663b0ae0dc3432923da534996266a64651290ba54cb35ea00fea2c89"
+    },
+    {
+      "path": "index/profiles/chennai.md",
+      "bytes": 54321,
+      "sha256": "da32f0e6fe36d25388e36b2e1b944b83a2f79281b523128aa69d89b9f35b2b44"
+    },
+    {
+      "path": "index/profiles/chicago.json",
+      "bytes": 240998,
+      "sha256": "70cb27e59a490e2895859bd44c1d0f5937e09be10fea715ed83e8c3f85ea1056"
+    },
+    {
+      "path": "index/profiles/chicago.md",
+      "bytes": 57385,
+      "sha256": "7e7963a01d9471fa25b8f876ddf56d085b4da503c2c31497ad4ac18b24214cd3"
+    },
+    {
+      "path": "index/profiles/comilla.json",
+      "bytes": 180574,
+      "sha256": "1a163690a72c59d421a14007b5924d5f7404f1db44ccd036c81c642d94befc73"
+    },
+    {
+      "path": "index/profiles/comilla.md",
+      "bytes": 46144,
+      "sha256": "6683c6e3f3cb08287ed38984bd9215c6a7d33ef489d1b1113c09791fdb0b4e1b"
     },
     {
       "path": "index/profiles/delhi.json",
       "bytes": 379078,
-      "sha256": "2e8a115013279f73ab9c752b871898891c04a1b681f6a938f670c744262010d4"
+      "sha256": "4ad4332093e2c93776aab8b24060d87453cd0f88d21b64a0b51b8d6d53907001"
     },
     {
       "path": "index/profiles/delhi.md",
       "bytes": 92305,
-      "sha256": "45e701a2a4e1b519269dd0f79787271bad59b7be86b1b0cbbdb9e381f9163ccf"
+      "sha256": "43d1561ab7d018fa6a265ffec557bc6e457dff75cb83786b2f5fa6087f44bd5e"
     },
     {
       "path": "index/profiles/dhaka.json",
       "bytes": 333588,
-      "sha256": "f0d6dfaa0f39b887428d1d67eb8e3cda2b0c89510968b5b112b35f2ffe86aaed"
+      "sha256": "b6528a46e49b9ef7158ac960fa9a7611edc9abf51c25fd113cef1ffab5169779"
     },
     {
       "path": "index/profiles/dhaka.md",
       "bytes": 78878,
-      "sha256": "80a1ff44fa9a0d2e5aa67fa1a9600c1dd5561746558ec3b21f46fe3bbb3d1531"
+      "sha256": "ccd7055f69eee5532ab26bf69d26d26eb6ed4b511010192d92b6c81375884c02"
     },
     {
       "path": "index/profiles/guangzhou.json",
       "bytes": 334645,
-      "sha256": "5bc377225d00f5353e0a53b54505f317f490874f44c73a37084444765ebaa801"
+      "sha256": "a7156b03d5ee0888c1998383324791163a0367f575a0af378fccbd7632797ea1"
     },
     {
       "path": "index/profiles/guangzhou.md",
       "bytes": 80002,
-      "sha256": "74617193d61a8bf6d8e0ab2d0f5a0d6c46b6b44282e29ce13bec6d7b41be25a9"
+      "sha256": "1a64f931bbd08e82bb510f41c1383c28c04ec68a2f7633e152764aba5116a0e0"
+    },
+    {
+      "path": "index/profiles/hangzhou.json",
+      "bytes": 235490,
+      "sha256": "735ee50e2a27d729936144757480fdcd7c1f2de34a4a23f9946ec6ebbca9aecd"
+    },
+    {
+      "path": "index/profiles/hangzhou.md",
+      "bytes": 59041,
+      "sha256": "a8a05be8e8fde8feaf04f37952778b9427cb76129b048dd1616defd1306c04d8"
+    },
+    {
+      "path": "index/profiles/ho-chi-minh-city.json",
+      "bytes": 216714,
+      "sha256": "10267bf2eee34140bfed108be912a2d094e6ada502dfc07370fb66b46338c54a"
+    },
+    {
+      "path": "index/profiles/ho-chi-minh-city.md",
+      "bytes": 52748,
+      "sha256": "f2e5af7ac367cb6b10b87026a6a1d87a0eea2a874ebbcfa5787f993cc332b0c9"
+    },
+    {
+      "path": "index/profiles/hyderabad.json",
+      "bytes": 245551,
+      "sha256": "7fc6b67661863ce3122902237196b66239ad6ddbea5c3071a830901ca53e7519"
+    },
+    {
+      "path": "index/profiles/hyderabad.md",
+      "bytes": 54961,
+      "sha256": "d15f7f73d986a45b6cf79c05b48c3b61c8681cd9869015a4658f4838f41b5fe4"
+    },
+    {
+      "path": "index/profiles/istanbul.json",
+      "bytes": 292761,
+      "sha256": "1eff8c3fe572297f399d0a88b61f8026337cdb4ae68c79e92fdb07c5629455b2"
+    },
+    {
+      "path": "index/profiles/istanbul.md",
+      "bytes": 64996,
+      "sha256": "e922d7b6cad8633521e841550eeec7e5ede495068b696b177d25d2fceefd65ab"
     },
     {
       "path": "index/profiles/jakarta.json",
       "bytes": 368415,
-      "sha256": "8360cc701f734dbc7aaa62b4848ff60023d9399a985e6895920147580a226189"
+      "sha256": "deebb189d7c3417b2e848310466a958ec9b1d54be91b473e01f478af7617baca"
     },
     {
       "path": "index/profiles/jakarta.md",
       "bytes": 88329,
-      "sha256": "f89ea8d06718a1dfcc1a2f8f59edb8aa58f118afbe1a69ba30abf10d8380a7b4"
+      "sha256": "79e9185324f39ef2cdd1db1080ae3663793212d9034a244bebe9212f2bfcc1ec"
+    },
+    {
+      "path": "index/profiles/jieyang.json",
+      "bytes": 214719,
+      "sha256": "34510d98770b3e5c87c768bf9a0b79d4d01a5546bd3e9a163367d73291e498dc"
+    },
+    {
+      "path": "index/profiles/jieyang.md",
+      "bytes": 49687,
+      "sha256": "21275d5ac900b1f6c7caf76204b08185d2c085f30ca9f9949f59db60ee7d91ca"
+    },
+    {
+      "path": "index/profiles/johannesburg.json",
+      "bytes": 246521,
+      "sha256": "ea342d69de25f85e8b3ef9463f3187581d611996f0e1bc8c68b7c413a2ca53b2"
+    },
+    {
+      "path": "index/profiles/johannesburg.md",
+      "bytes": 55802,
+      "sha256": "d46e9b1ba6f512bc6c27fdf34296deef7ecf9443db81c47769dffa8a6675e80e"
     },
     {
       "path": "index/profiles/karachi.json",
       "bytes": 286699,
-      "sha256": "e242d5d27d6300e91189f1f763cc71ef58e924b55f8263b6463935104f59f5b2"
+      "sha256": "2db0d8ec173820af2ae24a4606aee7a552a2538087554d1c9b18794205e74efc"
     },
     {
       "path": "index/profiles/karachi.md",
-      "bytes": 69446,
-      "sha256": "975a0bb2ca11ec75e0c7e049e7436c457837157c722ca0387fed3e746be92382"
+      "bytes": 69459,
+      "sha256": "f926fcca79d89d5c858a5dd9aa85e61dde81190a4f3104e54a60cce6f5328c6e"
+    },
+    {
+      "path": "index/profiles/kinshasa.json",
+      "bytes": 185923,
+      "sha256": "fad5e764dee06bc8b820e28340c6707577c013c2c0064e8260cc059c20f3ef0c"
+    },
+    {
+      "path": "index/profiles/kinshasa.md",
+      "bytes": 47863,
+      "sha256": "0e37b1c74fbbaf191fd3552d6a6d87f16336cd3ac30c0d6da0c9c4587771b3e8"
     },
     {
       "path": "index/profiles/kolkata.json",
       "bytes": 356412,
-      "sha256": "f3c728e4106247adbc4f2be405b7e4fb946e96d127f80b11daab1b9ea64f4748"
+      "sha256": "add476aa80c36fe13c87fbbdeac8d70d596d5b6b40c85022cbbc2fd4a07efc43"
     },
     {
       "path": "index/profiles/kolkata.md",
       "bytes": 86851,
-      "sha256": "d41eb7bf16f433f0c2d8509117f9c72877e6c8c065dfa1b489a48d275e3c6380"
+      "sha256": "3bb3e05ae9c4da9b099eaed218d1760563fcac0dd0fb16e62614a68f8bf14843"
+    },
+    {
+      "path": "index/profiles/kuala-lumpur.json",
+      "bytes": 271833,
+      "sha256": "a86401f905e4c2c65aae92585e3cdbc4bc622483ab6b9bc5564ec9a8e5991e94"
+    },
+    {
+      "path": "index/profiles/kuala-lumpur.md",
+      "bytes": 60427,
+      "sha256": "1d77461483f0ed54583a0e3068c3a2a45b6e1dfc88fc21324013260c7abaca76"
+    },
+    {
+      "path": "index/profiles/lagos.json",
+      "bytes": 191808,
+      "sha256": "a5e8022dafb57c4290d9aea5742e92736e02b55b3bb4d6efbc82d7b1b274a2fd"
+    },
+    {
+      "path": "index/profiles/lagos.md",
+      "bytes": 48158,
+      "sha256": "ec8909e223d4dbc4f38aab9e8796472187a7df119c4e7e361142905988332469"
     },
     {
       "path": "index/profiles/lahore.json",
       "bytes": 285224,
-      "sha256": "780d45e0240e4b54d81f70ef1d690708e2fc3814db21ee20ccc99eae07d9122b"
+      "sha256": "15a2ae993fd398d918b3f12fc9df9002896af7cf4943fee6e2e4c81846a44150"
     },
     {
       "path": "index/profiles/lahore.md",
-      "bytes": 68955,
-      "sha256": "9564e0041dc062422a5a91c9e7d904a52b0a25a6ce6c282626c0bb4ae680aaf1"
+      "bytes": 68968,
+      "sha256": "cb5676d61383e58e545a8f00fadc095c4bfdc5ea8b6897f92b1bc2aa8574408e"
+    },
+    {
+      "path": "index/profiles/lima.json",
+      "bytes": 241349,
+      "sha256": "5e684b5c84ee120b8b041dbf6f968b6181712d6283d3a1386b480a3f400f1017"
+    },
+    {
+      "path": "index/profiles/lima.md",
+      "bytes": 54250,
+      "sha256": "90c9ba23dde593714a05355fe696d700716d36c81cd3699090b76c0cebaaf0a0"
+    },
+    {
+      "path": "index/profiles/london.json",
+      "bytes": 339291,
+      "sha256": "b574e9eae4d01f0dfd6451792b93fb79e8ed471d4add2e8f01dba7c7319ef37f"
+    },
+    {
+      "path": "index/profiles/london.md",
+      "bytes": 77380,
+      "sha256": "fc9a9a283b240d4449dafd41ca814dd2d1aedbb6cb203fd0c163baabd0af915b"
     },
     {
       "path": "index/profiles/los-angeles.json",
       "bytes": 404030,
-      "sha256": "c968129b8448455f86e65e83f5442ee8a1c6b0673663283f8c16ee2e697d6b82"
+      "sha256": "a8c3672a8145cea09b46ae44e510288427eba0fbb65ab5e63c385167b6194869"
     },
     {
       "path": "index/profiles/los-angeles.md",
       "bytes": 92351,
-      "sha256": "4a14b15577eebf83bbc0d552a8f0fa4b9e0ebc8930788f717de07b91a9ceda92"
+      "sha256": "32ede20231036f23c92095fca061562a9673344e0a0452cd9bd7a402071dc683"
+    },
+    {
+      "path": "index/profiles/luanda.json",
+      "bytes": 177555,
+      "sha256": "319fe12ecd77aef6aa0eaa500555988cdb83f1c6de4b3bfd28705dab16e5c004"
+    },
+    {
+      "path": "index/profiles/luanda.md",
+      "bytes": 46068,
+      "sha256": "25a8a36170a83595a2b3b0b08d17443b43591f9eaee1e3d314945df5b6e4f809"
     },
     {
       "path": "index/profiles/manila.json",
       "bytes": 357377,
-      "sha256": "4a86b3836743d374f39604f948706d6dc651af030d74d57d83cdda64ff9d752b"
+      "sha256": "eda03241f003382f820bc3f302b6430de7152840f86b367d0d9e30eca602f1b0"
     },
     {
       "path": "index/profiles/manila.md",
       "bytes": 88272,
-      "sha256": "66a69b06cc875444d217385eb06923e4db14d5454d470d6bbd1fdebf2a2e60bb"
+      "sha256": "6914f99f5404655960005ed94195ab9bb8bd0a14770f39cd6f8db47206b54438"
     },
     {
       "path": "index/profiles/mexico-city.json",
       "bytes": 340827,
-      "sha256": "9b0ddcdc484555d1b30a7fcedfa025aa01c644f876fa947e90594f5438c99484"
+      "sha256": "7abd93f1b8c0cf3dbabbcfa23333eb5577789559656c4ed928d4c7c75118103b"
     },
     {
       "path": "index/profiles/mexico-city.md",
       "bytes": 82441,
-      "sha256": "0aa552bb2e5d48c7e33f4d8104d5279472a24502935f6f9cac1b6cea83b2f41f"
+      "sha256": "246572bd35cc36a48f4948fd8375dfb507ab9a1b73b656ebb4e4554e949b5d2d"
     },
     {
       "path": "index/profiles/moscow.json",
       "bytes": 302699,
-      "sha256": "2411da0bc6708701ae22bb88336cd79eb52018e2b146932e1d8fd6bed3c2b4bc"
+      "sha256": "877029d94d2dc7b9c9005d3ff97b798cc8604120d858e8a1ccffd1167a3f9842"
     },
     {
       "path": "index/profiles/moscow.md",
-      "bytes": 70103,
-      "sha256": "5e2621758baaa2e17b8660f879886ebbc9c58c47e03fb5d9d198f70803184806"
+      "bytes": 70116,
+      "sha256": "63e293b10c48296bbf50c265bff4564c428eeb85abf3f8ee9d1a8b08511702a8"
     },
     {
       "path": "index/profiles/mumbai.json",
       "bytes": 384333,
-      "sha256": "449cee94b7fc70a2467ea18228aab3fb2905d145291dbfafa60f23e83dcaf213"
+      "sha256": "d70528dab5156013bb878770b3e63763d2a25c5c6979a0827a885b0f26214b9d"
     },
     {
       "path": "index/profiles/mumbai.md",
       "bytes": 91990,
-      "sha256": "ae23bf9f9bfd67f9f03e685476936cb7ba3eb18263dad15fd496f99fe1810da2"
+      "sha256": "74e07fc2ab2b9a3017cad70affd9d168f550dae98514e4d97e6dbe0a6a0b22e5"
+    },
+    {
+      "path": "index/profiles/nagoya.json",
+      "bytes": 232565,
+      "sha256": "e0062d49d2b62802959970c406da9eea01d062d76b899c888f3ab1b23f50af47"
+    },
+    {
+      "path": "index/profiles/nagoya.md",
+      "bytes": 52897,
+      "sha256": "48c6f0b4020ad0702db23fab98ed7e7f43ed046ea5509184862a585d303e8e1a"
     },
     {
       "path": "index/profiles/new-york.json",
       "bytes": 422141,
-      "sha256": "cfab3e1b429b32c5ee23894e931deafeef28ccd376b7640692109a494338555d"
+      "sha256": "24b33df858f42b32d3749b941871fc96c5027ac872b676d013c5f75ed03935ad"
     },
     {
       "path": "index/profiles/new-york.md",
       "bytes": 95487,
-      "sha256": "a9f6ec5d6992999d94e057b6b72979e1f471f4fb3d601da1fe147a79268088ae"
+      "sha256": "0a9aa2a0a280ca342193252d8fa84cd7ff41837fb61e6b05a5b9a55cde119fa5"
+    },
+    {
+      "path": "index/profiles/osaka.json",
+      "bytes": 531087,
+      "sha256": "61547d09aca748a2016d570029e67e9e9938f19769e0cd483fcd664ab7e3111d"
+    },
+    {
+      "path": "index/profiles/osaka.md",
+      "bytes": 132930,
+      "sha256": "c7aa249596ebfee48356e393a1b3e521106cd69c41a2156d28e04001c98faa23"
+    },
+    {
+      "path": "index/profiles/paris.json",
+      "bytes": 332225,
+      "sha256": "62243c1e7bc592e5ecbd72fa2fff1385e30ea7ca5856d2d0930bc0368c80abf0"
+    },
+    {
+      "path": "index/profiles/paris.md",
+      "bytes": 72956,
+      "sha256": "b777693ac5a6344e7632cda6d54d07e1c2fc26035935da7826edfa1f3c27c930"
+    },
+    {
+      "path": "index/profiles/rio-de-janeiro.json",
+      "bytes": 260233,
+      "sha256": "38a30b6a60bbf45a7844a69340290ed5c976d7c540bfdd6d5e77089bc5ba15cf"
+    },
+    {
+      "path": "index/profiles/rio-de-janeiro.md",
+      "bytes": 59810,
+      "sha256": "22cb27edc698748a45a1e7e7f8482d5dec0c776838f66230add06fc5aadb058e"
     },
     {
       "path": "index/profiles/sao-paulo.json",
       "bytes": 302947,
-      "sha256": "c2fafae280a00c0c19e53510275ceddbf5ef204ef77cfd969e426192755c4d6d"
+      "sha256": "b204115776d68a074a1506bdcb0a160413e7865a1c2ccdbf67fb9dff0a7dacf7"
     },
     {
       "path": "index/profiles/sao-paulo.md",
       "bytes": 71960,
-      "sha256": "2e65526c20db2ef7aac7f03b12a0e4779f30591bf9edbddf04b8f009261185dd"
+      "sha256": "54cbb7690fd315483db995bb5e5591b51351409dddc2255e8f38e85ee8ce238d"
     },
     {
       "path": "index/profiles/seoul.json",
       "bytes": 449762,
-      "sha256": "fc051e600461a3b8860117a7be6f514e9e6d317ad5515eb85a51f5e1d06a0aa1"
+      "sha256": "48deecf7133e851f39ce21cf7d32afbe36abb319cf3346ea6acae556761dbcb7"
     },
     {
       "path": "index/profiles/seoul.md",
       "bytes": 107545,
-      "sha256": "340afcf8d7093391831248ece660abb511dfa5a95e3456416407b088bd20b0ff"
+      "sha256": "9de69a10a22c03f86d8de18a9a9f8abd7d972c519e80b30c43f9b444b49e9def"
     },
     {
       "path": "index/profiles/shanghai.json",
       "bytes": 451127,
-      "sha256": "c6fe6404cc3dfca768b0a02d480a7814388477ef4f7bc8a47f072204ea04fe58"
+      "sha256": "22a66cd1a9d4cf043b18d0d25c66fff1234e1b1c3c4087e155151087d2ce5282"
     },
     {
       "path": "index/profiles/shanghai.md",
       "bytes": 104674,
-      "sha256": "0df211583702618f9af56c1a2c9156964db2167837ccb0ddd24bc6d69587bb4a"
+      "sha256": "7290b9a8d31498c2cc5302c63cee22e35ff2ba589bd68ef4ff56bfcedacefc24"
+    },
+    {
+      "path": "index/profiles/shenzhen.json",
+      "bytes": 229137,
+      "sha256": "18cf7c646aed06caa99b3af09c61c445da8c1c2757e21b39e13cf6980b9c8905"
+    },
+    {
+      "path": "index/profiles/shenzhen.md",
+      "bytes": 56055,
+      "sha256": "95705870b845968ccea0c7babe654a60706c09973f67d0ee84103b10d98a3496"
+    },
+    {
+      "path": "index/profiles/surabaya.json",
+      "bytes": 226500,
+      "sha256": "9e0c017794113be0b404f863dec46c98806d1c19aa674eafb2c480cbc114b715"
+    },
+    {
+      "path": "index/profiles/surabaya.md",
+      "bytes": 52116,
+      "sha256": "c7164db4d8a26f91d4c1e33c1d9275412575c1a05e115a71c6ea52e4d6edd964"
+    },
+    {
+      "path": "index/profiles/suzhou.json",
+      "bytes": 236021,
+      "sha256": "cd494337f965e6ef0a6ea307c7b376d3ca904a349b0b41075ac78ed7344cb9c0"
+    },
+    {
+      "path": "index/profiles/suzhou.md",
+      "bytes": 60692,
+      "sha256": "180bca9d109c745cbf19e0381627275a1c5cbbf5badc6c68cbd0e5c75784e9a9"
+    },
+    {
+      "path": "index/profiles/taipei.json",
+      "bytes": 251789,
+      "sha256": "539c8a2d5703702a84cecc3d5ac6947a9af74016b7c90adb6da71c5f139d8860"
+    },
+    {
+      "path": "index/profiles/taipei.md",
+      "bytes": 56548,
+      "sha256": "e9e243d6c1dc44c2480ce27abbd6b1e5c9aaa2b92d05910ce2f4b5edb79692b0"
+    },
+    {
+      "path": "index/profiles/tehran.json",
+      "bytes": 195137,
+      "sha256": "ebf52569164093a42ac2e01e7c6b98081c6c0c3f4336457630ee308fb64ecbbb"
+    },
+    {
+      "path": "index/profiles/tehran.md",
+      "bytes": 48861,
+      "sha256": "109eaf39b1d1d5f4ab7806a3999e1b1288b6c576b88b650fa9d94728121b0f1a"
+    },
+    {
+      "path": "index/profiles/tianjin.json",
+      "bytes": 208155,
+      "sha256": "e3b6793e801d22608aa5344dd8f38a1f00a4613a2b81eba3792b5230d2bde85a"
+    },
+    {
+      "path": "index/profiles/tianjin.md",
+      "bytes": 52405,
+      "sha256": "2fd72cc1b5551bccfb70aaf56d074d7cf00ecfeeb87db2933a0aaf7e911662df"
     },
     {
       "path": "index/profiles/tokyo.json",
       "bytes": 435160,
-      "sha256": "cc5d398b5c5d5cd6ba6d6bbb2cdb0153daecbe2f84b8cf29bea79ae2df467277"
+      "sha256": "c962e04d97792aed507cfc37528bf681c170c7de0a2d1482506d8341cf7060e1"
     },
     {
       "path": "index/profiles/tokyo.md",
       "bytes": 98580,
-      "sha256": "418d49d30b9c4f57ca0622e87354bcfab52de0c34efa8cadc91fa9d6c357d56c"
+      "sha256": "d649ec8272fa4a46c6005581e9d31e6949e8c25ebee8e23bbe51aa3a15fab4c0"
     },
     {
       "path": "index/profiles/warsaw.json",
       "bytes": 309498,
-      "sha256": "547aa7a315f48a7dd680cda38538436d5e456f9f000d468fd00e82572f96d80b"
+      "sha256": "84498a16e393a88f7f6df3900492fc0259516fd7569e06cbcadeb1b86e2a5f05"
     },
     {
       "path": "index/profiles/warsaw.md",
       "bytes": 75056,
-      "sha256": "27ae6a6b9b5372b7bc39f6c0d2e7b4445b1c8fafb580fa8f10d2ee593662b107"
+      "sha256": "cc5c3883b7cad9f44b70abf9ddf21620e9c25b9dfe159ac4e7d9daa23e5e1cbf"
     },
     {
       "path": "index/rankings.csv",
@@ -3204,32 +3804,32 @@
     {
       "path": "index/rankings.json",
       "bytes": 24706,
-      "sha256": "0d54731efc9cc64ea1e985d9831742cf6483c4835c60f6bb8df828c859519e19"
+      "sha256": "d3bbee188d2dbb77df82ddc0174f2b2c2bb93065e79409a50456ee7b878c95a0"
     },
     {
       "path": "index/score-snapshot.json",
-      "bytes": 47150,
-      "sha256": "5054d3352bb7f37a20c6a7df6301daeec7490ef23b6fcc8b29f5e42ecebd69de"
+      "bytes": 55869,
+      "sha256": "a90bdf95e71d9078bc8411530f340072e56d6ac48fcec2f24850cbb263cb4994"
     },
     {
       "path": "index/skyline.csv",
-      "bytes": 11037,
-      "sha256": "0c1ddfcc74285c524012d07ff983d93a34c368329bb345c92be47d1ba394f9d3"
+      "bytes": 19251,
+      "sha256": "2065fa3e7f14aa9fa3f20a9e4e00ab09c9beebce9edafcd85bfaeb18eb4f9052"
     },
     {
       "path": "index/skyline.json",
-      "bytes": 28053,
-      "sha256": "010ce5e6787d0ea9730c545d0dcb97d3c049a13952b8e6ef24685cf78a33849d"
+      "bytes": 51794,
+      "sha256": "b1b27c27bed95b6bedbe7fdd854b66b48c813968ecd2ac46464f8c438e1c7ba9"
     },
     {
       "path": "index/source-evidence.json",
-      "bytes": 3100764,
-      "sha256": "3aa79104bb5314d3b7aeb511ec8d56fa45c702dd9a94f408391bc25b488d088a"
+      "bytes": 5911867,
+      "sha256": "b4e9022621004507de72b12dfdf0b2f128fe1d3d900fcf9f56dc54bd2bd7f569"
     },
     {
       "path": "index/stats.json",
       "bytes": 945,
-      "sha256": "43f377ebd306cf7005b6c07ead2a5e2a1081b79a3ac3963fc53b7f7957cad6a6"
+      "sha256": "52933ea3f5ac6579b4849ee7dd2b117f0db2fd8ea12e93aed36b82472ff789e1"
     }
   ]
 }

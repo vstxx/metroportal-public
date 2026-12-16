@@ -6,11 +6,11 @@ Scores are model outputs built from published evidence. They are not official st
 
 ## Cohort and eligibility
 
-The cohort is the 20 largest of 9,031 JRC/OECD functional urban areas by projected 2025 population, plus special additions chosen outside that population selection. Warsaw (FUA 3222, world rank 223) is the only special addition. It meets the same eligibility rule and is scored on the same scales; the app marks it with a special-addition icon. The release cohort is fixed in the model (`RELEASE_COHORT` in `src/scoring/prestigeIndex.ts`).
+The research cohort covers the 50 largest of 9,031 JRC/OECD functional urban areas by projected 2025 population, plus Warsaw. Model 1.7.0 scores the original top 20 and Warsaw. Population ranks 21–50 remain research candidates until a model release adds them. Warsaw (FUA 3222, world rank 223) is the only special addition. It meets the same eligibility rule and is scored on the same scales; the app marks it with a special-addition icon. The release cohort is fixed in the model (`RELEASE_COHORT` in `src/scoring/prestigeIndex.ts`).
 
 A metro is scored only when it is in the release cohort **and** has evidence for every one of the 22 scored components. Verified absence and verified zero count as evidence. Conflicting or incomplete evidence does not. Eligibility is decided before any score is calculated, and only eligible metros form the scoring cohort.
 
-Fields that do not score never affect eligibility. Each metro has a register of 142 evidence fields, 119 of them counted for research completeness. Completeness is reported as research progress only. Twenty metros have 119 of 119. Karachi has 118 because the five-star hotel count remains unverified. All 21 have evidence for every scored component.
+Fields that do not score never affect eligibility. Each metro has a register of 142 evidence fields, 119 of them counted for research completeness. Completeness is reported as research progress only. In the release cohort, twenty metros have 119 of 119. Karachi has 118 because the five-star hotel count remains unverified. All 21 have evidence for every scored component.
 
 A metro outside the release cohort is a research candidate. Its evidence and completeness are shown, but it never enters the scoring cohort, so its gaps cannot remove a component or change a published score. A candidate joins the index in a model release, once it has every scoring input.
 

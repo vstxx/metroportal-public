@@ -1,6 +1,6 @@
 # Moscow: Metropolitan Prestige Index
 
-> Moscow, Russia, ranks #12 of 21 on the Metropolitan Prestige Index with 49.4 of 100 points (model 1.7.0, data as of 2026-12-15).
+> Moscow, Russia, ranks #12 of 21 on the Metropolitan Prestige Index with 49.4 of 100 points (model 1.7.0, data as of 2026-12-16).
 
 The metro is JRC/OECD functional urban area 2262 (Moscow, 2015 boundary): the urban centre and its commuting zone. [Open the interactive profile](/#city/moscow) · [All evidence as JSON](/data/metros/moscow.json) · [Rankings](/rankings/)
 
@@ -202,7 +202,7 @@ Every recorded input with its sources. The JSON file adds each source’s full c
 - **Supranational Institutions:** present. Source: Seat of a treaty body with binding powers: Eurasian Economic Commission · binding regulatory decisions within its delegated powers. [Eurasian Economic Commission](https://docs.eaeunion.org/upload/iblock/3b2/0aq0urjrfygepanpcxgllxg9x68ce6bd/itia_05062014_doc.pdf#page=141); period As reviewed 2026-12-12; Moscow functional area (FUA 2262, 2015); locator: Seat of a treaty body with binding powers — Eurasian Economic Commission · binding regulatory decisions within its delegated powers.; checked 2026-12-12; official record
 - **International Organizations:** present. Source: International organisation office: Eurasian Economic Commission · Moscow. [Eurasian Economic Commission](https://eec.eaeunion.org/upload/medialibrary/564/tbfrz98itikq8l0iyyykxo1bjj611tkc/EEC_CUSTOMS-COOPERATION.pdf#page=75); period As reviewed 2026-12-12; Moscow functional area (FUA 2262, 2015); locator: International organisation office — Eurasian Economic Commission · Moscow; checked 2026-12-12; official record
 - **Policy Think Tank Presence:** insufficient evidence (A comparable measure and a published rule for assigning the tier.)
-- **Foreign diplomatic networks:** 61. Source: 61 of 66 tracked networks with a resident post: 61 networks. [Lowy Institute Global Diplomacy Index](https://globaldiplomacyindex.lowyinstitute.org/); period 2024 Global Diplomacy Index (data collected to November 2023); Moscow (host cities inside the functional boundary); locator: City data, host cities Moscow: 61 posts from 61 networks (60 Embassy, 1 Representative Office); checked 2026-12-15; research dataset
+- **Foreign diplomatic networks:** 61. Source: 61 of 66 tracked networks with a resident post: 61 networks. [Lowy Institute Global Diplomacy Index](https://globaldiplomacyindex.lowyinstitute.org/); period 2024 Global Diplomacy Index (data collected to November 2023); Moscow (host cities inside the functional boundary); locator: City data, host cities Moscow: 61 posts from 61 networks (60 Embassy, 1 Representative Office); checked 2026-12-16; research dataset
 
 ### Events, Sports & Convention Power
 
@@ -231,10 +231,10 @@ Every recorded input with its sources. The JSON file adds each source’s full c
 - **Supertall Presence:** present. Source: Completed building 300 m or taller: Federation Tower · 374 m. [CTBUH Skyscraper Center](https://www.skyscrapercenter.com/building/federation-tower/118); period As reviewed 2026-12-12; Moscow functional area (FUA 2262, 2015); locator: Completed building 300 m or taller — Federation Tower · 374 m; checked 2026-12-12; third-party database
 - **Architectural Icon Presence:** present. Source: Architectural landmark: Hotel Ukraina · one of Moscow’s landmark high-rises. [Hotel Ukraina](https://www.ukraina-hotel.ru/en/about/); period As reviewed 2026-12-12; Moscow functional area (FUA 2262, 2015); locator: Architectural landmark — Hotel Ukraina · one of Moscow’s landmark high-rises; checked 2026-12-12; self-published
 - **High Rise Hotel Presence:** present. Source: Hotel in a high-rise building: Hotel Ukraina · Radisson Collection Moscow in the Stalin-era skyscraper. [Hotel Ukraina](https://www.ukraina-hotel.ru/en/about/); period As reviewed 2026-12-12; Moscow functional area (FUA 2262, 2015); locator: Hotel in a high-rise building — Hotel Ukraina · Radisson Collection Moscow in the Stalin-era skyscraper; checked 2026-12-12; self-published
-- **Skyscraper Depth:** insufficient evidence (A building-by-building inventory of completed towers within the functional boundary and a common height rubric.). Source: CTBUH completed building counts for the Moscow city entry: 150 m+: 76 · 200 m+: 28 · 300 m+: 6. [CTBUH Skyscraper Center](https://www.skyscrapercenter.com/cities); period City inventory retrieved 2026-12-15; Moscow (CTBUH city entry); locator: Cities table, Moscow row, 150 m+, 200 m+ and 300 m+ columns; checked 2026-12-15; third-party database
-- **Completed buildings 150 m+:** 76. Source: Completed buildings 150 m+ inside the functional boundary: 76 buildings. [CTBUH Skyscraper Center](https://www.skyscrapercenter.com/buildings); period Catalogue retrieved 2026-12-15; Moscow functional area (FUA 2262, 2015); locator: Building search, completed buildings at least 150 m tall: 71 located inside the boundary, plus 5 catalogued without coordinates in city entries wholly inside it. City entries: Moscow (71 located of 76 at 150 m+).; checked 2026-12-15; third-party database
-- **Completed buildings 200 m+:** 28. Source: Completed buildings 200 m+ inside the functional boundary: 28 buildings. [CTBUH Skyscraper Center](https://www.skyscrapercenter.com/buildings); period Catalogue retrieved 2026-12-15; Moscow functional area (FUA 2262, 2015); locator: Building search, completed buildings at least 200 m tall: 27 located inside the boundary, plus 1 catalogued without coordinates in city entries wholly inside it. City entries: Moscow (71 located of 76 at 150 m+).; checked 2026-12-15; third-party database
-- **Completed buildings 300 m+:** 6. Source: Completed buildings 300 m+ inside the functional boundary: 6 buildings. [CTBUH Skyscraper Center](https://www.skyscrapercenter.com/buildings); period Catalogue retrieved 2026-12-15; Moscow functional area (FUA 2262, 2015); locator: Building search, completed buildings at least 300 m tall: 6 located inside the boundary. City entries: Moscow (71 located of 76 at 150 m+).; checked 2026-12-15; third-party database
+- **Skyscraper Depth:** insufficient evidence (A building-by-building inventory of completed towers within the functional boundary and a common height rubric.). Source: CTBUH completed building counts for the Moscow city entry: 150 m+: 76 · 200 m+: 28 · 300 m+: 6. [CTBUH Skyscraper Center](https://www.skyscrapercenter.com/cities); period City inventory retrieved 2026-12-16; Moscow (CTBUH city entry); locator: Cities table, Moscow row, 150 m+, 200 m+ and 300 m+ columns; checked 2026-12-16; third-party database
+- **Completed buildings 150 m+:** 76. Source: Completed buildings 150 m+ inside the functional boundary: 76 buildings. [CTBUH Skyscraper Center](https://www.skyscrapercenter.com/buildings); period Catalogue retrieved 2026-12-16; Moscow functional area (FUA 2262, 2015); locator: Building search, completed buildings at least 150 m tall: 71 located inside the boundary, plus 5 catalogued without coordinates in city entries wholly inside it. City entries: Moscow (71 located of 76 at 150 m+).; checked 2026-12-16; third-party database
+- **Completed buildings 200 m+:** 28. Source: Completed buildings 200 m+ inside the functional boundary: 28 buildings. [CTBUH Skyscraper Center](https://www.skyscrapercenter.com/buildings); period Catalogue retrieved 2026-12-16; Moscow functional area (FUA 2262, 2015); locator: Building search, completed buildings at least 200 m tall: 27 located inside the boundary, plus 1 catalogued without coordinates in city entries wholly inside it. City entries: Moscow (71 located of 76 at 150 m+).; checked 2026-12-16; third-party database
+- **Completed buildings 300 m+:** 6. Source: Completed buildings 300 m+ inside the functional boundary: 6 buildings. [CTBUH Skyscraper Center](https://www.skyscrapercenter.com/buildings); period Catalogue retrieved 2026-12-16; Moscow functional area (FUA 2262, 2015); locator: Building search, completed buildings at least 300 m tall: 6 located inside the boundary. City entries: Moscow (71 located of 76 at 150 m+).; checked 2026-12-16; third-party database
 
 ### Scale & Metropolitan Gravity
 
@@ -259,10 +259,10 @@ Every recorded input with its sources. The JSON file adds each source’s full c
 
 ## Tracked hotels
 
-No tracked hotels.
+No tracked properties recorded.
 
 ## How to cite
 
-Metroportal. “Moscow.” Metropolitan Prestige Index, model 1.7.0, data as of 2026-12-15. https://mp.vstxx.com/metros/moscow/
+Metroportal. “Moscow.” Metropolitan Prestige Index, model 1.7.0, data as of 2026-12-16. https://mp.vstxx.com/metros/moscow/
 
 The sites’ text, design, code and the compiled index are © Metroportal. You may quote and cite them with a link to the source page. Data, photos, fonts and maps from third parties remain under their own licences. See [Credits and disclaimers](#notices).

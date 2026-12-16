@@ -1,6 +1,6 @@
 # Lahore: Metropolitan Prestige Index
 
-> Lahore, Pakistan, ranks #21 of 21 on the Metropolitan Prestige Index with 8.9 of 100 points (model 1.7.0, data as of 2026-12-15).
+> Lahore, Pakistan, ranks #21 of 21 on the Metropolitan Prestige Index with 8.9 of 100 points (model 1.7.0, data as of 2026-12-16).
 
 The metro is JRC/OECD functional urban area 6458 (Lahore, 2015 boundary): the urban centre and its commuting zone. [Open the interactive profile](/#city/lahore) · [All evidence as JSON](/data/metros/lahore.json) · [Rankings](/rankings/)
 
@@ -202,7 +202,7 @@ Every recorded input with its sources. The JSON file adds each source’s full c
 - **Supranational Institutions:** absent. Source: Seat of a treaty-based institution with binding decision authority: No seat of a body with delegated binding authority identified in FUA 6458 in the reviewed registers. [International court and tribunal seat review](https://www.icj-cij.org/court); period As reviewed 2026-12-12; Lahore functional area (FUA 6458, 2015); locator: Seat clauses for the ICJ, ICC, ITLOS, WTO Appellate Body, CJEU, African Court and Arab Investment Court, UN Security Council and Eurasian Economic Commission; checked 2026-12-12; official record
 - **International Organizations:** present. Source: International organisation office: UNICEF Punjab field office · Lahore. [UNICEF](https://www.unicef.org/pakistan/contact-us); period As reviewed 2026-12-12; Lahore functional area (FUA 6458, 2015); locator: International organisation office — UNICEF Punjab field office · Lahore; checked 2026-12-12; official record
 - **Policy Think Tank Presence:** insufficient evidence (A comparable measure and a published rule for assigning the tier.)
-- **Foreign diplomatic networks:** 4. Source: 4 of 66 tracked networks with a resident post: 4 networks. [Lowy Institute Global Diplomacy Index](https://globaldiplomacyindex.lowyinstitute.org/); period 2024 Global Diplomacy Index (data collected to November 2023); Lahore (host cities inside the functional boundary); locator: City data, host cities Lahore: 4 posts from 4 networks (3 Consulate-General, 1 Trade & Investment Office); checked 2026-12-15; research dataset
+- **Foreign diplomatic networks:** 4. Source: 4 of 66 tracked networks with a resident post: 4 networks. [Lowy Institute Global Diplomacy Index](https://globaldiplomacyindex.lowyinstitute.org/); period 2024 Global Diplomacy Index (data collected to November 2023); Lahore (host cities inside the functional boundary); locator: City data, host cities Lahore: 4 posts from 4 networks (3 Consulate-General, 1 Trade & Investment Office); checked 2026-12-16; research dataset
 
 ### Events, Sports & Convention Power
 
@@ -232,9 +232,9 @@ Every recorded input with its sources. The JSON file adds each source’s full c
 - **Architectural Icon Presence:** present. Source: Architectural landmark: Faletti’s Hotel · restored historic façade. [Dawn](https://www.dawn.com/news/1096570/where-history-meets-modern-comforts); period As reviewed 2026-12-12; Lahore functional area (FUA 6458, 2015); locator: Architectural landmark — Faletti’s Hotel · restored historic façade; checked 2026-12-12; press or reproduction
 - **High Rise Hotel Presence:** present. Source: Hotel in a high-rise building: Indigo Heights · The Skye on floor 18. [Indigo Heights Hotel](https://indigoheights.com/best-rooftop-a-la-carte-restaurant-lahore/); period As reviewed 2026-12-12; Lahore functional area (FUA 6458, 2015); locator: Hotel in a high-rise building — Indigo Heights · The Skye on floor 18; checked 2026-12-12; self-published
 - **Skyscraper Depth:** insufficient evidence (A building-by-building inventory of completed towers within the functional boundary and a common height rubric.)
-- **Completed buildings 150 m+:** 0. Source: Completed buildings 150 m+ inside the functional boundary: 0 buildings. [CTBUH Skyscraper Center](https://www.skyscrapercenter.com/buildings); period Catalogue retrieved 2026-12-15; Lahore functional area (FUA 6458, 2015); locator: Building search, completed buildings at least 150 m tall: 0 located inside the boundary. The CTBUH cities table has no Lahore entry with a completed building of 150 m or more.; checked 2026-12-15; third-party database
-- **Completed buildings 200 m+:** 0. Source: Completed buildings 200 m+ inside the functional boundary: 0 buildings. [CTBUH Skyscraper Center](https://www.skyscrapercenter.com/buildings); period Catalogue retrieved 2026-12-15; Lahore functional area (FUA 6458, 2015); locator: Building search, completed buildings at least 200 m tall: 0 located inside the boundary. The CTBUH cities table has no Lahore entry with a completed building of 150 m or more.; checked 2026-12-15; third-party database
-- **Completed buildings 300 m+:** 0. Source: Completed buildings 300 m+ inside the functional boundary: 0 buildings. [CTBUH Skyscraper Center](https://www.skyscrapercenter.com/buildings); period Catalogue retrieved 2026-12-15; Lahore functional area (FUA 6458, 2015); locator: Building search, completed buildings at least 300 m tall: 0 located inside the boundary. The CTBUH cities table has no Lahore entry with a completed building of 150 m or more.; checked 2026-12-15; third-party database
+- **Completed buildings 150 m+:** 0. Source: Completed buildings 150 m+ inside the functional boundary: 0 buildings. [CTBUH Skyscraper Center](https://www.skyscrapercenter.com/buildings); period Catalogue retrieved 2026-12-16; Lahore functional area (FUA 6458, 2015); locator: Building search, completed buildings at least 150 m tall: 0 located inside the boundary. The CTBUH cities table has no Lahore entry with a completed building of 150 m or more.; checked 2026-12-16; third-party database
+- **Completed buildings 200 m+:** 0. Source: Completed buildings 200 m+ inside the functional boundary: 0 buildings. [CTBUH Skyscraper Center](https://www.skyscrapercenter.com/buildings); period Catalogue retrieved 2026-12-16; Lahore functional area (FUA 6458, 2015); locator: Building search, completed buildings at least 200 m tall: 0 located inside the boundary. The CTBUH cities table has no Lahore entry with a completed building of 150 m or more.; checked 2026-12-16; third-party database
+- **Completed buildings 300 m+:** 0. Source: Completed buildings 300 m+ inside the functional boundary: 0 buildings. [CTBUH Skyscraper Center](https://www.skyscrapercenter.com/buildings); period Catalogue retrieved 2026-12-16; Lahore functional area (FUA 6458, 2015); locator: Building search, completed buildings at least 300 m tall: 0 located inside the boundary. The CTBUH cities table has no Lahore entry with a completed building of 150 m or more.; checked 2026-12-16; third-party database
 
 ### Scale & Metropolitan Gravity
 
@@ -259,10 +259,10 @@ Every recorded input with its sources. The JSON file adds each source’s full c
 
 ## Tracked hotels
 
-No tracked hotels.
+No tracked properties recorded.
 
 ## How to cite
 
-Metroportal. “Lahore.” Metropolitan Prestige Index, model 1.7.0, data as of 2026-12-15. https://mp.vstxx.com/metros/lahore/
+Metroportal. “Lahore.” Metropolitan Prestige Index, model 1.7.0, data as of 2026-12-16. https://mp.vstxx.com/metros/lahore/
 
 The sites’ text, design, code and the compiled index are © Metroportal. You may quote and cite them with a link to the source page. Data, photos, fonts and maps from third parties remain under their own licences. See [Credits and disclaimers](#notices).

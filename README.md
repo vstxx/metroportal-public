@@ -2,9 +2,9 @@
 
 The machine-readable data behind [Metroportal](https://mp.vstxx.com): the Metropolitan Prestige Index and [Metroportal Community](https://mpc.vstxx.com). Every file is generated from the same source the sites use and checked against the live sites before it is published.
 
-- **Index:** model 1.7.0, data as of 2026-12-15. Matches the live research site.
-- **Community:** live data as of 2026-12-15T16:08:57.000Z, catalogue edition 2026-12-12.
-- **Mirror version:** `1.7.0+2026-12-15.community-20261215T160857Z`. File sizes and SHA-256 digests are in [manifest.json](manifest.json).
+- **Index:** model 1.7.0, data as of 2026-12-16. Matches the live research site.
+- **Community:** live data as of 2026-12-16T09:29:09.000Z, catalogue edition 2026-12-12.
+- **Mirror version:** `1.7.0+2026-12-16.community-20261216T092909Z`. File sizes and SHA-256 digests are in [manifest.json](manifest.json).
 
 ## Contents
 
@@ -13,15 +13,15 @@ The machine-readable data behind [Metroportal](https://mp.vstxx.com): the Metrop
 | Dataset | Files | Records | Licence |
 | --- | --- | ---: | --- |
 | Rankings | `index/rankings.json`, `index/rankings.csv` | 21 | CC BY 4.0 |
-| Metropolitan areas | `index/metros.json`, `index/metros.csv` | 21 | CC BY 4.0 |
+| Metropolitan areas | `index/metros.json`, `index/metros.csv` | 51 | CC BY 4.0 |
 | Category scores | `index/category-scores.json`, `index/category-scores.csv` | 21 | CC BY 4.0 |
-| Metro profiles | `index/profiles/` | 21 | CC BY 4.0 |
+| Metro profiles | `index/profiles/` | 51 | CC BY 4.0 |
 | Component scores | `index/component-scores.json`, `index/component-scores.csv` | 462 | CC BY 4.0 |
-| Hotel inventory | `index/hotels.json`, `index/hotels.csv` | 347 | CC BY 4.0 |
+| Hotel inventory | `index/hotels.json`, `index/hotels.csv` | 589 | CC BY 4.0 |
 | Hotel brands | `index/brands.json`, `index/brands.csv` | 57 | CC BY 4.0 |
-| Skyline counts | `index/skyline.json`, `index/skyline.csv` | 21 | CC BY 4.0 |
-| Source observations | `index/observations.json`, `index/observations.csv` | 3,275 | CC BY 4.0 |
-| Evidence registers | `index/source-evidence.json`, `index/input-register.csv` | 3,042 | CC BY 4.0 |
+| Skyline counts | `index/skyline.json`, `index/skyline.csv` | 51 | CC BY 4.0 |
+| Source observations | `index/observations.json`, `index/observations.csv` | 6,293 | CC BY 4.0 |
+| Evidence registers | `index/source-evidence.json`, `index/input-register.csv` | 7,328 | CC BY 4.0 |
 | Methodology and scoring formulas | `index/methodology.json`, `index/methodology.md`, `index/data-sources.md`, `index/score-snapshot.json` | 8 | CC BY 4.0 |
 | Index statistics | `index/stats.json` | 1 | CC BY 4.0 |
 
@@ -60,7 +60,7 @@ The mirror is rebuilt automatically several times a day. A rebuild is published 
 
 ## Citation
 
-> Metroportal. Metropolitan Prestige Index, model 1.7.0, data as of 2026-12-15. https://mp.vstxx.com/
+> Metroportal. Metropolitan Prestige Index, model 1.7.0, data as of 2026-12-16. https://mp.vstxx.com/
 
 > Metroportal Community, “<ranking title>”, https://mpc.vstxx.com/ (retrieved <date>).
 
