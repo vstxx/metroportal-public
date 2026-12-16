@@ -58,7 +58,7 @@
       "connectivity.portContainerThroughputTeu"
     ]
   },
-  "researchModelCoverage": 0.511,
+  "researchModelCoverage": 0.781,
   "status": "complete",
   "coverage": 1,
   "weights": {
@@ -102,7 +102,7 @@
       "withReferences": 0
     },
     "airDestinations": {
-      "comparable": 42,
+      "comparable": 48,
       "withReferences": 6
     },
     "transitAccess": {
@@ -687,61 +687,54 @@
     },
     {
       "metroId": "osaka",
-      "recorded": 87,
+      "recorded": 119,
       "required": 119,
-      "ratio": 0.7310924369747899,
+      "ratio": 1,
       "eligible": false,
       "releaseCohort": false,
       "missing": []
     },
     {
       "metroId": "ho-chi-minh-city",
-      "recorded": 82,
+      "recorded": 119,
       "required": 119,
-      "ratio": 0.6890756302521008,
+      "ratio": 1,
       "eligible": false,
       "releaseCohort": false,
-      "missing": [
-        "Premium hotel brands",
-        "Tracked luxury hotels",
-        "International air destinations",
-        "Airport passenger volume"
-      ]
+      "missing": []
     },
     {
       "metroId": "istanbul",
-      "recorded": 87,
+      "recorded": 119,
       "required": 119,
-      "ratio": 0.7310924369747899,
+      "ratio": 1,
       "eligible": false,
       "releaseCohort": false,
       "missing": []
     },
     {
       "metroId": "buenos-aires",
-      "recorded": 86,
+      "recorded": 119,
       "required": 119,
-      "ratio": 0.7226890756302521,
+      "ratio": 1,
       "eligible": false,
       "releaseCohort": false,
-      "missing": [
-        "International air destinations"
-      ]
+      "missing": []
     },
     {
       "metroId": "bengaluru",
-      "recorded": 87,
+      "recorded": 118,
       "required": 119,
-      "ratio": 0.7310924369747899,
+      "ratio": 0.9915966386554622,
       "eligible": false,
       "releaseCohort": false,
       "missing": []
     },
     {
       "metroId": "jieyang",
-      "recorded": 82,
+      "recorded": 107,
       "required": 119,
-      "ratio": 0.6890756302521008,
+      "ratio": 0.8991596638655462,
       "eligible": false,
       "releaseCohort": false,
       "missing": [
@@ -751,16 +744,12 @@
     },
     {
       "metroId": "tehran",
-      "recorded": 76,
+      "recorded": 115,
       "required": 119,
-      "ratio": 0.6386554621848739,
+      "ratio": 0.9663865546218487,
       "eligible": false,
       "releaseCohort": false,
       "missing": [
-        "Ultra-luxury hotel brands",
-        "Premium hotel brands",
-        "Tracked luxury hotels",
-        "Tracked ultra-luxury hotels",
         "GaWC global city classification",
         "International air destinations",
         "Airport passenger volume"
@@ -768,79 +757,58 @@
     },
     {
       "metroId": "london",
-      "recorded": 83,
+      "recorded": 118,
       "required": 119,
-      "ratio": 0.6974789915966386,
+      "ratio": 0.9915966386554622,
       "eligible": false,
       "releaseCohort": false,
       "missing": [
-        "Premium hotel brands",
-        "Tracked luxury hotels",
         "International air destinations"
       ]
     },
     {
       "metroId": "lagos",
-      "recorded": 77,
+      "recorded": 118,
       "required": 119,
-      "ratio": 0.6470588235294118,
+      "ratio": 0.9915966386554622,
       "eligible": false,
       "releaseCohort": false,
-      "missing": [
-        "Ultra-luxury hotel brands",
-        "Premium hotel brands",
-        "Tracked luxury hotels",
-        "Tracked ultra-luxury hotels",
-        "International air destinations",
-        "Airport passenger volume"
-      ]
+      "missing": []
     },
     {
       "metroId": "suzhou",
-      "recorded": 77,
+      "recorded": 119,
       "required": 119,
-      "ratio": 0.6470588235294118,
+      "ratio": 1,
       "eligible": false,
       "releaseCohort": false,
-      "missing": [
-        "Ultra-luxury hotel brands",
-        "Premium hotel brands",
-        "Tracked luxury hotels",
-        "Tracked ultra-luxury hotels",
-        "International air destinations"
-      ]
+      "missing": []
     },
     {
       "metroId": "luanda",
-      "recorded": 72,
+      "recorded": 118,
       "required": 119,
-      "ratio": 0.6050420168067226,
+      "ratio": 0.9915966386554622,
       "eligible": false,
       "releaseCohort": false,
       "missing": [
-        "Ultra-luxury hotel brands",
-        "Premium hotel brands",
-        "Tracked luxury hotels",
-        "Tracked ultra-luxury hotels",
-        "International air destinations",
-        "Airport passenger volume",
         "Highest-ranked university"
       ]
     },
     {
       "metroId": "chennai",
-      "recorded": 87,
+      "recorded": 118,
       "required": 119,
-      "ratio": 0.7310924369747899,
+      "ratio": 0.9915966386554622,
       "eligible": false,
       "releaseCohort": false,
       "missing": []
     },
     {
       "metroId": "paris",
-      "recorded": 86,
+      "recorded": 118,
       "required": 119,
-      "ratio": 0.7226890756302521,
+      "ratio": 0.9915966386554622,
       "eligible": false,
       "releaseCohort": false,
       "missing": [
@@ -849,62 +817,57 @@
     },
     {
       "metroId": "bogota",
-      "recorded": 87,
+      "recorded": 119,
       "required": 119,
-      "ratio": 0.7310924369747899,
+      "ratio": 1,
       "eligible": false,
       "releaseCohort": false,
       "missing": []
     },
     {
       "metroId": "rio-de-janeiro",
-      "recorded": 87,
+      "recorded": 119,
       "required": 119,
-      "ratio": 0.7310924369747899,
+      "ratio": 1,
       "eligible": false,
       "releaseCohort": false,
       "missing": []
     },
     {
       "metroId": "lima",
-      "recorded": 87,
+      "recorded": 119,
       "required": 119,
-      "ratio": 0.7310924369747899,
+      "ratio": 1,
       "eligible": false,
       "releaseCohort": false,
       "missing": []
     },
     {
       "metroId": "kinshasa",
-      "recorded": 73,
+      "recorded": 116,
       "required": 119,
-      "ratio": 0.6134453781512605,
+      "ratio": 0.9747899159663865,
       "eligible": false,
       "releaseCohort": false,
       "missing": [
-        "Ultra-luxury hotel brands",
-        "Premium hotel brands",
-        "Tracked luxury hotels",
-        "Tracked ultra-luxury hotels",
         "GaWC global city classification",
-        "Airport passenger volume",
         "Highest-ranked university"
       ]
     },
     {
       "metroId": "surabaya",
-      "recorded": 84,
+      "recorded": 118,
       "required": 119,
-      "ratio": 0.7058823529411765,
+      "ratio": 0.9915966386554622,
       "eligible": false,
       "releaseCohort": false,
       "missing": []
     },
     {
       "metroId": "johannesburg",
-      "recorded": 86,
+      "recorded": 118,
       "required": 119,
-      "ratio": 0.7226890756302521,
+      "ratio": 0.9915966386554622,
       "eligible": false,
       "releaseCohort": false,
       "missing": [
@@ -913,9 +876,9 @@
     },
     {
       "metroId": "bandung",
-      "recorded": 83,
+      "recorded": 118,
       "required": 119,
-      "ratio": 0.6974789915966386,
+      "ratio": 0.9915966386554622,
       "eligible": false,
       "releaseCohort": false,
       "missing": [
@@ -924,80 +887,66 @@
     },
     {
       "metroId": "hyderabad",
-      "recorded": 87,
+      "recorded": 118,
       "required": 119,
-      "ratio": 0.7310924369747899,
+      "ratio": 0.9915966386554622,
       "eligible": false,
       "releaseCohort": false,
       "missing": []
     },
     {
       "metroId": "taipei",
-      "recorded": 87,
+      "recorded": 119,
       "required": 119,
-      "ratio": 0.7310924369747899,
+      "ratio": 1,
       "eligible": false,
       "releaseCohort": false,
       "missing": []
     },
     {
       "metroId": "kuala-lumpur",
-      "recorded": 87,
+      "recorded": 119,
       "required": 119,
-      "ratio": 0.7310924369747899,
+      "ratio": 1,
       "eligible": false,
       "releaseCohort": false,
       "missing": []
     },
     {
       "metroId": "nagoya",
-      "recorded": 84,
+      "recorded": 118,
       "required": 119,
-      "ratio": 0.7058823529411765,
+      "ratio": 0.9915966386554622,
       "eligible": false,
       "releaseCohort": false,
       "missing": []
     },
     {
       "metroId": "hangzhou",
-      "recorded": 75,
+      "recorded": 119,
       "required": 119,
-      "ratio": 0.6302521008403361,
+      "ratio": 1,
       "eligible": false,
       "releaseCohort": false,
-      "missing": [
-        "Ultra-luxury hotel brands",
-        "Premium hotel brands",
-        "Tracked luxury hotels",
-        "Tracked ultra-luxury hotels"
-      ]
+      "missing": []
     },
     {
       "metroId": "chengdu",
-      "recorded": 79,
+      "recorded": 119,
       "required": 119,
-      "ratio": 0.6638655462184874,
+      "ratio": 1,
       "eligible": false,
       "releaseCohort": false,
-      "missing": [
-        "Ultra-luxury hotel brands",
-        "Premium hotel brands",
-        "Tracked luxury hotels",
-        "Tracked ultra-luxury hotels"
-      ]
+      "missing": []
     },
     {
       "metroId": "comilla",
-      "recorded": 73,
+      "recorded": 106,
       "required": 119,
-      "ratio": 0.6134453781512605,
+      "ratio": 0.8907563025210085,
       "eligible": false,
       "releaseCohort": false,
       "missing": [
-        "Ultra-luxury hotel brands",
-        "Premium hotel brands",
-        "Tracked luxury hotels",
-        "Tracked ultra-luxury hotels",
         "GaWC global city classification",
         "Highest-ranked university",
         "Startup ecosystem"
@@ -1005,47 +954,32 @@
     },
     {
       "metroId": "tianjin",
-      "recorded": 79,
+      "recorded": 119,
       "required": 119,
-      "ratio": 0.6638655462184874,
+      "ratio": 1,
       "eligible": false,
       "releaseCohort": false,
-      "missing": [
-        "Ultra-luxury hotel brands",
-        "Premium hotel brands",
-        "Tracked luxury hotels",
-        "Tracked ultra-luxury hotels",
-        "International air destinations"
-      ]
+      "missing": []
     },
     {
       "metroId": "chicago",
-      "recorded": 78,
+      "recorded": 118,
       "required": 119,
-      "ratio": 0.6554621848739496,
+      "ratio": 0.9915966386554622,
       "eligible": false,
       "releaseCohort": false,
       "missing": [
-        "Ultra-luxury hotel brands",
-        "Premium hotel brands",
-        "Tracked luxury hotels",
-        "Tracked ultra-luxury hotels",
         "Airport passenger volume"
       ]
     },
     {
       "metroId": "shenzhen",
-      "recorded": 80,
+      "recorded": 119,
       "required": 119,
-      "ratio": 0.6722689075630253,
+      "ratio": 1,
       "eligible": false,
       "releaseCohort": false,
-      "missing": [
-        "Ultra-luxury hotel brands",
-        "Premium hotel brands",
-        "Tracked luxury hotels",
-        "Tracked ultra-luxury hotels"
-      ]
+      "missing": []
     },
     {
       "metroId": "warsaw",

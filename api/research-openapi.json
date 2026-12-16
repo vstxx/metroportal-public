@@ -3,7 +3,7 @@
   "info": {
     "title": "Metroportal research API",
     "version": "1.7.0",
-    "description": "Read-only JSON and CSV access to the Metropolitan Prestige Index 1.7.0 (data as of 2026-12-16): 51 metros, rankings with category scores, 589 tracked hotels, 57 brands, skyline counts and all 6293 cited source observations. Updated with each release. The sites’ text, design, code and the compiled index are © Metroportal. You may quote and cite them with a link to the source page. Data, photos, fonts and maps from third parties remain under their own licences. See Credits and disclaimers.",
+    "description": "Read-only JSON and CSV access to the Metropolitan Prestige Index 1.7.0 (data as of 2026-12-16): 51 metros, rankings with category scores, 638 tracked hotels, 57 brands, skyline counts and all 7406 cited source observations. Updated with each release. The sites’ text, design, code and the compiled index are © Metroportal. You may quote and cite them with a link to the source page. Data, photos, fonts and maps from third parties remain under their own licences. See Credits and disclaimers.",
     "contact": {
       "email": "contact@vstxx.com"
     },

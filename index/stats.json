@@ -18,20 +18,20 @@
     "categories": 8,
     "scoredComponents": 22,
     "requiredFieldsPerMetro": 119,
-    "sourceObservations": 6293,
-    "distinctPublishers": 476,
-    "distinctSourceUrls": 1878,
+    "sourceObservations": 7406,
+    "distinctPublishers": 773,
+    "distinctSourceUrls": 2530,
     "observationsBySourceType": {
-      "official": 696,
-      "research": 357,
-      "ranking": 636,
-      "database": 625,
-      "selfPublished": 3901,
-      "secondary": 78
+      "official": 1022,
+      "research": 422,
+      "ranking": 693,
+      "database": 750,
+      "selfPublished": 4384,
+      "secondary": 135
     },
     "trackedBrands": 57,
-    "trackedHotels": 589,
-    "openHotels": 585,
+    "trackedHotels": 638,
+    "openHotels": 634,
     "completedBuildings150m": 3265
   }
 }

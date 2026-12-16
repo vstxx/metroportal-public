@@ -22,15 +22,16 @@
       "name": "Aman",
       "tier": "ultraLuxury",
       "operators": "Aman",
-      "metrosPresent": 5,
+      "metrosPresent": 6,
       "metros": [
         "tokyo",
         "shanghai",
         "new-york",
         "bangkok",
-        "osaka"
+        "osaka",
+        "hangzhou"
       ],
-      "trackedHotels": 5,
+      "trackedHotels": 6,
       "evidence": "https://mp.vstxx.com/api/v1/sources?field=hospitality.brands.aman"
     },
     {
@@ -38,7 +39,7 @@
       "name": "Four Seasons",
       "tier": "ultraLuxury",
       "operators": "Four Seasons Hotels and Resorts",
-      "metrosPresent": 21,
+      "metrosPresent": 25,
       "metros": [
         "tokyo",
         "jakarta",
@@ -56,13 +57,17 @@
         "buenos-aires",
         "bengaluru",
         "london",
+        "suzhou",
         "paris",
         "bogota",
         "johannesburg",
         "kuala-lumpur",
-        "chicago"
+        "hangzhou",
+        "tianjin",
+        "chicago",
+        "shenzhen"
       ],
-      "trackedHotels": 30,
+      "trackedHotels": 35,
       "evidence": "https://mp.vstxx.com/api/v1/sources?field=hospitality.brands.fourSeasons"
     },
     {
@@ -152,7 +157,7 @@
       "name": "St. Regis",
       "tier": "ultraLuxury",
       "operators": "Marriott International",
-      "metrosPresent": 14,
+      "metrosPresent": 15,
       "metros": [
         "jakarta",
         "shanghai",
@@ -167,9 +172,10 @@
         "kuala-lumpur",
         "chengdu",
         "tianjin",
+        "chicago",
         "shenzhen"
       ],
-      "trackedHotels": 15,
+      "trackedHotels": 16,
       "evidence": "https://mp.vstxx.com/api/v1/sources?field=hospitality.brands.stRegis"
     },
     {
@@ -440,11 +446,12 @@
       "name": "Upper House",
       "tier": "ultraLuxury",
       "operators": "Swire Hotels · Upper House",
-      "metrosPresent": 1,
+      "metrosPresent": 2,
       "metros": [
-        "shanghai"
+        "shanghai",
+        "chengdu"
       ],
-      "trackedHotels": 1,
+      "trackedHotels": 2,
       "evidence": "https://mp.vstxx.com/api/v1/sources?field=hospitality.brands.upperHouse"
     },
     {
@@ -571,7 +578,7 @@
       "name": "JW Marriott",
       "tier": "premium",
       "operators": "Marriott International",
-      "metrosPresent": 25,
+      "metrosPresent": 29,
       "metros": [
         "tokyo",
         "delhi",
@@ -588,18 +595,22 @@
         "mexico-city",
         "los-angeles",
         "osaka",
+        "ho-chi-minh-city",
         "istanbul",
         "bengaluru",
         "london",
+        "suzhou",
         "bogota",
         "rio-de-janeiro",
         "lima",
         "surabaya",
         "kuala-lumpur",
         "hangzhou",
-        "chengdu"
+        "chengdu",
+        "chicago",
+        "shenzhen"
       ],
-      "trackedHotels": 34,
+      "trackedHotels": 38,
       "evidence": "https://mp.vstxx.com/api/v1/sources?field=hospitality.brands.jwMarriott"
     },
     {
@@ -702,7 +713,7 @@
       "name": "InterContinental",
       "tier": "premium",
       "operators": "IHG · InterContinental Hotels & Resorts",
-      "metrosPresent": 25,
+      "metrosPresent": 30,
       "metros": [
         "tokyo",
         "jakarta",
@@ -722,15 +733,20 @@
         "istanbul",
         "buenos-aires",
         "london",
+        "suzhou",
+        "luanda",
         "paris",
         "lima",
         "johannesburg",
         "bandung",
         "kuala-lumpur",
+        "hangzhou",
+        "chengdu",
         "chicago",
+        "shenzhen",
         "warsaw"
       ],
-      "trackedHotels": 46,
+      "trackedHotels": 56,
       "evidence": "https://mp.vstxx.com/api/v1/sources?field=hospitality.brands.interContinental"
     },
     {
@@ -748,16 +764,18 @@
       "name": "Banyan Tree",
       "tier": "premium",
       "operators": "Banyan Group",
-      "metrosPresent": 6,
+      "metrosPresent": 8,
       "metros": [
         "shanghai",
         "seoul",
         "bangkok",
         "osaka",
+        "suzhou",
         "kuala-lumpur",
+        "hangzhou",
         "tianjin"
       ],
-      "trackedHotels": 6,
+      "trackedHotels": 9,
       "evidence": "https://mp.vstxx.com/api/v1/sources?field=hospitality.brands.banyanTree"
     },
     {
@@ -785,7 +803,7 @@
       "name": "Shangri-La",
       "tier": "premium",
       "operators": "Shangri-La Hotels and Resorts",
-      "metrosPresent": 18,
+      "metrosPresent": 19,
       "metros": [
         "tokyo",
         "delhi",
@@ -802,11 +820,12 @@
         "surabaya",
         "taipei",
         "kuala-lumpur",
+        "hangzhou",
         "chengdu",
         "tianjin",
         "shenzhen"
       ],
-      "trackedHotels": 28,
+      "trackedHotels": 31,
       "evidence": "https://mp.vstxx.com/api/v1/sources?field=hospitality.brands.shangriLa"
     },
     {
@@ -847,7 +866,7 @@
       "name": "Luxury Collection",
       "tier": "premium",
       "operators": "Marriott International",
-      "metrosPresent": 19,
+      "metrosPresent": 22,
       "metros": [
         "tokyo",
         "delhi",
@@ -864,12 +883,15 @@
         "istanbul",
         "buenos-aires",
         "bengaluru",
+        "london",
         "chennai",
         "paris",
         "hyderabad",
+        "hangzhou",
+        "chicago",
         "warsaw"
       ],
-      "trackedHotels": 28,
+      "trackedHotels": 33,
       "evidence": "https://mp.vstxx.com/api/v1/sources?field=hospitality.brands.luxuryCollection"
     },
     {
@@ -877,7 +899,7 @@
       "name": "Autograph Collection",
       "tier": "premium",
       "operators": "Marriott International",
-      "metrosPresent": 16,
+      "metrosPresent": 18,
       "metros": [
         "tokyo",
         "jakarta",
@@ -890,13 +912,15 @@
         "osaka",
         "ho-chi-minh-city",
         "istanbul",
+        "london",
         "bogota",
         "johannesburg",
         "kuala-lumpur",
         "nagoya",
+        "chicago",
         "warsaw"
       ],
-      "trackedHotels": 34,
+      "trackedHotels": 50,
       "evidence": "https://mp.vstxx.com/api/v1/sources?field=hospitality.brands.autographCollection"
     },
     {

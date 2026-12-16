@@ -3,8 +3,8 @@
 The machine-readable data behind [Metroportal](https://mp.vstxx.com): the Metropolitan Prestige Index and [Metroportal Community](https://mpc.vstxx.com). Every file is generated from the same source the sites use and checked against the live sites before it is published.
 
 - **Index:** model 1.7.0, data as of 2026-12-16. Matches the live research site.
-- **Community:** live data as of 2026-12-16T09:29:09.000Z, catalogue edition 2026-12-12.
-- **Mirror version:** `1.7.0+2026-12-16.community-20261216T092909Z`. File sizes and SHA-256 digests are in [manifest.json](manifest.json).
+- **Community:** live data as of 2026-12-16T19:42:49.000Z, catalogue edition 2026-12-12.
+- **Mirror version:** `1.7.0+2026-12-16.community-20261216T194249Z`. File sizes and SHA-256 digests are in [manifest.json](manifest.json).
 
 ## Contents
 
@@ -17,10 +17,10 @@ The machine-readable data behind [Metroportal](https://mp.vstxx.com): the Metrop
 | Category scores | `index/category-scores.json`, `index/category-scores.csv` | 21 | CC BY 4.0 |
 | Metro profiles | `index/profiles/` | 51 | CC BY 4.0 |
 | Component scores | `index/component-scores.json`, `index/component-scores.csv` | 462 | CC BY 4.0 |
-| Hotel inventory | `index/hotels.json`, `index/hotels.csv` | 589 | CC BY 4.0 |
+| Hotel inventory | `index/hotels.json`, `index/hotels.csv` | 638 | CC BY 4.0 |
 | Hotel brands | `index/brands.json`, `index/brands.csv` | 57 | CC BY 4.0 |
 | Skyline counts | `index/skyline.json`, `index/skyline.csv` | 51 | CC BY 4.0 |
-| Source observations | `index/observations.json`, `index/observations.csv` | 6,293 | CC BY 4.0 |
+| Source observations | `index/observations.json`, `index/observations.csv` | 7,406 | CC BY 4.0 |
 | Evidence registers | `index/source-evidence.json`, `index/input-register.csv` | 7,328 | CC BY 4.0 |
 | Methodology and scoring formulas | `index/methodology.json`, `index/methodology.md`, `index/data-sources.md`, `index/score-snapshot.json` | 8 | CC BY 4.0 |
 | Index statistics | `index/stats.json` | 1 | CC BY 4.0 |
