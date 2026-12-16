@@ -1,6 +1,6 @@
 # Metroportal public data
 
-> Machine-readable data for the Metropolitan Prestige Index (model 1.8.0, data as of 2026-12-16) and Metroportal Community (as of 2026-12-16T21:39:34.000Z). JSON and CSV, with sources, methodology and licences. Metroportal’s own data is CC BY 4.0; Community catalogue files are CC BY-SA 4.0.
+> Machine-readable data for the Metropolitan Prestige Index (model 1.8.0, data as of 2026-12-16) and Metroportal Community (as of 2026-12-16T23:38:14.000Z). JSON and CSV, with sources, methodology and licences. Metroportal’s own data is CC BY 4.0; Community catalogue files are CC BY-SA 4.0.
 
 Cite as: Metroportal. Metropolitan Prestige Index, model 1.8.0, data as of 2026-12-16. https://mp.vstxx.com/
 

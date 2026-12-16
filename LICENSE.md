@@ -62,7 +62,7 @@ Status of the main inputs, checked against each publisher’s own pages:
 ## Withheld and excluded
 
 - **Numbeo:** its terms of use forbid republishing its data in public data feeds without permission. The 3 Numbeo reference fields are kept in the registers with their citations, but each value is replaced with a note (915 values in profiles, observations and evidence files; 153 input-register rows). They are reference fields and do not affect any score.
-- **Images** without a free licence verified on Wikimedia Commons: 2,006 hotel photo without a licence for redistribution; 4 Community member upload (permission covers the site only); 9 used with permission (covers the site only); 20 no free licence recorded. Also left out: 36 entry not in the live catalogue.
+- **Images** without a free licence verified on Wikimedia Commons: 2,006 hotel photo without a licence for redistribution; 4 Community member upload (permission covers the site only); 9 used with permission (covers the site only); 25 no free licence recorded. Also left out: 36 entry not in the live catalogue.
 - **Private data:** no accounts, ballots, IP data, uploads, moderation records or infrastructure details are published. Community files contain only the fields documented in the public API.
 
 To report a rights problem, write to contact@vstxx.com.
