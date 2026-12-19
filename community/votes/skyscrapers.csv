@@ -1,46 +1,46 @@
 rank,id,name,city,country,metro,kind,votes,support,height,year,source,communityAddition
-1,111-west-57th-street,111 West 57th Street,New York,United States,new-york,skyscrapers,8,28.6,435,2021,https://www.skyscrapercenter.com/building/111-west-57th-street/14320,false
-2,jin-mao-tower,Jin Mao Tower,Shanghai,China,shanghai,skyscrapers,6,21.4,421,1999,https://www.skyscrapercenter.com/building/jin-mao-tower/189,false
-2,varso-tower,Varso Tower,Warsaw,Poland,warsaw,skyscrapers,6,21.4,310,2022,https://www.skyscrapercenter.com/building/id/22631,false
-4,menara-merdeka-maybank,Menara Merdeka Maybank,Kuala Lumpur,Malaysia,,skyscrapers,5,17.9,679,2023,https://www.skyscrapercenter.com/building/menara-merdeka-maybank/10115,false
-4,shanghai-world-financial-center,Shanghai World Financial Center,Shanghai,China,shanghai,skyscrapers,5,17.9,492,2008,https://www.skyscrapercenter.com/building/shanghai-world-financial-center/131,false
-6,burj-khalifa,Burj Khalifa,Dubai,United Arab Emirates,,skyscrapers,4,14.3,828,2010,https://www.skyscrapercenter.com/building/burj-khalifa/3,false
-6,shanghai-tower,Shanghai Tower,Shanghai,China,shanghai,skyscrapers,4,14.3,632,2015,https://www.skyscrapercenter.com/building/shanghai-tower/56,false
-6,ping-an-finance-center,Ping An Finance Center,Shenzhen,China,,skyscrapers,4,14.3,599,2017,https://www.skyscrapercenter.com/building/ping-an-finance-center/54,false
-6,one-world-trade-center,One World Trade Center,New York,United States,new-york,skyscrapers,4,14.3,541,2014,https://www.skyscrapercenter.com/building/one-world-trade-center/98,false
-6,taipei-101,TAIPEI 101,Taipei,Taiwan,,skyscrapers,4,14.3,508,2004,https://www.skyscrapercenter.com/building/taipei-101/117,false
-6,vincom-landmark-81,Vincom Landmark 81,Ho Chi Minh City,Vietnam,,skyscrapers,4,14.3,461,2018,https://www.skyscrapercenter.com/building/vincom-landmark-81/18192,false
-12,makkah-royal-clock-tower,Makkah Royal Clock Tower,Mecca,Saudi Arabia,,skyscrapers,3,10.7,601,2012,https://www.skyscrapercenter.com/building/makkah-royal-clock-tower/84,false
-12,lotte-world-tower,Lotte World Tower,Seoul,South Korea,seoul,skyscrapers,3,10.7,555,2017,https://www.skyscrapercenter.com/building/lotte-world-tower/88,false
-12,guangzhou-ctf-finance-centre,Guangzhou CTF Finance Centre,Guangzhou,China,guangzhou,skyscrapers,3,10.7,530,2016,https://www.skyscrapercenter.com/building/guangzhou-ctf-finance-centre/176,false
-12,central-park-tower,Central Park Tower,New York,United States,new-york,skyscrapers,3,10.7,472,2020,https://www.skyscrapercenter.com/building/central-park-tower/14269,false
-12,petronas-twin-tower-2,Petronas Twin Tower 2,Kuala Lumpur,Malaysia,,skyscrapers,3,10.7,452,1998,https://www.skyscrapercenter.com/building/petronas-twin-tower-2/150,false
-12,al-hamra-tower,Al Hamra Tower,Kuwait City,Kuwait,,skyscrapers,3,10.7,413,2011,https://www.skyscrapercenter.com/building/al-hamra-tower/208,false
-12,lct-the-sharp-landmark-tower,LCT The Sharp Landmark Tower,Busan,South Korea,,skyscrapers,3,10.7,412,2019,https://www.skyscrapercenter.com/building/lct-the-sharp-landmark-tower/108,false
-12,citic-plaza,CITIC Plaza,Guangzhou,China,guangzhou,skyscrapers,3,10.7,390,1996,https://www.skyscrapercenter.com/building/citic-plaza/242,false
-12,chrysler-building,Chrysler Building,New York,United States,new-york,skyscrapers,3,10.7,319,1930,https://www.skyscrapercenter.com/buildings?function=all&location=world&material=all&status=completed&year=1930,false
-12,added-skyscrapers-the-brooklyn-tower-new-york,The Brooklyn Tower,New York,United States,new-york,skyscrapers,3,10.7,315,2022,,true
-12,the-shard,The Shard,London,United Kingdom,,skyscrapers,3,10.7,306,2013,https://www.skyscrapercenter.com/building/the-shard/451,false
-23,international-commerce-centre,International Commerce Centre,Hong Kong,China,,skyscrapers,2,7.1,484,2010,https://www.skyscrapercenter.com/building/international-commerce-centre/137,false
-23,the-exchange-106,The Exchange 106,Kuala Lumpur,Malaysia,,skyscrapers,2,7.1,454,2019,https://www.skyscrapercenter.com/building/the-exchange-106/24971,false
-23,petronas-twin-tower-1,Petronas Twin Tower 1,Kuala Lumpur,Malaysia,,skyscrapers,2,7.1,452,1998,https://www.skyscrapercenter.com/building/petronas-twin-tower-1/149,false
-23,willis-tower,Willis Tower,Chicago,United States,,skyscrapers,2,7.1,442,1974,https://www.skyscrapercenter.com/building/willis-tower/169,false
-23,one-vanderbilt-avenue,One Vanderbilt Avenue,New York,United States,new-york,skyscrapers,2,7.1,427,2020,https://www.skyscrapercenter.com/building/one-vanderbilt-avenue/15833,false
-23,two-international-finance-centre,Two International Finance Centre,Hong Kong,China,,skyscrapers,2,7.1,412,2003,https://www.skyscrapercenter.com/building/two-international-finance-centre/205,false
-23,empire-state-building,Empire State Building,New York,United States,new-york,skyscrapers,2,7.1,381,1931,https://www.skyscrapercenter.com/building/empire-state-building/261,false
-23,federation-tower,Federation Tower,Moscow,Russia,moscow,skyscrapers,2,7.1,374,2016,https://www.skyscrapercenter.com/building/federation-tower/118,false
-23,emirates-tower-one,Emirates Tower One,Dubai,United Arab Emirates,,skyscrapers,2,7.1,355,2000,https://www.skyscrapercenter.com/building/emirates-tower-one/311,false
-23,central-bank-of-the-republic-of-turkiye,Central Bank of the Republic of Türkiye,Istanbul,Türkiye,,skyscrapers,2,7.1,354,2024,https://www.skyscrapercenter.com/building/central-bank-of-the-republic-of-turkiye/41146,false
-23,added-skyscrapers-warsaw-unit-warsaw,Warsaw UNIT,Warsaw,Poland,warsaw,skyscrapers,2,7.1,201,2021,https://www.skyscrapercenter.com/building/warsaw-unit/29131,true
-34,lakhta-center,Lakhta Center,St. Petersburg,Russia,,skyscrapers,1,3.6,462,2019,https://www.skyscrapercenter.com/building/lakhta-center/12575,false
-34,zifeng-tower,Zifeng Tower,Nanjing,China,,skyscrapers,1,3.6,450,2010,https://www.skyscrapercenter.com/building/zifeng-tower/165,false
-34,guangzhou-international-finance-center,Guangzhou International Finance Center,Guangzhou,China,guangzhou,skyscrapers,1,3.6,439,2010,https://www.skyscrapercenter.com/building/guangzhou-international-finance-center/174,false
-34,30-hudson-yards,30 Hudson Yards,New York,United States,new-york,skyscrapers,1,3.6,387,2019,https://www.skyscrapercenter.com/building/30-hudson-yards/13325,false
-34,pif-tower,PIF Tower,Riyadh,Saudi Arabia,,skyscrapers,1,3.6,385,2021,https://www.skyscrapercenter.com/building/pif-tower/8774,false
-34,autograph-tower,Autograph Tower,Jakarta,Indonesia,jakarta,skyscrapers,1,3.6,383,2022,https://www.skyscrapercenter.com/building/autograph-tower/39449,false
-34,the-st-regis-chicago,The St. Regis Chicago,Chicago,United States,,skyscrapers,1,3.6,363,2020,https://www.skyscrapercenter.com/building/the-st-regis-chicago/17137,false
-34,85-sky-tower,85 Sky Tower,Kaohsiung,Taiwan,,skyscrapers,1,3.6,348,1997,https://www.skyscrapercenter.com/building/85-sky-tower/338,false
-34,aon-center,Aon Center,Chicago,United States,,skyscrapers,1,3.6,346,1973,https://www.skyscrapercenter.com/building/aon-center/339,false
-34,mori-jp-tower,Mori JP Tower,Tokyo,Japan,tokyo,skyscrapers,1,3.6,325,2023,https://www.skyscrapercenter.com/complex/4004,false
-34,added-skyscrapers-53-west-53-new-york,53 West 53,New York,United States,new-york,skyscrapers,1,3.6,320,2019,https://en.wikipedia.org/wiki/53W53,true
-34,tower-2c6ba95d370c,100 Queen Street (former ANZ World Headquarters),Melbourne,Australia,,skyscrapers,1,3.6,161.2,1993,https://en.wikipedia.org/wiki/List_of_tallest_buildings_in_Melbourne,false
+1,111-west-57th-street,111 West 57th Street,New York,United States,new-york,skyscrapers,8,27.6,435,2021,https://www.skyscrapercenter.com/building/111-west-57th-street/14320,false
+2,jin-mao-tower,Jin Mao Tower,Shanghai,China,shanghai,skyscrapers,7,24.1,421,1999,https://www.skyscrapercenter.com/building/jin-mao-tower/189,false
+3,varso-tower,Varso Tower,Warsaw,Poland,warsaw,skyscrapers,6,20.7,310,2022,https://www.skyscrapercenter.com/building/id/22631,false
+4,menara-merdeka-maybank,Menara Merdeka Maybank,Kuala Lumpur,Malaysia,,skyscrapers,5,17.2,679,2023,https://www.skyscrapercenter.com/building/menara-merdeka-maybank/10115,false
+4,shanghai-tower,Shanghai Tower,Shanghai,China,shanghai,skyscrapers,5,17.2,632,2015,https://www.skyscrapercenter.com/building/shanghai-tower/56,false
+4,shanghai-world-financial-center,Shanghai World Financial Center,Shanghai,China,shanghai,skyscrapers,5,17.2,492,2008,https://www.skyscrapercenter.com/building/shanghai-world-financial-center/131,false
+7,burj-khalifa,Burj Khalifa,Dubai,United Arab Emirates,,skyscrapers,4,13.8,828,2010,https://www.skyscrapercenter.com/building/burj-khalifa/3,false
+7,ping-an-finance-center,Ping An Finance Center,Shenzhen,China,,skyscrapers,4,13.8,599,2017,https://www.skyscrapercenter.com/building/ping-an-finance-center/54,false
+7,one-world-trade-center,One World Trade Center,New York,United States,new-york,skyscrapers,4,13.8,541,2014,https://www.skyscrapercenter.com/building/one-world-trade-center/98,false
+7,taipei-101,TAIPEI 101,Taipei,Taiwan,,skyscrapers,4,13.8,508,2004,https://www.skyscrapercenter.com/building/taipei-101/117,false
+7,vincom-landmark-81,Vincom Landmark 81,Ho Chi Minh City,Vietnam,,skyscrapers,4,13.8,461,2018,https://www.skyscrapercenter.com/building/vincom-landmark-81/18192,false
+7,chrysler-building,Chrysler Building,New York,United States,new-york,skyscrapers,4,13.8,319,1930,https://www.skyscrapercenter.com/buildings?function=all&location=world&material=all&status=completed&year=1930,false
+7,added-skyscrapers-the-brooklyn-tower-new-york,The Brooklyn Tower,New York,United States,new-york,skyscrapers,4,13.8,315,2022,,true
+14,makkah-royal-clock-tower,Makkah Royal Clock Tower,Mecca,Saudi Arabia,,skyscrapers,3,10.3,601,2012,https://www.skyscrapercenter.com/building/makkah-royal-clock-tower/84,false
+14,lotte-world-tower,Lotte World Tower,Seoul,South Korea,seoul,skyscrapers,3,10.3,555,2017,https://www.skyscrapercenter.com/building/lotte-world-tower/88,false
+14,guangzhou-ctf-finance-centre,Guangzhou CTF Finance Centre,Guangzhou,China,guangzhou,skyscrapers,3,10.3,530,2016,https://www.skyscrapercenter.com/building/guangzhou-ctf-finance-centre/176,false
+14,central-park-tower,Central Park Tower,New York,United States,new-york,skyscrapers,3,10.3,472,2020,https://www.skyscrapercenter.com/building/central-park-tower/14269,false
+14,petronas-twin-tower-2,Petronas Twin Tower 2,Kuala Lumpur,Malaysia,,skyscrapers,3,10.3,452,1998,https://www.skyscrapercenter.com/building/petronas-twin-tower-2/150,false
+14,al-hamra-tower,Al Hamra Tower,Kuwait City,Kuwait,,skyscrapers,3,10.3,413,2011,https://www.skyscrapercenter.com/building/al-hamra-tower/208,false
+14,lct-the-sharp-landmark-tower,LCT The Sharp Landmark Tower,Busan,South Korea,,skyscrapers,3,10.3,412,2019,https://www.skyscrapercenter.com/building/lct-the-sharp-landmark-tower/108,false
+14,two-international-finance-centre,Two International Finance Centre,Hong Kong,China,,skyscrapers,3,10.3,412,2003,https://www.skyscrapercenter.com/building/two-international-finance-centre/205,false
+14,citic-plaza,CITIC Plaza,Guangzhou,China,guangzhou,skyscrapers,3,10.3,390,1996,https://www.skyscrapercenter.com/building/citic-plaza/242,false
+14,the-shard,The Shard,London,United Kingdom,,skyscrapers,3,10.3,306,2013,https://www.skyscrapercenter.com/building/the-shard/451,false
+24,international-commerce-centre,International Commerce Centre,Hong Kong,China,,skyscrapers,2,6.9,484,2010,https://www.skyscrapercenter.com/building/international-commerce-centre/137,false
+24,the-exchange-106,The Exchange 106,Kuala Lumpur,Malaysia,,skyscrapers,2,6.9,454,2019,https://www.skyscrapercenter.com/building/the-exchange-106/24971,false
+24,petronas-twin-tower-1,Petronas Twin Tower 1,Kuala Lumpur,Malaysia,,skyscrapers,2,6.9,452,1998,https://www.skyscrapercenter.com/building/petronas-twin-tower-1/149,false
+24,willis-tower,Willis Tower,Chicago,United States,,skyscrapers,2,6.9,442,1974,https://www.skyscrapercenter.com/building/willis-tower/169,false
+24,one-vanderbilt-avenue,One Vanderbilt Avenue,New York,United States,new-york,skyscrapers,2,6.9,427,2020,https://www.skyscrapercenter.com/building/one-vanderbilt-avenue/15833,false
+24,empire-state-building,Empire State Building,New York,United States,new-york,skyscrapers,2,6.9,381,1931,https://www.skyscrapercenter.com/building/empire-state-building/261,false
+24,federation-tower,Federation Tower,Moscow,Russia,moscow,skyscrapers,2,6.9,374,2016,https://www.skyscrapercenter.com/building/federation-tower/118,false
+24,emirates-tower-one,Emirates Tower One,Dubai,United Arab Emirates,,skyscrapers,2,6.9,355,2000,https://www.skyscrapercenter.com/building/emirates-tower-one/311,false
+24,central-bank-of-the-republic-of-turkiye,Central Bank of the Republic of Türkiye,Istanbul,Türkiye,,skyscrapers,2,6.9,354,2024,https://www.skyscrapercenter.com/building/central-bank-of-the-republic-of-turkiye/41146,false
+24,added-skyscrapers-warsaw-unit-warsaw,Warsaw UNIT,Warsaw,Poland,warsaw,skyscrapers,2,6.9,201,2021,https://www.skyscrapercenter.com/building/warsaw-unit/29131,true
+34,lakhta-center,Lakhta Center,St. Petersburg,Russia,,skyscrapers,1,3.4,462,2019,https://www.skyscrapercenter.com/building/lakhta-center/12575,false
+34,zifeng-tower,Zifeng Tower,Nanjing,China,,skyscrapers,1,3.4,450,2010,https://www.skyscrapercenter.com/building/zifeng-tower/165,false
+34,guangzhou-international-finance-center,Guangzhou International Finance Center,Guangzhou,China,guangzhou,skyscrapers,1,3.4,439,2010,https://www.skyscrapercenter.com/building/guangzhou-international-finance-center/174,false
+34,30-hudson-yards,30 Hudson Yards,New York,United States,new-york,skyscrapers,1,3.4,387,2019,https://www.skyscrapercenter.com/building/30-hudson-yards/13325,false
+34,pif-tower,PIF Tower,Riyadh,Saudi Arabia,,skyscrapers,1,3.4,385,2021,https://www.skyscrapercenter.com/building/pif-tower/8774,false
+34,autograph-tower,Autograph Tower,Jakarta,Indonesia,jakarta,skyscrapers,1,3.4,383,2022,https://www.skyscrapercenter.com/building/autograph-tower/39449,false
+34,the-st-regis-chicago,The St. Regis Chicago,Chicago,United States,,skyscrapers,1,3.4,363,2020,https://www.skyscrapercenter.com/building/the-st-regis-chicago/17137,false
+34,85-sky-tower,85 Sky Tower,Kaohsiung,Taiwan,,skyscrapers,1,3.4,348,1997,https://www.skyscrapercenter.com/building/85-sky-tower/338,false
+34,aon-center,Aon Center,Chicago,United States,,skyscrapers,1,3.4,346,1973,https://www.skyscrapercenter.com/building/aon-center/339,false
+34,mori-jp-tower,Mori JP Tower,Tokyo,Japan,tokyo,skyscrapers,1,3.4,325,2023,https://www.skyscrapercenter.com/complex/4004,false
+34,added-skyscrapers-53-west-53-new-york,53 West 53,New York,United States,new-york,skyscrapers,1,3.4,320,2019,https://en.wikipedia.org/wiki/53W53,true
+34,tower-2c6ba95d370c,100 Queen Street (former ANZ World Headquarters),Melbourne,Australia,,skyscrapers,1,3.4,161.2,1993,https://en.wikipedia.org/wiki/List_of_tallest_buildings_in_Melbourne,false

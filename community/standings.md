@@ -1,64 +1,64 @@
 # Metroportal Community standings
 
-Live vote counts from https://mpc.vstxx.com, as of 2026-12-16T23:38:17.000Z. Votes are anonymous totals of accepted ballots. Support is the share of accepted ballots in that ranking that include the entry. Community votes do not affect the Metropolitan Prestige Index.
+Live vote counts from https://mpc.vstxx.com, as of 2026-12-19T17:06:55.000Z. Votes are anonymous totals of accepted ballots. Support is the share of accepted ballots in that ranking that include the entry. Community votes do not affect the Metropolitan Prestige Index.
 
 Cite as: Metroportal Community, “<ranking title>”, https://mpc.vstxx.com/ (retrieved <date>). Methodology: https://mpc.vstxx.com/llms.txt
 
 ## Best skyscrapers of all time
 
-28 accepted ballots, counted 2026-12-15T08:45:45.000Z.
+29 accepted ballots, counted 2026-12-19T16:55:46.000Z.
 
 | Rank | Entry | City | Country | Votes | Support |
 | ---: | --- | --- | --- | ---: | ---: |
-| 1 | 111 West 57th Street | New York | United States | 8 | 28.6% |
-| 2 | Jin Mao Tower | Shanghai | China | 6 | 21.4% |
-| 2 | Varso Tower | Warsaw | Poland | 6 | 21.4% |
-| 4 | Menara Merdeka Maybank | Kuala Lumpur | Malaysia | 5 | 17.9% |
-| 4 | Shanghai World Financial Center | Shanghai | China | 5 | 17.9% |
-| 6 | Burj Khalifa | Dubai | United Arab Emirates | 4 | 14.3% |
-| 6 | Shanghai Tower | Shanghai | China | 4 | 14.3% |
-| 6 | Ping An Finance Center | Shenzhen | China | 4 | 14.3% |
-| 6 | One World Trade Center | New York | United States | 4 | 14.3% |
-| 6 | TAIPEI 101 | Taipei | Taiwan | 4 | 14.3% |
-| 6 | Vincom Landmark 81 | Ho Chi Minh City | Vietnam | 4 | 14.3% |
-| 12 | Makkah Royal Clock Tower | Mecca | Saudi Arabia | 3 | 10.7% |
-| 12 | Lotte World Tower | Seoul | South Korea | 3 | 10.7% |
-| 12 | Guangzhou CTF Finance Centre | Guangzhou | China | 3 | 10.7% |
-| 12 | Central Park Tower | New York | United States | 3 | 10.7% |
-| 12 | Petronas Twin Tower 2 | Kuala Lumpur | Malaysia | 3 | 10.7% |
-| 12 | Al Hamra Tower | Kuwait City | Kuwait | 3 | 10.7% |
-| 12 | LCT The Sharp Landmark Tower | Busan | South Korea | 3 | 10.7% |
-| 12 | CITIC Plaza | Guangzhou | China | 3 | 10.7% |
-| 12 | Chrysler Building | New York | United States | 3 | 10.7% |
-| 12 | The Brooklyn Tower | New York | United States | 3 | 10.7% |
-| 12 | The Shard | London | United Kingdom | 3 | 10.7% |
-| 23 | International Commerce Centre | Hong Kong | China | 2 | 7.1% |
-| 23 | The Exchange 106 | Kuala Lumpur | Malaysia | 2 | 7.1% |
-| 23 | Petronas Twin Tower 1 | Kuala Lumpur | Malaysia | 2 | 7.1% |
-| 23 | Willis Tower | Chicago | United States | 2 | 7.1% |
-| 23 | One Vanderbilt Avenue | New York | United States | 2 | 7.1% |
-| 23 | Two International Finance Centre | Hong Kong | China | 2 | 7.1% |
-| 23 | Empire State Building | New York | United States | 2 | 7.1% |
-| 23 | Federation Tower | Moscow | Russia | 2 | 7.1% |
-| 23 | Emirates Tower One | Dubai | United Arab Emirates | 2 | 7.1% |
-| 23 | Central Bank of the Republic of Türkiye | Istanbul | Türkiye | 2 | 7.1% |
-| 23 | Warsaw UNIT | Warsaw | Poland | 2 | 7.1% |
-| 34 | Lakhta Center | St. Petersburg | Russia | 1 | 3.6% |
-| 34 | Zifeng Tower | Nanjing | China | 1 | 3.6% |
-| 34 | Guangzhou International Finance Center | Guangzhou | China | 1 | 3.6% |
-| 34 | 30 Hudson Yards | New York | United States | 1 | 3.6% |
-| 34 | PIF Tower | Riyadh | Saudi Arabia | 1 | 3.6% |
-| 34 | Autograph Tower | Jakarta | Indonesia | 1 | 3.6% |
-| 34 | The St. Regis Chicago | Chicago | United States | 1 | 3.6% |
-| 34 | 85 Sky Tower | Kaohsiung | Taiwan | 1 | 3.6% |
-| 34 | Aon Center | Chicago | United States | 1 | 3.6% |
-| 34 | Mori JP Tower | Tokyo | Japan | 1 | 3.6% |
-| 34 | 53 West 53 | New York | United States | 1 | 3.6% |
-| 34 | 100 Queen Street (former ANZ World Headquarters) | Melbourne | Australia | 1 | 3.6% |
+| 1 | 111 West 57th Street | New York | United States | 8 | 27.6% |
+| 2 | Jin Mao Tower | Shanghai | China | 7 | 24.1% |
+| 3 | Varso Tower | Warsaw | Poland | 6 | 20.7% |
+| 4 | Menara Merdeka Maybank | Kuala Lumpur | Malaysia | 5 | 17.2% |
+| 4 | Shanghai Tower | Shanghai | China | 5 | 17.2% |
+| 4 | Shanghai World Financial Center | Shanghai | China | 5 | 17.2% |
+| 7 | Burj Khalifa | Dubai | United Arab Emirates | 4 | 13.8% |
+| 7 | Ping An Finance Center | Shenzhen | China | 4 | 13.8% |
+| 7 | One World Trade Center | New York | United States | 4 | 13.8% |
+| 7 | TAIPEI 101 | Taipei | Taiwan | 4 | 13.8% |
+| 7 | Vincom Landmark 81 | Ho Chi Minh City | Vietnam | 4 | 13.8% |
+| 7 | Chrysler Building | New York | United States | 4 | 13.8% |
+| 7 | The Brooklyn Tower | New York | United States | 4 | 13.8% |
+| 14 | Makkah Royal Clock Tower | Mecca | Saudi Arabia | 3 | 10.3% |
+| 14 | Lotte World Tower | Seoul | South Korea | 3 | 10.3% |
+| 14 | Guangzhou CTF Finance Centre | Guangzhou | China | 3 | 10.3% |
+| 14 | Central Park Tower | New York | United States | 3 | 10.3% |
+| 14 | Petronas Twin Tower 2 | Kuala Lumpur | Malaysia | 3 | 10.3% |
+| 14 | Al Hamra Tower | Kuwait City | Kuwait | 3 | 10.3% |
+| 14 | LCT The Sharp Landmark Tower | Busan | South Korea | 3 | 10.3% |
+| 14 | Two International Finance Centre | Hong Kong | China | 3 | 10.3% |
+| 14 | CITIC Plaza | Guangzhou | China | 3 | 10.3% |
+| 14 | The Shard | London | United Kingdom | 3 | 10.3% |
+| 24 | International Commerce Centre | Hong Kong | China | 2 | 6.9% |
+| 24 | The Exchange 106 | Kuala Lumpur | Malaysia | 2 | 6.9% |
+| 24 | Petronas Twin Tower 1 | Kuala Lumpur | Malaysia | 2 | 6.9% |
+| 24 | Willis Tower | Chicago | United States | 2 | 6.9% |
+| 24 | One Vanderbilt Avenue | New York | United States | 2 | 6.9% |
+| 24 | Empire State Building | New York | United States | 2 | 6.9% |
+| 24 | Federation Tower | Moscow | Russia | 2 | 6.9% |
+| 24 | Emirates Tower One | Dubai | United Arab Emirates | 2 | 6.9% |
+| 24 | Central Bank of the Republic of Türkiye | Istanbul | Türkiye | 2 | 6.9% |
+| 24 | Warsaw UNIT | Warsaw | Poland | 2 | 6.9% |
+| 34 | Lakhta Center | St. Petersburg | Russia | 1 | 3.4% |
+| 34 | Zifeng Tower | Nanjing | China | 1 | 3.4% |
+| 34 | Guangzhou International Finance Center | Guangzhou | China | 1 | 3.4% |
+| 34 | 30 Hudson Yards | New York | United States | 1 | 3.4% |
+| 34 | PIF Tower | Riyadh | Saudi Arabia | 1 | 3.4% |
+| 34 | Autograph Tower | Jakarta | Indonesia | 1 | 3.4% |
+| 34 | The St. Regis Chicago | Chicago | United States | 1 | 3.4% |
+| 34 | 85 Sky Tower | Kaohsiung | Taiwan | 1 | 3.4% |
+| 34 | Aon Center | Chicago | United States | 1 | 3.4% |
+| 34 | Mori JP Tower | Tokyo | Japan | 1 | 3.4% |
+| 34 | 53 West 53 | New York | United States | 1 | 3.4% |
+| 34 | 100 Queen Street (former ANZ World Headquarters) | Melbourne | Australia | 1 | 3.4% |
 
 ## Best real estate investments
 
-0 accepted ballots, counted 2026-12-16T23:38:17.000Z.
+0 accepted ballots, counted 2026-12-19T17:06:55.000Z.
 
 No votes yet.
 
@@ -100,7 +100,7 @@ No votes yet.
 
 ## Skyscraper of the Month 2026-12
 
-1 accepted ballots, counted 2026-12-16T23:38:17.000Z.
+1 accepted ballots, counted 2026-12-19T17:06:55.000Z.
 
 | Rank | Entry | City | Country | Votes | Support |
 | ---: | --- | --- | --- | ---: | ---: |

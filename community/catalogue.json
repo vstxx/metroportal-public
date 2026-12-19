@@ -2,7 +2,7 @@
   "title": "Community catalogue",
   "publisher": "Metroportal",
   "dataset": "Metroportal Community",
-  "asOf": "2026-12-16T23:38:14.000Z",
+  "asOf": "2026-12-19T17:06:53.000Z",
   "catalogueEdition": "2026-12-12",
   "licence": "CC-BY-SA-4.0",
   "source": "https://mpc.vstxx.com",
@@ -7321,7 +7321,7 @@
       "monthlyEligible": true,
       "votes": 1,
       "rank": 34,
-      "support": 3.6
+      "support": 3.4
     },
     {
       "id": "tower-2430cd05ed09",
@@ -7644,7 +7644,7 @@
       "monthlyEligible": true,
       "votes": 8,
       "rank": 1,
-      "support": 28.6
+      "support": 27.6
     },
     {
       "id": "tower-084a3af84518",
@@ -9297,7 +9297,7 @@
       "monthlyEligible": true,
       "votes": 1,
       "rank": 34,
-      "support": 3.6
+      "support": 3.4
     },
     {
       "id": "tower-4c553686c433",
@@ -10627,7 +10627,7 @@
       "monthlyEligible": true,
       "votes": 1,
       "rank": 34,
-      "support": 3.6
+      "support": 3.4
     },
     {
       "id": "tower-5429bd555c19",
@@ -11710,7 +11710,7 @@
       "monthlyEligible": true,
       "votes": 1,
       "rank": 34,
-      "support": 3.6
+      "support": 3.4
     },
     {
       "id": "tower-00f9a0050bef",
@@ -13476,8 +13476,8 @@
       "communityAddition": false,
       "monthlyEligible": true,
       "votes": 3,
-      "rank": 12,
-      "support": 10.7
+      "rank": 14,
+      "support": 10.3
     },
     {
       "id": "tower-031d7653ea8b",
@@ -15130,7 +15130,7 @@
       "monthlyEligible": true,
       "votes": 1,
       "rank": 34,
-      "support": 3.6
+      "support": 3.4
     },
     {
       "id": "tower-019d605be6f0",
@@ -16707,7 +16707,7 @@
       "monthlyEligible": true,
       "votes": 1,
       "rank": 34,
-      "support": 3.6
+      "support": 3.4
     },
     {
       "id": "tower-272530857405",
@@ -20829,8 +20829,8 @@
       "communityAddition": false,
       "monthlyEligible": true,
       "votes": 4,
-      "rank": 6,
-      "support": 14.3
+      "rank": 7,
+      "support": 13.8
     },
     {
       "id": "burj-mohammed-bin-rashid",
@@ -22292,8 +22292,8 @@
       "communityAddition": false,
       "monthlyEligible": true,
       "votes": 2,
-      "rank": 23,
-      "support": 7.1
+      "rank": 24,
+      "support": 6.9
     },
     {
       "id": "tower-99efbd7f26f0",
@@ -22444,8 +22444,8 @@
       "communityAddition": false,
       "monthlyEligible": true,
       "votes": 3,
-      "rank": 12,
-      "support": 10.7
+      "rank": 14,
+      "support": 10.3
     },
     {
       "id": "tower-a6334b20a383",
@@ -25160,9 +25160,9 @@
       "reviewed": "2026-12-12",
       "communityAddition": false,
       "monthlyEligible": true,
-      "votes": 3,
-      "rank": 12,
-      "support": 10.7
+      "votes": 4,
+      "rank": 7,
+      "support": 13.8
     },
     {
       "id": "tower-291f41de5007",
@@ -25617,8 +25617,8 @@
       "communityAddition": false,
       "monthlyEligible": true,
       "votes": 3,
-      "rank": 12,
-      "support": 10.7
+      "rank": 14,
+      "support": 10.3
     },
     {
       "id": "tower-693560b3bcd5",
@@ -32001,8 +32001,8 @@
       "communityAddition": false,
       "monthlyEligible": true,
       "votes": 2,
-      "rank": 23,
-      "support": 7.1
+      "rank": 24,
+      "support": 6.9
     },
     {
       "id": "tower-09b7143a0016",
@@ -32039,8 +32039,8 @@
       "communityAddition": false,
       "monthlyEligible": true,
       "votes": 2,
-      "rank": 23,
-      "support": 7.1
+      "rank": 24,
+      "support": 6.9
     },
     {
       "id": "tower-2b4bff1a81c1",
@@ -33958,8 +33958,8 @@
       "communityAddition": false,
       "monthlyEligible": true,
       "votes": 2,
-      "rank": 23,
-      "support": 7.1
+      "rank": 24,
+      "support": 6.9
     },
     {
       "id": "tower-b60c7aec4a39",
@@ -38955,8 +38955,8 @@
       "communityAddition": false,
       "monthlyEligible": true,
       "votes": 3,
-      "rank": 12,
-      "support": 10.7
+      "rank": 14,
+      "support": 10.3
     },
     {
       "id": "tower-2de6918a24b7",
@@ -39070,7 +39070,7 @@
       "monthlyEligible": true,
       "votes": 1,
       "rank": 34,
-      "support": 3.6
+      "support": 3.4
     },
     {
       "id": "tower-efb57266f1da",
@@ -44427,8 +44427,8 @@
       "communityAddition": false,
       "monthlyEligible": true,
       "votes": 2,
-      "rank": 23,
-      "support": 7.1
+      "rank": 24,
+      "support": 6.9
     },
     {
       "id": "tower-a6847ec5c26c",
@@ -45965,9 +45965,9 @@
       "reviewed": "2026-12-12",
       "communityAddition": false,
       "monthlyEligible": true,
-      "votes": 6,
+      "votes": 7,
       "rank": 2,
-      "support": 21.4
+      "support": 24.1
     },
     {
       "id": "tower-33961199ff91",
@@ -49007,7 +49007,7 @@
       "monthlyEligible": true,
       "votes": 1,
       "rank": 34,
-      "support": 3.6
+      "support": 3.4
     },
     {
       "id": "tower-b8c7a63b0184",
@@ -49500,8 +49500,8 @@
       "communityAddition": false,
       "monthlyEligible": true,
       "votes": 3,
-      "rank": 12,
-      "support": 10.7
+      "rank": 14,
+      "support": 10.3
     },
     {
       "id": "tower-094b5e9b050a",
@@ -51628,8 +51628,8 @@
       "communityAddition": false,
       "monthlyEligible": true,
       "votes": 3,
-      "rank": 12,
-      "support": 10.7
+      "rank": 14,
+      "support": 10.3
     },
     {
       "id": "tower-d7bec797e823",
@@ -52540,8 +52540,8 @@
       "communityAddition": false,
       "monthlyEligible": true,
       "votes": 3,
-      "rank": 12,
-      "support": 10.7
+      "rank": 14,
+      "support": 10.3
     },
     {
       "id": "tower-8b967bbf7e95",
@@ -54403,7 +54403,7 @@
       "monthlyEligible": true,
       "votes": 5,
       "rank": 4,
-      "support": 17.9
+      "support": 17.2
     },
     {
       "id": "tower-1a99c4377357",
@@ -56911,7 +56911,7 @@
       "monthlyEligible": true,
       "votes": 1,
       "rank": 34,
-      "support": 3.6
+      "support": 3.4
     },
     {
       "id": "tower-9d471d64b051",
@@ -63978,8 +63978,8 @@
       "communityAddition": false,
       "monthlyEligible": true,
       "votes": 2,
-      "rank": 23,
-      "support": 7.1
+      "rank": 24,
+      "support": 6.9
     },
     {
       "id": "tower-e3b71d051fa2",
@@ -64035,8 +64035,8 @@
       "communityAddition": false,
       "monthlyEligible": true,
       "votes": 4,
-      "rank": 6,
-      "support": 14.3
+      "rank": 7,
+      "support": 13.8
     },
     {
       "id": "tower-bf6bf6435bac",
@@ -67417,8 +67417,8 @@
       "communityAddition": false,
       "monthlyEligible": true,
       "votes": 2,
-      "rank": 23,
-      "support": 7.1
+      "rank": 24,
+      "support": 6.9
     },
     {
       "id": "petronas-twin-tower-2",
@@ -67436,8 +67436,8 @@
       "communityAddition": false,
       "monthlyEligible": true,
       "votes": 3,
-      "rank": 12,
-      "support": 10.7
+      "rank": 14,
+      "support": 10.3
     },
     {
       "id": "tower-ae25c26cace5",
@@ -67627,7 +67627,7 @@
       "monthlyEligible": true,
       "votes": 1,
       "rank": 34,
-      "support": 3.6
+      "support": 3.4
     },
     {
       "id": "tower-56932e676012",
@@ -67683,8 +67683,8 @@
       "communityAddition": false,
       "monthlyEligible": true,
       "votes": 4,
-      "rank": 6,
-      "support": 14.3
+      "rank": 7,
+      "support": 13.8
     },
     {
       "id": "tower-a997ad4a9e4c",
@@ -77106,9 +77106,9 @@
       "reviewed": "2026-12-12",
       "communityAddition": false,
       "monthlyEligible": true,
-      "votes": 4,
-      "rank": 6,
-      "support": 14.3
+      "votes": 5,
+      "rank": 4,
+      "support": 17.2
     },
     {
       "id": "tower-22e69a31cf17",
@@ -77146,7 +77146,7 @@
       "monthlyEligible": true,
       "votes": 5,
       "rank": 4,
-      "support": 17.9
+      "support": 17.2
     },
     {
       "id": "tower-9841047f16e1",
@@ -84498,8 +84498,8 @@
       "communityAddition": false,
       "monthlyEligible": true,
       "votes": 4,
-      "rank": 6,
-      "support": 14.3
+      "rank": 7,
+      "support": 13.8
     },
     {
       "id": "tower-b50a74c977a7",
@@ -86169,9 +86169,9 @@
       "reviewed": "2026-12-13",
       "communityAddition": true,
       "monthlyEligible": true,
-      "votes": 3,
-      "rank": 12,
-      "support": 10.7
+      "votes": 4,
+      "rank": 7,
+      "support": 13.8
     },
     {
       "id": "tower-74a1254455c8",
@@ -87006,8 +87006,8 @@
       "communityAddition": false,
       "monthlyEligible": true,
       "votes": 2,
-      "rank": 23,
-      "support": 7.1
+      "rank": 24,
+      "support": 6.9
     },
     {
       "id": "tower-695f8fa0c7a3",
@@ -90559,8 +90559,8 @@
       "communityAddition": false,
       "monthlyEligible": true,
       "votes": 3,
-      "rank": 12,
-      "support": 10.7
+      "rank": 14,
+      "support": 10.3
     },
     {
       "id": "tower-3a4294dd6385",
@@ -91092,7 +91092,7 @@
       "monthlyEligible": true,
       "votes": 1,
       "rank": 34,
-      "support": 3.6
+      "support": 3.4
     },
     {
       "id": "tower-e6fbdedd333c",
@@ -96942,9 +96942,9 @@
       "reviewed": "2026-12-12",
       "communityAddition": false,
       "monthlyEligible": true,
-      "votes": 2,
-      "rank": 23,
-      "support": 7.1
+      "votes": 3,
+      "rank": 14,
+      "support": 10.3
     },
     {
       "id": "tower-a0ba4b7b0428",
@@ -98254,8 +98254,8 @@
       "communityAddition": false,
       "monthlyEligible": true,
       "votes": 6,
-      "rank": 2,
-      "support": 21.4
+      "rank": 3,
+      "support": 20.7
     },
     {
       "id": "tower-cd86b045ef79",
@@ -99166,8 +99166,8 @@
       "communityAddition": false,
       "monthlyEligible": true,
       "votes": 4,
-      "rank": 6,
-      "support": 14.3
+      "rank": 7,
+      "support": 13.8
     },
     {
       "id": "tower-dbdff75a6c49",
@@ -100173,8 +100173,8 @@
       "communityAddition": true,
       "monthlyEligible": true,
       "votes": 2,
-      "rank": 23,
-      "support": 7.1
+      "rank": 24,
+      "support": 6.9
     },
     {
       "id": "tower-699679e6d42a",
@@ -101313,8 +101313,8 @@
       "communityAddition": false,
       "monthlyEligible": true,
       "votes": 2,
-      "rank": 23,
-      "support": 7.1
+      "rank": 24,
+      "support": 6.9
     },
     {
       "id": "tower-4b7fd3858095",
@@ -104810,7 +104810,7 @@
       "monthlyEligible": true,
       "votes": 1,
       "rank": 34,
-      "support": 3.6
+      "support": 3.4
     },
     {
       "id": "tower-66f9af38d813",

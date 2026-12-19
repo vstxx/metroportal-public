@@ -40,7 +40,7 @@ china-fuzhou,Fuzhou,China,,1,1,0,0,Shenglong Global Center,280,0
 china-guangzhou,Guangzhou,China,guangzhou,171,154,1,16,Guangzhou CTF Finance Centre,530,7
 china-guiyang,Guiyang,China,,26,26,0,0,Guiyang International Financial Center T1,401,0
 china-hangzhou,Hangzhou,China,,31,31,0,0,Greenland Hangzhou Century Center South Tower,303.7,0
-china-hong-kong,Hong Kong,China,,179,177,2,0,International Commerce Centre,484,4
+china-hong-kong,Hong Kong,China,,179,177,2,0,International Commerce Centre,484,5
 china-jinan,Jinan,China,,3,3,0,0,Ping An Finance Center Tower 1,360,0
 china-kunming,Kunming,China,,31,31,0,0,Spring City 66,349,0
 china-lanzhou,Lanzhou,China,,10,10,0,0,Honglou Times Square,313,0
@@ -51,7 +51,7 @@ china-nanjing,Nanjing,China,,38,38,0,0,Zifeng Tower,450,1
 china-nanning,Nanning,China,,36,36,0,0,Guangxi China Resources Tower,402.7,0
 china-ningbo,Ningbo,China,,1,1,0,0,Ningbo Central Plaza Tower 1,409,0
 china-qingdao,Qingdao,China,,35,35,0,0,Qingdao Hai Tian Center,368.9,0
-china-shanghai,Shanghai,China,shanghai,117,70,2,45,Shanghai Tower,632,22
+china-shanghai,Shanghai,China,shanghai,117,70,2,45,Shanghai Tower,632,24
 china-shenyang,Shenyang,China,,30,30,0,0,Forum 66 Tower 1,350.6,0
 china-shenzhen,Shenzhen,China,,137,137,0,0,Ping An Finance Center,599,4
 china-shijiazhuang,Shijiazhuang,China,,15,15,0,0,Kaiyuan Finance Center,246,0
@@ -224,7 +224,7 @@ united-states-miami,Miami,United States,,68,67,1,0,Panorama Tower,264.6,0
 united-states-milwaukee,Milwaukee,United States,,4,4,0,0,U.S. Bank Center,183.2,0
 united-states-minneapolis,Minneapolis,United States,,11,11,0,0,IDS Center,241.4,0
 united-states-new-orleans,New Orleans,United States,,4,4,0,0,Hancock Whitney Center,212.5,0
-united-states-new-york,New York,United States,new-york,142,105,0,37,One World Trade Center,541,34
+united-states-new-york,New York,United States,new-york,142,105,0,37,One World Trade Center,541,36
 united-states-oklahoma-city,Oklahoma City,United States,,2,2,0,0,Devon Energy Center,257.2,0
 united-states-philadelphia,Philadelphia,United States,,17,17,0,0,Comcast Technology Center,339.1,0
 united-states-pittsburgh,Pittsburgh,United States,,9,9,0,0,U.S. Steel Tower,256.3,0
